@@ -5172,13 +5172,14 @@ const SUMMARIES_DATA = {
         reawakened:
           "Each Karupporul element stands as a real ecological indicator—when trees fall, waters foul, wildlife collides or flees, and native foods rot, dwindle, or shatter, humanity's broken accountability becomes unmistakable."
       },
-      {
+  {
         dimension: "Pillar 3 Completion Milestone (P-21 to P-30)",
         classical:
           "Section 3A (Muthal Porul, P-21 to P-25): Exposed how human excess fractures Earth's Space and Time (climate, seasons, oceans, deserts).",
         reawakened:
-          "Section 3B (Karupporul, P-26 to P-30): Exposed how that same excess tears through living ecosystems, biodiversity, and traditional livelihoods—culminating in forced displacement (எயினரும் பிரிவர்), bridging directly into Pillar 4 (Pirithal — Separation & Migration, P-31 to P-40)."
+          "Section 3B (Karupporul, P-26 to P-30): Exposed how that same excess tears through living ecosystems, biodiversity, and traditional livelihoods—awakening ecological sorrow and moral reckoning that bridges directly into Pillar 4 (Irangal — Yearning / Lament, P-31 to P-40)."
       }
+
     ],
 
     /* --- C. [2_FIVE_LANDSCAPE_SNAPSHOT] (P-26 TO P-30) --- */
