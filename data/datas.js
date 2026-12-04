@@ -4135,9 +4135,347 @@ const POEMS_DATA = [
         status: "PASS"
       }
     }
+  },
+
+
+/* --------------------------------------------------------------------------
+     POEM 29 — NEITHAL (SEASHORE & COASTAL REGION · KARUPPORUL · OODAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE KARUPPORUL CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-29",
+      poemNumber: "பாடல் 29 (Poem 29)",
+      uripporul:
+        "ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning)",
+      porulType: "கருப்பொருள் (Natural & Cultural Elements)",
+      tinai: "நெய்தல் (Seashore & Coastal Region)",
+      deity: "வருணன் (Varunan — Guardian of marine balance, tides & ethical coastal limits)",
+      water:
+        "மணற்கிணறு, உவர்க்கழி — கேணிகள், கழியினில் (Coastal freshwater sand-wells & tidal backwater lagoons)",
+      trees: "புன்னை, ஞாழல், கண்டல் (Laurelwood, Coastal Cassia, Mangrove)",
+      flowers: "நெய்தல், தாழை, முண்டகம் (Blue Water Lily, Screwpine, Mundagam)",
+      fauna: "முதலை, சுறா, நண்டு (Crocodile, Shark, Crab)",
+      birds: "கடற்காகம், அன்றில், குருகு — குருகினம் (Seagull, Curlew, Coastal Heron)",
+      people:
+        "பரதவர், பரத்தியர், நுளையர் — பரதர், பாக்கம், படகு, மடிவலை (Fisherfolk, Coastal Hamlets, Boats & Trawl Nets)",
+      food: "மீன், உப்பு — மீன்வளம் (Marine Fish Wealth & Salt)",
+      stamp:
+        "P-29 · ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning) · கருப்பொருள் (Natural & Cultural Elements) · நெய்தல் (Seashore & Coastal Region)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-29",
+    number: "29",
+    poemNumberLabel: "பாடல் 29 (Poem 29)",
+    tinaiKey: "neithal",
+    tinaiTamil: "நெய்தல்",
+    tinaiEng: "Neithal — Seashore & Coastal Region",
+    tinaiFull: "நெய்தல் (Seashore & Coastal Region)",
+    uripporul:
+      "ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning)",
+    porul: "கருப்பொருள் (Natural & Cultural Elements)",
+    stamp:
+      "P-29 · ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning) · கருப்பொருள் (Natural & Cultural Elements) · நெய்தல் (Seashore & Coastal Region)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p29.jpg",
+    imageCaption:
+      "கருப்பொருள் · நீர்: கேணிகள், கழியினில் · மரம் & பூ: கண்டல், புன்னை · விலங்கு & பறவை: நண்டு, குருகினம், சுறா · மக்கள் & உணவு: பரதர், படகு, பாக்கம், மடிவலை, மீன்வளம்",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "கண்டல் புன்னை கேணிகள் கெடுக்க",
+      "நண்டொடு குருகினம் கழியினில் நசுங்கிடும்",
+      "வரம்பற மடிவலை சுறவொடு வழித்திட",
+      "பரதரின் படகும் பாக்கமும் பழுதுறும்",
+      "பொறுப்பறக் கழிவுகள் புகுத்திடின்",
+      "மறுவழி அறவே மீன்வளம் சிதறுமே."
+    ],
+    transliteration: [
+      "Kaṇḍal puṉṉai kēṇigaḷ keḍukka",
+      "Naṇḍoḍu kurugiṉam kazhiyiṉil nasuṅgiḍum",
+      "Varambaṟa maḍivalai suṟavoḍu vazhitthiḍa",
+      "Paradhariṉ paḍagum pākkamum pazhudhuṟum",
+      "Poṟuppaṟak kazhivugaḷ pugutthiḍiṉ",
+      "Maṟuvazhi aṟavē mīṉvaḷam sidhaṟumē."
+    ],
+    glossary: [
+      {
+        word: "கண்டல் புன்னை கேணிகள் கெடுக்க",
+        meaning:
+          "கடலோர அலையாத்தி மரங்கள், புன்னைச் சோலைகள் மற்றும் நன்னீர் மணற்கிணறுகளை அழித்துக் கெடுக்க (Destroying Coastal Mangroves, Laurelwood Groves & Freshwater Sand-Wells)"
+      },
+      {
+        word: "குருகினம்",
+        meaning: "கடற்கரை நாரை, அன்றில், கடற்காகம் முதலிய பறவை இனங்கள் (Flocks of Coastal Waterbirds / Herons)"
+      },
+      {
+        word: "கழியினில் நசுங்கிடும்",
+        meaning: "உவர்க்கழிப் பின்னீர்வெளியில் மூச்சுத்திணறி நசுங்கி மடியும் (Crushed and Suffocated Inside Backwater Lagoons)"
+      },
+      { word: "வரம்பற", meaning: "தன்னடக்கமும் சுயக்கட்டுப்பாடும் இன்றி (Without Self-Restraint / Stripped of Boundaries)" },
+      {
+        word: "மடிவலை வழித்திட",
+        meaning: "கடலடியை முற்றிலும் சுரண்டி அழிக்கும் இழுவை மடிவலைகள் வழித்து எடுக்க (Bottom-Trawling Drag-Nets Scraping the Seabed Clean)"
+      },
+      {
+        word: "பாக்கமும் பழுதுறும்",
+        meaning: "கடற்கரை மீனவர் ஊர்கள் வாழ்வாதாரம் சிதைந்து சீர்குலையும் (Coastal Hamlets Fall Into Ruin and Decay)"
+      },
+      {
+        word: "பொறுப்பறக் கழிவுகள் புகுத்திடின்",
+        meaning:
+          "அறப்பொறுப்பும் கணக்குக்கூறும் உணர்வும் இன்றி நச்சுக்கழிவுகளைக் கடலில் கொட்டிப் புகுத்தினால் (If Toxic Wastes Are Poured Into the Sea Without Ethical Accountability)"
+      },
+      {
+        word: "மறுவழி அறவே சிதறுமே",
+        meaning:
+          "மீண்டும் மீட்க எவ்வித மறுவழியும் இன்றி மீளா அழிவாய் முற்றிலும் சிதறிப்போகும் (Irreversibly Shatters With Every Path of Recovery Erased)"
+      }
+    ],
+    tamilExplanation:
+      "கடற்கரை அரணான கண்டல் அலையாத்திகளையும், புன்னை, ஞாழல், தாழை, நெய்தல் தாவரங்களையும், நன்னீர் ஊறும் மணற்கேணிகளையும் மனித ஆக்கிரமிப்புகள் சிதைத்துக் கெடுக்கும்போது (கண்டல் புன்னை கேணிகள் கெடுக்க), உவர்க்கழிப் பின்னீர்வெளிகளை நம்பி வாழும் நண்டுகளும் குருகினப் பறவைகளும் அன்றில் முதலிய கடற்கரை உயிர்களும் வாழ்விடமிழந்து கழியினுள்ளேயே நசுங்கி மடிகின்றன (நண்டொடு குருகினம் கழியினில் நசுங்கிடும்). தன்னடக்கமும் சுயக்கட்டுப்பாடும் அற்று (வரம்பற) கடலடியைச் சுரண்டும் மடிவலைகள் சுறா, முதலை முதலிய கடலுயிர்களோடு இளமீன் குஞ்சுகளையும் முற்றிலும் வழித்தெடுத்து அழிக்கும்போது (மடிவலை சுறவொடு வழித்திட), தலைமுறை தலைமுறையாய்க் கடலை நம்பி வாழும் பரதவர் மற்றும் நுளையர்களின் படகுகளும் கடற்கரைப் பாக்கங்களும் வாழ்வாதாரமிழந்து சீர்குலைந்து போகின்றன (பரதரின் படகும் பாக்கமும் பழுதுறும்). இவ்வாறு எவ்வித அறப்பொறுப்பும் பொறுப்புணர்வும் இன்றி (பொறுப்பற), நெகிழி, எண்ணெய், வேதி மற்றும் நகரக் கழிவுகளைக் கடலுக்குள் தொடர்ந்து கொட்டிப் புகுத்தினால் (கழிவுகள் புகுத்திடின்), மீண்டும் பழைய நிலைக்குத் திரும்ப எவ்வித மறுவழியும் இல்லாதபடி (மறுவழி அறவே) கடலின் உயிர் ஆதாரமான மீன்வளமும் கடல்சார் உயிர்சூழலும் மீளா அழிவாய் முற்றிலும் சிதறிவிடும் (மீன்வளம் சிதறுமே).",
+    englishExplanation:
+      "When coastal encroachment ruins mangroves (Kandal), laurelwood (Punnai), screwpine, and freshwater sand-wells (Kenigal Kedukka), crabs (Nandodu) alongside flocks of coastal birds (Kuruginam) are crushed and suffocated inside degraded backwater lagoons (Kazhiyinil Nasungidum). When bottom-trawling drag-nets operated without self-restraint (Varambara Madivalai) scrape the seabed clean of sharks (Suravodu), marine fauna, and breeding grounds (Vazhitthida), both the fishing boats (Padagum) and coastal hamlets (Paakkamum) of Parathavar communities fall into ruin (Pazhudhurum). If humanity keeps pouring industrial, plastic, and chemical wastes into coastal waters with zero ethical accountability (Porupparak Kazhivugal Pugutthidin), every path of recovery is erased (Maruvazhi Arave)—and the ocean's living abundance shatters irreversibly (Meenvalam Sidharume).",
+    greenThinking:
+      "In Neithal, creative friction (Oodal) only heals when it calls humanity back to self-restraint (வரம்பு) and ethical accountability (பொறுப்பு). When those two guardrails fail, human-induced coastal disruption crosses tipping points that cannot simply be reversed. Clearing coastal mangroves (கண்டல்), Punnai shelterbelts, and freshwater sand-wells (கேணிகள்) for ports, concrete seawalls, and unchecked sprawl strips away coastal buffers and suffocates estuary nurseries (கழியினில் நசுங்கிடும்). Industrial bottom-trawling (வரம்பற மடிவலை) destroys seafloor habitats and apex marine predators (சுறா) faster than oceans can replenish them—turning short-term catch booms into long-term collapse for traditional Parathavar boats and coastal towns (படகும் பாக்கமும் பழுதுறும்). Compounding that extraction with unaccountable dumping of plastics, oil spills, micro-pollutants, and untreated sewage (பொறுப்பறக் கழிவுகள் புகுத்திடின்) creates oxygen-starved marine dead zones and toxic food chains—driving coastal ecosystems past the point of no return (மறுவழி அறவே மீன்வளம் சிதறுமே). True coastal ethics demands binding limits on trawling, zero-waste discharge, and strict legal accountability for every shore we touch.",
+    quoteTamil:
+      "கண்டலும் கேணியும் கெடுத்து வரம்பற மடிவலையால் வழித்துப் பொறுப்பறக் கழிவுகளைப் புகுத்தினால், மறுவழி அறவே கடலின் மீன்வளம் சிதறும்.",
+    quoteEng:
+      "Destroy mangroves and sand-wells, scrape seabeds without self-restraint, and dump wastes without ethical accountability—and coastal marine abundance shatters with every path of recovery erased.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'சிதறுமே' (Egara Eeru — evoking marine biodiversity & coastal abundance shattering irreversibly; 100% distinct from all 28 prior endings P-01 through P-28)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: கண்டல் (தேமா) | புன்னை (தேமா) | கேணிகள் (கூவிளம்) | கெடுக்க (புளிமா)",
+          "L2: நண்டொடு (கூவிளம்) | குருகினம் (கருவிளம்) | கழியினில் (கருவிளம்) | நசுங்கிடும் (கருவிளம்)",
+          "L3: வரம்பற (கருவிளம்) | மடிவலை (கருவிளம்) | சுறவொடு (கருவிளம்) | வழித்திட (கருவிளம்)",
+          "L4: பரதரின் (கருவிளம்) | படகும் (புளிமா) | பாக்கமும் (கூவிளம்) | பழுதுறும் (கருவிளம்)",
+          "L5: பொறுப்பறக் (கருவிளம்) | கழிவுகள் (கருவிளம்) | புகுத்திடின் (கருவிளம்)",
+          "L6: மறுவழி (கருவிளம்) | அறவே (புளிமா) | மீன்வளம் (கூவிளம்) | சிதறுமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: கண்டல் / நண்டொடு | L3-L4: வரம்பற / பரதரின் | L5-L6: பொறுப்பறக் / மறுவழி",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: கண்டல்/கேணிகள்/கெடுக்க (triple) | L2: நண்டொடு/நசுங்கிடும் | L3: வரம்பற/வழித்திட | L4: பரதரின்/படகும்/பாக்கமும்/பழுதுறும் (quadruple) | L5: பொறுப்பறக்/புகுத்திடின் | L6: மறுவழி/மீன்வளம்",
+        status: "PASS (All 6 lines)"
+      },
+      karupporulVerification: {
+        label: "Karupporul Verification",
+        waterAndFlora: "கேணிகள், கழியினில், கண்டல், புன்னை",
+        faunaAndBirds: "நண்டு, குருகினம், சுறா, மீன்வளம்",
+        peopleAndFood: "மடிவலை, பரதர், படகு, பாக்கம்",
+        behavioralOodal:
+          "Expresses collapsed self-restraint & ethical accountability purely through concrete action (கேணிகள் கெடுக்க, வரம்பற மடிவலை வழித்திட, பொறுப்பறக் கழிவுகள் புகுத்திடின், மறுவழி அறவே சிதறுமே)",
+        muthalPorulExclusion:
+          "Neithal's space/time markers (எற்பாடு, அறுவகைப் பருவமும், பெருமணல்) cleanly reserved for P-04, P-14 & P-24",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 30 — PALAI (ARID & PARCHED WASTELAND · KARUPPORUL · OODAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE KARUPPORUL CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-30",
+      poemNumber: "பாடல் 30 (Poem 30)",
+      uripporul:
+        "ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning)",
+      porulType: "கருப்பொருள் (Natural & Cultural Elements)",
+      tinai: "பாலை (Arid & Parched Wasteland)",
+      deity: "கொற்றவை (Kotravai — Guardian of dryland endurance & ecological limits)",
+      water:
+        "வற்றிய சுனை, வற்றிய கிணறு — அருஞ்சுனை, ஆழ்துளை (Scarce desert springs & aquifers drained by mechanized deep borewells)",
+      trees: "இலுப்பை, பாலை, ஓமை (Indian Butter Tree, Ivory Tree, Omai)",
+      flowers: "குரவம், பாதிரி, மராஅம் (Bottle-Flower, Trumpet Flower, Maraam)",
+      fauna: "வலி இழந்த யானை, புலி, செந்நாய் (Fatigued Elephant, Tiger, Wild Dog)",
+      birds: "கழுகு, பருந்து, புறா — புள்ளினம் (Vulture, Kite & Dove)",
+      people: "எயினர், எயிற்றியர், மறவர் (Resilient Dryland Dwellers)",
+      food: "வழிப்பொருள் (Scarce Survival Routes & Foraged Sustenance)",
+      stamp:
+        "P-30 · ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning) · கருப்பொருள் (Natural & Cultural Elements) · பாலை (Arid & Parched Wasteland)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-30",
+    number: "30",
+    poemNumberLabel: "பாடல் 30 (Poem 30)",
+    tinaiKey: "palai",
+    tinaiTamil: "பாலை",
+    tinaiEng: "Palai — Arid & Parched Wasteland",
+    tinaiFull: "பாலை (Arid & Parched Wasteland)",
+    uripporul:
+      "ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning)",
+    porul: "கருப்பொருள் (Natural & Cultural Elements)",
+    stamp:
+      "P-30 · ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning) · கருப்பொருள் (Natural & Cultural Elements) · பாலை (Arid & Parched Wasteland)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p30.jpg",
+    imageCaption:
+      "கருப்பொருள் · நீர்: அருஞ்சுனை, ஆழ்துளை · மரம் & பூ: பாலை, பாதிரி, இலுப்பை · விலங்கு & பறவை: செந்நாய், புள்ளினம் · மக்கள் & உணவு: எயினர், வழிப்பொருள்",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "அன்று பாலை பாதிரி அரும்ப",
+      "இன்று வேரற இலுப்பை வீழும்",
+      "செந்நாய் புள்ளினம் நிழலறச் சுருங்க",
+      "வெந்திட வழியற எயினரும் பிரிவர்",
+      "ஆழ்துளை அருஞ்சுனை உறிஞ்சின்",
+      "பாழ்படப் பசையற வெறுமணல் பொசுங்குமே."
+    ],
+    transliteration: [
+      "Aṉṟu pālai pādhiri arumpa",
+      "Iṉṟu vēraṟa iluppai vīzhum",
+      "Sennāy puḷḷiṉam nizhalaraṟac curuṅga",
+      "Vendhiḍa vazhiyaṟa eyiṉarum pirivar",
+      "Āzhthuḷai aruñcuṉai uṟiñjiṉ",
+      "Pāzhpaḍap pasaiyaṟa veṟumaṇal posuṅgumē."
+    ],
+    glossary: [
+      {
+        word: "அன்று பாலை பாதிரி அரும்ப",
+        meaning:
+          "சங்க காலப் பாலைநிலம் உயிர்ப்பற்ற வெற்றுப் பாலைவனமன்றி, பாதிரி முதலிய மலர்கள் அரும்பி வாழும் தகவமைப்பு நிலமாக விளங்க (Whereas in the Sangam Era Even Palai Supported Budding Paathiri Blooms)"
+      },
+      {
+        word: "இன்று வேரற இலுப்பை வீழும்",
+        meaning:
+          "இன்றைய நவீன காலத்தில் மனித அழிப்பால் வேரோடு சாய்ந்து வறட்சி தாங்கும் இலுப்பை மரங்களே வீழ்ந்து அழியும் (Today, Stripped to the Roots, Even Drought-Hardy Iluppai Trees Fall)"
+      },
+      {
+        word: "செந்நாய் புள்ளினம்",
+        meaning: "பாலை நிலத்துச் செந்நாய்களும் கழுகு, பருந்து, புறா முதலிய பறவையினங்களும் (Wild Dogs & Flocks of Dryland Birds)"
+      },
+      {
+        word: "நிழலறச் சுருங்க",
+        meaning: "தங்கி இளைப்பாறக் குறுநிழலும் அற்று உயிர்த்தொகை சுருங்கி அழிய (Dwindling Away Stripped of Shade)"
+      },
+      {
+        word: "வெந்திட வழியற",
+        meaning: "மண் வெந்து தகித்து வாழ்வாதார வழிகள் முற்றிலும் அற்றுப்போக (As Earth Scorches and Every Survival Path Vanishes)"
+      },
+      {
+        word: "எயினரும் பிரிவர்",
+        meaning: "வறட்சியிலும் தளராத பாலை எயினர் மக்களும் வாழ இயலாது இடம்பெயர்ந்து பிரிவார்கள் (Even Resilient Eyinar Dwellers Are Forced to Depart)"
+      },
+      {
+        word: "ஆழ்துளை அருஞ்சுனை உறிஞ்சின்",
+        meaning:
+          "ஆழ்துளை எந்திரங்கள் நிலத்தடி நீரையும் அரிய பாலைச் சுனைகளையும் முற்றிலும் உறிஞ்சி எடுத்தால் (If Deep Borewells Suck Dry the Last Precious Springs)"
+      },
+      {
+        word: "பாழ்படப் பசையற வெறுமணல் பொசுங்குமே",
+        meaning:
+          "உயிர்ப்பசை முற்றிலும் வற்றிப் பாழாகி, உயிரற்ற நவீன வெறுமணல் பாலைவனமாய்ப் பொசுங்கிவிடும் (Ruined and Stripped of All Living Moisture, Sterile Desert Sand Scorches Lifeless)"
+      }
+    ],
+    tamilExplanation:
+      "சங்க காலத்தில் 'பாலை' என அழைக்கப்பட்ட நிலம் இன்றைய உயிரற்ற பாலைவனத்தைப் போன்றதன்று; வறட்சிக் காலத்திலும் தன்னைத் தகவமைத்துக்கொண்டு பாலை, ஓமை, இலுப்பை மரங்களொடு பாதிரி, குரவம், மராஅம் மலர்கள் அரும்பி உயிர்களைக் காக்கும் வாழ்வியல் நிலமாகவே அன்று விளங்கியது (அன்று பாலை பாதிரி அரும்ப). ஆனால் இன்றைய நவீன காலத்தில் மனித ஆக்கிரமிப்பு, சுரங்கத் தோண்டல் மற்றும் மரமழிப்பால் வேரோடு பிடுங்கப்பட்டு, கடுமையான வறட்சியையும் தாங்கி நிற்கும் இலுப்பை மரங்களே சாய்ந்து வீழ்கின்றன (இன்று வேரற இலுப்பை வீழும்). அம்மரங்கள் தந்த குறுநிழலும் அற்றுப்போனதால் (நிழலற), பாலைக்குரிய செந்நாய்களும் களிறுகளும், கழுகு, பருந்து, புறா ஆகிய புள்ளினங்களும் உணவும் தஞ்சமும் இன்றி எண்ணிக்கையில் சுருங்கி மறைகின்றன (செந்நாய் புள்ளினம் நிழலறச் சுருங்க). வெப்பம் மிகுந்து நிலம் வெந்து தகிப்பதால் (வெந்திட) உயிர்வாழும் வழிகள் முற்றிலும் அற்றுப்போய் (வழியற), கடினச் சூழலிலும் உறுதி தளராமல் வாழ்ந்த எயினரும் மறவரும் தம் மண்ணை விட்டு இடம்பெயர்ந்து பிரிய நேரிடுகிறது (எயினரும் பிரிவர்). இவ்வாறு எல்லை மீறிய ஆழ்துளை எந்திரங்கள் நிலத்தின் அடியிலிருக்கும் அரிய ஊற்றுகளையும் சுனைகளையும் கடைசித் துளிவரை உறிஞ்சி எடுத்துக்கொண்டே இருந்தால் (ஆழ்துளை அருஞ்சுனை உறிஞ்சின்), மண்ணின் ஈரப்பசையும் உயிர்ச்சத்தும் முற்றிலும் வற்றிப் பாழாகி (பாழ்படப் பசையற), சங்கப் பாலை தன் உயிர்ப்பை முற்றிலும் இழந்து, உயிரற்ற நவீன வெறுமணல் பாலைவனமாய்ப் பொசுங்கிப்போகும் (வெறுமணல் பொசுங்குமே).",
+    englishExplanation:
+      "Whereas in the Sangam era (Andru) even Palai was an adaptive living dryland where hardy Paalai trees and Paathiri blossoms budded with resilience (Paalai Paathiri Arumpa), today (Indru) human clearing uproots and fells even drought-hardy Iluppai and Omai trees down to their roots (Verara Iluppai Veezhum). Stripped of the sparse canopy shade that once sustained them (Nizhalara), wild dogs (Sennaai), fatigued elephants, and flocks of dryland birds—vultures, kites, and doves (Pullinam)—dwindle away (Surunga). As the exposed earth scorches (Vendhida) and every survival route vanishes (Vazhiyara), even the steadfast Eyinar and Maravar dwellers are forced to leave their homeland (Eyinarum Pirivar). If mechanized deep borewells (Aazhthulai) suck dry the final precious springs and deep aquifers (Arunjunai Urinjin), ruined into waste (Paazhpada) and stripped of every trace of living moisture (Pasaiyara), ancient adaptive Palai collapses into sterile, lifeless modern desert sand that scorches barren (Verumanal Posungume).",
+    greenThinking:
+      "There is a profound ecological chasm between Sangam-era Palai and the modern-era Desert we are accelerating today. In classical Tolkappiyam, Palai was a seasonal transformation (திரிபு) that still functioned as a finely tuned dryland ecosystem: deep-rooted Iluppai, Paalai, and Omai trees held subsurface moisture, Paathiri and Kuravam flowered in sparse shade (அன்று பாலை பாதிரி அரும்ப), scarce springs nourished elephants, wild dogs, vultures, and doves, and frugal Eyinar communities endured through tight ecological discipline. Today, human-induced pressures worsen drylands past recovery: bulldozing native scrub and dryland trees (இன்று வேரற இலுப்பை வீழும்) destroys micro-shade and triggers wildlife collapse (செந்நாய் புள்ளினம் நிழலறச் சுருங்க), while mechanized deep borewells (ஆழ்துளை அருஞ்சுனை உறிஞ்சின்) mine fossil aquifers that took millennia to recharge—drying out wells, forcing rural climate displacement (எயினரும் பிரிவர்), and stripping soil of organic moisture until living drylands tip into sterile, scorching deserts (பாழ்படப் பசையற வெறுமணல் பொசுங்குமே). Protecting native dryland trees and capping groundwater extraction is what keeps seasonal aridity from hardening into permanent wasteland.",
+    quoteTamil:
+      "அன்று பாதிரி அரும்பிய சங்கப் பாலையில் இன்று வேரற இலுப்பை வீழ்ந்து ஆழ்துளை சுனையை உறிஞ்சினால், பசையற வெறுமணல் பாலைவனமாய்ப் பொசுங்கும்.",
+    quoteEng:
+      "Where Sangam Palai once budded with Paathiri, uprooting hardy Iluppai trees and draining aquifers with deep borewells strips the last living moisture—turning adaptive drylands into scorching, lifeless desert.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'பொசுங்குமே' (Egara Eeru — evoking sterile modern desert sand scorching lifeless; 100% distinct from all 29 prior endings P-01 through P-29)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: அன்று (தேமா) | பாலை (தேமா) | பாதிரி (கூவிளம்) | அரும்ப (புளிமா)",
+          "L2: இன்று (தேமா) | வேரற (கூவிளம்) | இலுப்பை (புளிமா) | வீழும் (தேமா)",
+          "L3: செந்நாய் (தேமா) | புள்ளினம் (கூவிளம்) | நிழலறச் (கருவிளம்) | சுருங்க (புளிமா)",
+          "L4: வெந்திட (கூவிளம்) | வழியற (கருவிளம்) | எயினரும் (கருவிளம்) | பிரிவர் (புளிமா)",
+          "L5: ஆழ்துளை (கூவிளம்) | அருஞ்சுனை (கருவிளம்) | உறிஞ்சின் (புளிமா)",
+          "L6: பாழ்படப் (கூவிளம்) | பசையற (கருவிளம்) | வெறுமணல் (கருவிளம்) | பொசுங்குமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: அன்று / இன்று | L3-L4: செந்நாய் / வெந்திட | L5-L6: ஆழ்துளை / பாழ்படப்",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: அன்று/அரும்ப & பாலை/பாதிரி (double) | L2: இன்று/இலுப்பை & வேரற/வீழும் (double) | L3: செந்நாய்/சுருங்க | L4: வெந்திட/வழியற | L5: ஆழ்துளை/அருஞ்சுனை | L6: பாழ்படப்/பசையற/பொசுங்குமே (triple)",
+        status: "PASS (All 6 lines)"
+      },
+      karupporulVerification: {
+        label: "Karupporul Verification",
+        waterAndFlora: "அருஞ்சுனை, பாலை, பாதிரி, இலுப்பை",
+        faunaAndBirds: "செந்நாய், புள்ளினம்",
+        peopleAndFood: "எயினர், ஆழ்துளை",
+        behavioralOodal:
+          "Expresses Sangam Palai vs Modern Desert ecological breakdown purely through concrete action (வேரற இலுப்பை வீழும், நிழலறச் சுருங்க, வழியற எயினரும் பிரிவர், ஆழ்துளை அருஞ்சுனை உறிஞ்சின், வெறுமணல் பொசுங்குமே)",
+        muthalPorulExclusion:
+          "Palai's space/time markers (வேனில், பின்பனி, நண்பகல், நெடுஞ்சுரம்) cleanly reserved for P-05, P-15 & P-25",
+        status: "PASS"
+      }
+    }
   }
-
-
 
 
 ];
@@ -4797,8 +5135,136 @@ const SUMMARIES_DATA = {
       "இயற்கையின் நிலமும் காலமும் மனிதத் தன்னலத்தோடு பிணங்கும்போது மலை சரியும், மண் வெடிக்கும், அமுதம் கசக்கும், கடல் விழுங்கும், பஞ்சம் புவியெலாம் படரும்.",
     axiomEng:
       "When human excess picks a quarrel with Earth's Space and Time, mountains collapse, soils crack, nectar turns bitter, oceans swallow the shore, and famine spreads across the globe."
-  }
+  },
 
+
+
+/* ==========================================================================
+     SUMMARY 3B — OODAL × KARUPPORUL (P-26 TO P-30)
+     ========================================================================== */
+  "3B": {
+    /* --- A. [SYNOPSIS_START] HEADER METADATA --- */
+    key: "3B",
+    sectionId: "SEC-3B",
+    sectionLabel: "பகுதி 3B நிறைவுச் சுருக்கம் — Section 3B Closing Synopsis",
+    titleTamil: "பகுதி 3B நிறைவுச் சுருக்கம்",
+    titleEng: "Section 3B Closing Synopsis",
+    combination:
+      "ஊடல் (Oodal — Friction & Estrangement) -> கருப்பொருள் (Karupporul — Natural & Cultural Elements) -> ஐந்திணை (5 Tinai Landscapes)",
+    poemRange: "P-26 to P-30",
+    endingSuite:
+      "முறியுமே (Snaps the living web) -> தேயுமே (Erodes pastoral sustenance) -> அழுகுமே (Rots living harvests) -> சிதறுமே (Shatters marine wealth irreversibly) -> பொசுங்குமே (Scorches sterile desert sand)",
+    milestoneNote: "PILLAR 3 COMPLETE · P-21 TO P-30 (30 / 50 SUTRAS | 60% COMPLETE)",
+
+    /* --- B. [1_TOLKAPPIYAM_VS_REAWAKENED] COMPARISON TABLE --- */
+    comparisonRows: [
+      {
+        dimension: "Core Subject of Oodal (Section 3B)",
+        classical:
+          "Lovers' estrangement mirrored through specific flora, fauna, water sources, and community life of each Tinai.",
+        reawakened:
+          "Concrete Human-Induced Biodiversity & Livelihood Collapse—deforestation, toxic effluents, sand mining, concrete encroachment, bottom-trawling, and deep-borewell extraction tearing through every living Karupporul element and recoiling directly upon human communities."
+      },
+      {
+        dimension: "Role of Karupporul",
+        classical:
+          "Regional trees, flowers, animals, birds, waters, people, and foods provide symbolic texture to Akam emotion.",
+        reawakened:
+          "Each Karupporul element stands as a real ecological indicator—when trees fall, waters foul, wildlife collides or flees, and native foods rot, dwindle, or shatter, humanity's broken accountability becomes unmistakable."
+      },
+      {
+        dimension: "Pillar 3 Completion Milestone (P-21 to P-30)",
+        classical:
+          "Section 3A (Muthal Porul, P-21 to P-25): Exposed how human excess fractures Earth's Space and Time (climate, seasons, oceans, deserts).",
+        reawakened:
+          "Section 3B (Karupporul, P-26 to P-30): Exposed how that same excess tears through living ecosystems, biodiversity, and traditional livelihoods—culminating in forced displacement (எயினரும் பிரிவர்), bridging directly into Pillar 4 (Pirithal — Separation & Migration, P-31 to P-40)."
+      }
+    ],
+
+    /* --- C. [2_FIVE_LANDSCAPE_SNAPSHOT] (P-26 TO P-30) --- */
+    snapshotContextHeader: "Key Elements (Karupporul)",
+    snapshotRows: [
+      {
+        id: "P-26",
+        tinai: "குறிஞ்சி (Mountains)",
+        context:
+          "Vengai, Thekku, Agil, Kurinji blooms, Aruvi waterfalls, Tiger, Tusked Elephant (Madhagari), Parrots, Kuravar, Sirugudi, Foxtail Millet, Mountain Honey",
+        symbiosis:
+          "Root-level tree felling dries waterfalls and millet slopes, pushing displaced tigers and elephants into conflict with mountain hamlets.",
+        fractureL5: "குறவொடு மலைத்தேன் குன்றிடின்",
+        crisisMirror:
+          "Commercial logging, corridor fragmentation, human-wildlife conflict, pollinator decline -> snapping of the mountain trophic web.",
+        verdictE: "முறியுமே (Snaps the living ecological chain)"
+      },
+      {
+        id: "P-27",
+        tinai: "முல்லை (Forests & Pastoral Lands)",
+        context:
+          "Kurundham, Pidavam, Jungle Streams (Vanappunal), Hare, Peacock, Deer, Cattle Herds (Aanirai), Idaiyar, Kodo Millet (Varagu), Pure Milk",
+        symbiosis:
+          "Woodland clearing and toxic wastewater seepage foul jungle streams, driving away wildlife and weakening grazing herds.",
+        fractureL5: "இடையரின் இடமெலாம் சுரண்டிடின்",
+        crisisMirror:
+          "Deforestation, untreated effluent seepage, encroachment on grazing commons -> steady erosion of native millets and pure milk.",
+        verdictE: "தேயுமே (Steadily erodes and dwindles away)"
+      },
+      {
+        id: "P-28",
+        tinai: "மருதம் (Fertile Agricultural Plains)",
+        context:
+          "Riverbeds, Marutham trees, Wells, Tanks, Lotus Ponds, Stork (Naarai), River Otter (Neernaai), Swan (Annam), Farmers (Uzhavar), Paddy, Sugarcane",
+        symbiosis:
+          "Riverbed sand mining dries wells and tanks; concrete paving buries lotus ponds; chemical overload poisons living farm soil.",
+        fractureL5: "உழவரின் உயிர்மண் நஞ்சுறின்",
+        crisisMirror:
+          "Illegal sand mining, concrete wetland encroachment, synthetic pesticide/fertilizer toxicity -> rotting paddy and sugarcane harvests.",
+        verdictE: "அழுகுமே (Rots and decays)"
+      },
+      {
+        id: "P-29",
+        tinai: "நெய்தல் (Seashore & Coastal Region)",
+        context:
+          "Mangroves (Kandal), Punnai, Sand-Wells (Kenigal), Backwater Lagoons (Kazhi), Crab, Coastal Birds (Kuruginam), Shark, Parathavar, Boats, Hamlets, Marine Fish",
+        symbiosis:
+          "Mangrove destruction crushes estuary life; unrestrained bottom-trawling ruins coastal hamlets; unaccountable waste dumping shatters seas.",
+        fractureL5: "பொறுப்பறக் கழிவுகள் புகுத்திடின்",
+        crisisMirror:
+          "Coastal clearing, destructive bottom-trawling, plastic/oil/chemical marine dumping -> irreversible collapse of coastal marine abundance.",
+        verdictE: "சிதறுமே (Irreversibly shatters beyond recovery)"
+      },
+      {
+        id: "P-30",
+        tinai: "பாலை (Arid & Parched Wasteland)",
+        context:
+          "Paalai, Paathiri, Iluppai, Scarce Springs (Arunjunai), Wild Dog (Sennaai), Dryland Birds (Pullinam), Eyinar, Deep Borewells (Aazhthulai)",
+        symbiosis:
+          "Contrasts adaptive Sangam Palai with modern desertification—uprooting hardy Iluppai trees and draining aquifers with deep borewells.",
+        fractureL5: "ஆழ்துளை அருஞ்சுனை உறிஞ்சின்",
+        crisisMirror:
+          "Dryland deforestation, mechanized fossil-aquifer depletion, rural climate displacement -> sterile, lifeless modern desert sand.",
+        verdictE: "பொசுங்குமே (Scorches barren and lifeless)"
+      }
+    ],
+
+    /* --- D. [3_TAMIL_CLOSING_SYNOPSIS — நிறைவுச் சுருக்கம்] (2 Paragraphs) --- */
+    tamilSynopsis: [
+      "பகுதி 3B-இல் அமைந்த ஐந்து பாடல்களும் (P-26 முதல் P-30 வரை) மனித ஆக்கிரமிப்பு, மாசுபாடு, சுரண்டல் மற்றும் பொறுப்பற்ற செயல்பாடுகள் ஐந்திணைகளின் உயிர்க்கருப்பொருள்களை எவ்வாறு நேரிடையாகச் சிதைக்கின்றன என்பதைத் துல்லியமாகப் பதிவு செய்கின்றன.",
+      "குறிஞ்சியில் வேங்கையும் தேக்கும் வேரற அறுக்கப்பட அருவி வறண்டு புலியும் களிறும் சிறுகுடியோடு பொருதி அகிலொடு உயிர்த்தொடர் முறிகிறது (முறியுமே); முல்லையில் குருந்தொடு பிடவம் அகற்றிக் கழிவுநீரால் வனப்புனலைக் கலக்கி இடையர் இடமெலாம் சுரண்டிட வரகும் பாலும் தேய்கின்றன (தேயுமே); மருதத்தில் நதிமணல் பறித்துப் பொய்கையைக் காரையால் மூடி உழவரின் உயிர்மண்ணை நஞ்சாக்கிட கழனியும் கரும்பொடு கதிர்மணியும் அழுகுகின்றன (அழுகுமே); நெய்தலில் கண்டலும் கேணியும் கெடுத்து வரம்பற மடிவலையால் வழித்துப் பொறுப்பறக் கழிவுகளைப் புகுத்திட மறுவழி அறவே மீன்வளம் சிதறுகிறது (சிதறுமே); இறுதியாகப் பாலையில் அன்று பாதிரி அரும்பிய சங்கப் பாலையில் இன்று வேரற இலுப்பை வீழ்ந்து ஆழ்துளை அருஞ்சுனையை உறிஞ்சிடப் பசையற வெறுமணல் பொசுங்குகிறது (பொசுங்குமே)."
+    ],
+
+    /* --- E. [4_ENGLISH_CLOSING_SYNOPSIS] (2 Paragraphs) --- */
+    englishSynopsis: [
+      "Poems P-26 through P-30 trace how concrete human-induced disruptions—deforestation, toxic effluents, sand mining, concrete sprawl, bottom-trawling, and deep-borewell extraction—unravel the living Karupporul webs of all five Tinai landscapes.",
+      "In Kurinji, root-level logging dries waterfalls, triggers tiger and elephant conflict with hill hamlets, and snaps the mountain ecological chain (Muriyume). In Mullai, clearing woodland flora, seeping wastewater into jungle streams, and plundering pastoral commons drive away wildlife and erode native millet and pure milk (Theyume). In Marutham, riverbed sand mining dries wells, concrete buries lotus ponds, and toxic chemicals poison farmers' living soil until paddy and sugarcane rot (Azhugume). In Neithal, mangrove destruction, unrestrained bottom-trawling, and unaccountable waste dumping shatter coastal marine abundance with every path of recovery erased (Sidharume). Finally, in Palai, uprooting drought-hardy Iluppai trees and draining scarce aquifers with deep borewells turns ancient adaptive Palai into sterile, scorching modern desert sand (Posungume)."
+    ],
+
+    /* --- F. [5_MASTER_AXIOM_TAMIL & ENGLISH — பகுதி 3B முதன்மைப் பொன்மொழி] --- */
+    axiomLabelTamil: "பகுதி 3B முதன்மைப் பொன்மொழி · Section 3B Master Axiom",
+    axiomTamil:
+      "காடழிப்பு, கழிவுமாசு, வரம்பற்ற சுரண்டல், பொறுப்பற்ற ஆக்கிரமிப்பு ஆகியவை உயிர்த்தொடரை முறிக்கும், உணவைத் தேய்க்கும், விளைச்சலை அழுகச் செய்யும், கடல்வளத்தைச் சிதறடிக்கும், சங்கப் பாலையை உயிரற்ற மணலாய்ப் பொசுக்கும்.",
+    axiomEng:
+      "Deforestation, toxic effluents, unrestrained extraction, and unaccountable encroachment snap mountain webs, erode pastoral food, rot living harvests, shatter marine wealth, and scorch adaptive drylands into lifeless desert sand."
+  }
 
 
   /* ==========================================================================
