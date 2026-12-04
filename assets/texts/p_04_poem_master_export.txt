@@ -1,0 +1,85 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-04
+POEM_NUMBER   : பாடல் 04 (Poem 04)
+URIPPORUL     : புணர்தல் (Union: Harmony, Alignment, Symbiosis & Co-creation)
+PORUL_TYPE    : முதற்பொருள் (Space & Time)
+TINAI         : நெய்தல் (Seashore & Coastal Region)
+NILAM         : கடலும் கடல் சார்ந்த இடமும் — அலைகடல், பெருமணல், உவர்க்கழி (Sandy Beaches, Salt Marshes, Lagoons & Coastal Waters)
+PERUMPOZHUTHU : ஆறு பெரும்பொழுதுகளும் — அறுவகைப் பருவமும் (All Six Seasons Year-Round)
+SIRUPOZHUTHU  : எற்பாடு — எற்படு பொழுது (Late Afternoon / Sunset — 2:00 PM to 6:00 PM)
+STAMP         : P-04 · புணர்தல் (Union: Harmony, Alignment, Symbiosis & Co-creation) · முதற்பொருள் (Space & Time) · நெய்தல் (Seashore & Coastal Region)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+அலைகடல் பெருமணல் உவர்க்கழி அணைந்திட
+நிலைபெறும் அறுவகைப் பருவமும் நிகழும்
+எற்படு பொழுதினில் இருநிலை இயைய
+நற்புணர் நெறியொடு நலந்துணை பெருக்கிடும்
+கடலொடு பருவமும் கலங்கிடின்
+படர்புவி பயன்வளம் பழுதுறக் கரையுமே.
+
+[1_POEM_TRANSLITERATION]
+Alaikaḍal perumaṇal uvarkkazhi aṇaindhiḍa
+Nilaipeṟum aṟuvagaip paruvamum nigazhum
+Eṟpaḍu pozhudhiṉil irunilai iyaiya
+Naṟpuṇar neṟiyoḍu nalandhuṇai perukkiḍum
+Kaḍaloḍu paruvamum kalaṅgiḍiṉ
+Paḍarpuvi payaṉvaḷam pazhudhuṟak karaiyumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- பெருமணல் = பரந்த கடற்கரை மணல்வெளி (Vast Sandy Shore — Tolkappiyam's exact Neithal term)
+- உவர்க்கழி = கடற்கழி / உப்புநீர் ஏரி (Saltwater Lagoon / Tidal Marsh)
+- எற்படு பொழுது = எற்பாடு / கதிர் மறையும் பிற்பகல் (Afternoon / Sunset Hour)
+- இருநிலை = கடலும் நிலமும் / உவர்நீரும் நன்னீரும் ஆகிய இரு இயல்புகள் (Two Opposing Realms: Sea & Land / Brine & Freshwater)
+- படர்புவி = விரிந்த பூமி (Sprawling Earth)
+- கரையுமே = அரித்து அழியும் / கரைந்து மறையும் (Erodes / Dissolves Away)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+நெய்தல் நிலத்தில் அலைவீசும் கடலும் (அலைகடல்), பரந்த மணற்கரையும் (பெருமணல்), உப்புநீர்க் கழிமுகங்களும் (உவர்க்கழி) ஒன்றையொன்று தழுவி அணைக்கும்போது, நிலையான ஆறு பருவகாலங்களும் (அறுவகைப் பருவமும்) தடையின்றித் தொடர்ந்து நிகழ்கின்றன. கதிரவன் சாயும் எற்பாடு பொழுதில் (எற்படு பொழுதினில்), நிலமும் கடலும் ஆகிய இருவேறு இயல்புகள் (இருநிலை) முரண்படாமல் இணக்கமாகச் சேரும்போது (இயைய), அந்த நல்லிணைவும் ஒழுங்கு நெறியும் (நற்புணர் நெறியொடு) வாழ்வளிக்கும் கூட்டுத் துணையைப் (நலந்துணை) பல்கிப் பெருக்கிப் படைக்கின்றன (பெருக்கிடும்). ஆனால், பேராசையாலும் மாசுபாட்டாலும் கடலொடு அதன் பருவ ஒழுங்கும் நிலைதடுமாறிக் கலங்கிப்போனால் (கலங்கிடின்), விரிந்த இப்பூமியின் பயன்தரும் வளமெல்லாம் சிதைவுற்று (பழுதுறக்) கடல் அரிப்பதுபோலக் கரைந்து அழிந்துவிடும் (கரையுமே).
+
+[4_ENGLISH_EXPLANATION]
+As the wave-swept sea (Alaikadal), vast sandy shoreline (Perumanal), and saltwater lagoons (Uvarkazhi) embrace one another, all six steadfast seasons (Aruvagai Paruvam) unfold in unbroken rhythm. At the afternoon sunset hour (Erpadu Pozhudhu — Erpaadu), when two opposing realms—land and ocean, freshwater and brine (Irunilai)—harmonize (Iyaiya), their noble union (Narpunar) and ordered alignment (Neri) co-create and multiply (Perukkidum) life-sustaining symbiosis (Nalandhunai). Yet if the sea and the seasons are thrown into turmoil (Kalangidin), the fruitful richness of the sprawling Earth fractures (Pazhudhura) and erodes away (Karaiyume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+Coastlines are Earth's grandest proof that the meeting of opposites creates the richest nursery of life—provided neither force tries to erase the other. Echoing Tolkappiyar's classical phrase பெருமணல் உலகம் ("the vast-sand world"), Neithal shows how tides, beaches, and salt lagoons work across all six seasons as planetary shock absorbers and carbon-storing estuaries. When human settlements disturb this coastal Muthal Porul—through wetland reclamation, concrete coastal encroachment, plastic and sewage dumping, sand mining, and ocean warming—the harmony between land and sea breaks, unleashing coastal erosion, rising storm surges, coral bleaching, and collapsing marine ecosystems.
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+கடலும் கரையும் ஆறு பருவமும் இணக்கமாய் அணையும் எல்லையிலேயே உலகின் உயிர்வளம் பெருகும்; கடலொழுங்கு கலங்கினால் புவிவளமும் கரைந்தழியும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+At the shoreline where opposites unite across all six seasons, life multiplies—throw the sea and seasons into turmoil, and Earth's abundance erodes away.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'கரையுமே' (Egara Eeru — evoking literal coastal erosion/dissolution) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: அலைகடல் (கருவிளம்) | பெருமணல் (கருவிளம்) | உவர்க்கழி (கருவிளம்) | அணைந்திட (கருவிளம்)
+  L2: நிலைபெறும் (கருவிளம்) | அறுவகைப் (கருவிளம்) | பருவமும் (கருவிளம்) | நிகழும் (புளிமா)
+  L3: எற்படு (கூவிளம்) | பொழுதினில் (கருவிளம்) | இருநிலை (கருவிளம்) | இயைய (புளிமா)
+  L4: நற்புணர் (கூவிளம்) | நெறியொடு (கருவிளம்) | நலந்துணை (கருவிளம்) | பெருக்கிடும் (கருவிளம்)
+  L5: கடலொடு (கருவிளம்) | பருவமும் (கருவிளம்) | கலங்கிடின் (கருவிளம்)
+  L6: படர்புவி (கருவிளம்) | பயன்வளம் (கருவிளம்) | பழுதுறக் (கருவிளம்) | கரையுமே (கருவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: அலைகடல் / நிலைபெறும் | L3-L4: எற்படு / நற்புணர் | L5-L6: கடலொடு / படர்புவி | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: அலைகடல்/அணைந்திட | L2: நிலைபெறும்/நிகழும் | L3: எற்படு/இருநிலை/இயைய | L4: நற்புணர்/நெறியொடு/நலந்துணை | L5: கடலொடு/கலங்கிடின் | L6: படர்புவி/பயன்வளம்/பழுதுறக் | STATUS: PASS (All 6 lines)
+Muthal Porul Verification:
+  - நிலம் (Land)         : அலைகடல், பெருமணல், உவர்க்கழி (Sea, Vast Shore & Saltwater Lagoon)
+  - பெரும்பொழுது (Season) : அறுவகைப் பருவமும் (All Six Seasons)
+  - சிறுபொழுது (Time)   : எற்படு பொழுதினில் (Late Afternoon / Sunset — Erpaadu)
+  - Karupporul Exclusion : Mangroves, Punnai trees, crabs, sand-wells, and fisherfolk cleanly reserved for P-09 | STATUS: PASS
+
+[POEM_END]

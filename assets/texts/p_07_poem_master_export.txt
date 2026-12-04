@@ -1,0 +1,89 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-07
+POEM_NUMBER   : பாடல் 07 (Poem 07)
+URIPPORUL     : புணர்தல் (Union: Harmony, Alignment, Symbiosis & Co-creation)
+PORUL_TYPE    : கருப்பொருள் (Natural & Cultural Elements)
+TINAI         : முல்லை (Forests & Pastoral Lands)
+DEITY         : மாயோன் / திருமால் (Maayon / Thirumal — Protector of living woodland equilibrium)
+WATER         : காட்டாறு — கான்புனல் (Kaattaaru — Jungle streams)
+TREES         : கொன்றை, காயா, குருந்தம் (Kondrai, Kaayaa, Kurundham — Golden shower tree, ironwood, wild lime)
+FLOWERS       : முல்லை, பிடவம், தோன்றி (Mullai, Pidavam, Thondri — Wild jasmine, pidavam, crimson lily)
+FAUNA         : மான், முயல், புலி (Maan, Muyal, Puli — Deer, hare, tiger)
+BIRDS         : காட்டுக்கோழி, மயில் (Kaattukkozhi, Mayil — Jungle fowl, peacock)
+PEOPLE        : ஆயர், ஆய்ச்சியர், இடையர் (Aayar, Aaychiyar, Idaiyar — Cattle herders & shepherds)
+FOOD          : வரகு, சாமை (Varagu, Saamai — Kodo millet, little millet)
+STAMP         : P-07 · புணர்தல் (Union: Harmony, Alignment, Symbiosis & Co-creation) · கருப்பொருள் (Natural & Cultural Elements) · முல்லை (Forests & Pastoral Lands)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+கொன்றை காயா கான்புனல் தழுவ
+மன்றல் முல்லை தோன்றியும் மலரும்
+மான்முயல் மயிலொடு இடையரும் மருவ
+கான்புணர் நெறியினில் கவின்நலம் பெருகிடும்
+மரமொடு புனல்வளம் மடிந்திடின்
+வரகொடு உயிர்க்குலம் வலிகெட மறையுமே.
+
+[1_POEM_TRANSLITERATION]
+Koṉṟai kāyā kāṉpuṉal thazhuva
+Maṉṟal mullai thōṉṟiyum malarum
+Māṉmuyal mayiloḍu iḍaiyarum maruva
+Kāṉpuṇar neṟiyiṉil kaviṉṉalam perugiḍum
+Maramoḍu puṉalvaḷam maḍindhiḍiṉ
+Varagoḍu uyirkkulam valigeḍa maṟaiyumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- கான்புனல் = காட்டாறு / கானக ஓடைநீர் (Jungle Stream)
+- மன்றல் = நறுமணம் (Fragrance / Sweet Scent)
+- மருவ = இணங்கி ஒன்றுகூடி வாழ (To Dwell Together in Harmony)
+- கான்புணர் நெறி = காட்டுயிர்கள் இணைந்து வாழும் ஒழுங்கு (Symbiotic Forest Order / Alignment)
+- மறையுமே = அழிந்து காணாமல் போகும் (Vanishes / Fades into Extinction)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+முல்லை நிலத்துக் காட்டில் ஓடும் காட்டாற்று நீர் (கான்புனல்), கொன்றை, காயா, குருந்தம் போன்ற மரங்களின் வேர்களைத் தழுவிப் பாயும்போது, நறுமணம் கமழும் (மன்றல்) முல்லை, தோன்றி, பிடவம் ஆகிய மலர்கள் இயல்பாக மலர்ந்து காட்டை அணிசெய்கின்றன. அக்கான்வெளியில் துள்ளும் மான்கள், முயல்கள், ஆடும் மயில்கள், காட்டுக்கோழிகள் மற்றும் காட்டின் சமநிலையைக் காக்கும் புலிகள் ஆகியவற்றுடன், மாயோனைப் போற்றும் ஆயரும் இடையரும் (இடையரும்) ஒன்றோடொன்று இணங்கி வாழும்போது (மருவ), அக்காட்டை இணைக்கும் ஒத்திசைவு நெறியில் (கான்புணர் நெறியினில்) அழகும் செழிப்பும் மிக்க கூட்டு நலம் (கவின்நலம்) பல்கிப் பெருகிப் படைக்கப்படுகிறது (பெருகிடும்). ஆனால், காட்டு மரங்களொடு (மரமொடு) காட்டாற்று நீர்வளமும் (புனல்வளம்) சிதைந்து அழிந்துவிட்டால் (மடிந்திடின்), இடையரின் வாழ்வாதாரமான வரகு, சாமை முதலிய உணவு வளத்தொடு (வரகொடு) அம்முழு பல்லுயிர் சமூகமும் (உயிர்க்குலம்) தம் ஆற்றல் இழந்து காணாமல் மறைந்துவிடும் (மறையுமே).
+
+[4_ENGLISH_EXPLANATION]
+As woodland streams (Kaanpunal — Kaattaaru) embrace the roots of golden-shower (Kondrai), ironwood (Kaayaa), and wild-lime groves, fragrant (Manral) wild jasmine (Mullai) and crimson lilies (Thondri) burst into bloom. Within this pastoral forest cherished in tradition under Maayon, when deer and hare (Maanmuyal), peacocks (Mayil), jungle fowl, and forest tigers coexist in harmony (Maruva) alongside herding Idaiyar and Aayar communities, that forest-uniting alignment (Kaanpunar Neri) co-creates and multiplies (Perugidum) radiant, shared well-being (Kavinnalam). Yet if the woodland trees and flowing jungle streams perish (Madindhidin), both dryland kodo-and-little-millet livelihoods (Varagodu) and the entire living web of biodiversity (Uyirkkulam) lose vitality and vanish (Maraiyume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+A woodland-pastoral ecosystem thrives on closed-loop reciprocity: seasonal jungle streams (Kaattaaru) nourish native forest canopies (Kondrai, Kaayaa, Kurundham) and blooming understories (Mullai, Pidavam, Thondri), while grazing herbivores (Maan, Muyal), forest birds (Mayil, Kaattukkozhi), apex predators (Puli), and rotational pastoralists (Aayar / Idaiyar) maintain fertile soil for drought-resilient millets (Varagu, Saamai) without exhausting the land. When logging, overgrazing, woodland encroachment, invasive species, and stream diversion destroy the trees and water arteries (மரமொடு புனல்வளம் மடிந்திடின்), both sustainable food systems and forest biodiversity lose resilience and disappear together.
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+காட்டாறும் கொன்றை முல்லையும் மானும் இடையரும் இணைந்து காக்கும் கானக நெறியே உணவையும் பல்லுயிரையும் பெருக்கும்; மரமும் நீரும் மடிந்தால் அனைத்தும் மறையும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+Streams, native blossoms, wildlife, and pastoral stewards multiply life through forest symbiosis—destroy the trees and streams, and both harvest and biodiversity vanish.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'மறையுமே' (Egara Eeru — evoking silent ecological disappearance) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: கொன்றை (தேமா) | காயா (தேமா) | கான்புனல் (கூவிளம்) | தழுவ (புளிமா)
+  L2: மன்றல் (தேமா) | முல்லை (தேமா) | தோன்றியும் (கூவிளம்) | மலரும் (புளிமா)
+  L3: மான்முயல் (கூவிளம்) | மயிலொடு (கருவிளம்) | இடையரும் (கருவிளம்) | மருவ (புளிமா)
+  L4: கான்புணர் (கூவிளம்) | நெறியினில் (கருவிளம்) | கவின்நலம் (கருவிளம்) | பெருகிடும் (கருவிளம்)
+  L5: மரமொடு (கருவிளம்) | புனல்வளம் (கருவிளம்) | மடிந்திடின் (கருவிளம்)
+  L6: வரகொடு (கருவிளம்) | உயிர்க்குலம் (கருவிளம்) | வலிகெட (கருவிளம்) | மறையுமே (கருவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: கொன்றை / மன்றல் | L3-L4: மான்முயல் / கான்புணர் | L5-L6: மரமொடு / வரகொடு | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: கொன்றை/காயா/கான்புனல் | L2: மன்றல்/முல்லை/மலரும் | L3: மான்முயல்/மயிலொடு/மருவ | L4: கான்புணர்/கவின்நலம் | L5: மரமொடு/மடிந்திடின் | L6: வரகொடு/வலிகெட | STATUS: PASS (All 6 lines)
+Karupporul Verification :
+  - Water & Flora        : கான்புனல், புனல்வளம், கொன்றை, காயா, முல்லை, தோன்றி, மரம்
+  - Fauna & Birds        : மான்முயல், மயில்
+  - People & Food        : இடையர், வரகு
+  - Muthal Porul Exclusion: Mullai's space/time markers (கார் காலம், மாலை, கார்முகில், மாரி) cleanly reserved for P-02 | STATUS: PASS
+
+[POEM_END]

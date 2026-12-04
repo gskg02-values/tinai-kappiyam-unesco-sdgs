@@ -1,0 +1,91 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-09
+POEM_NUMBER   : பாடல் 09 (Poem 09)
+URIPPORUL     : புணர்தல் (Union: Harmony, Alignment, Symbiosis & Co-creation)
+PORUL_TYPE    : கருப்பொருள் (Natural & Cultural Elements)
+TINAI         : நெய்தல் (Seashore & Coastal Region)
+DEITY         : வருணன் (Varunan — Guardian of ocean balance, winds & coastal rains)
+WATER         : மணற்கிணறு, உவர்க்கழி — மணல்நீர், உவர்க்கழி (Manarkinaru, Uvarkazhi — Coastal sand-wells & saltwater backwaters)
+TREES         : புன்னை, ஞாழல், கண்டல் (Punnai, Gnaazhal, Kandal — Laurelwood, cassia, mangrove)
+FLOWERS       : நெய்தல், தாழை, முண்டகம் (Neithal, Thaazhai, Mundagam — Blue water lily, screwpine, mundagam)
+FAUNA         : முதலை, சுறா (Muthalai, Suraa — Crocodile, shark)
+BIRDS         : கடற்காகம், அன்றில் (Kadarkaagam, Andril — Seagull, curlew/ibis)
+PEOPLE        : பரதவர், பரத்தியர், நுளையர் (Parathavar, Paratthiyar, Nulaiyar — Fisherfolk, pearl divers & salt makers)
+FOOD          : மீன், உப்புக்குப் பெற்ற பொருள் (Meen, Uppukkup petra porul — Fish & goods bartered for salt)
+STAMP         : P-09 · புணர்தல் (Union: Harmony, Alignment, Symbiosis & Co-creation) · கருப்பொருள் (Natural & Cultural Elements) · நெய்தல் (Seashore & Coastal Region)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+கண்டலும் உவர்க்கழி கரைமணல் தழுவ
+முண்டகம் மணல்நீர் நெய்தலும் மலரும்
+அன்றிலும் அலைசுறா பரதவர் மருவ
+நன்மீன் நல்வளம் அளமொடு புணர்ந்திடும்
+கழியொடு மரமலர் குலைந்திடின்
+வழிதரு உயிர்க்குலம் வலுகெட உடையுமே.
+
+[1_POEM_TRANSLITERATION]
+Kaṇḍalum uvarkkazhi karaimaṇal thazhuva
+Muṇḍagam maṇalnīr neydhalum malarum
+Aṉṟilum alaisuṟā paradhavar maruva
+Naṉmīṉ nalvaḷam aḷamoḍu puṇarndhiḍum
+Kazhiyoḍu maramalar kulaindhiḍiṉ
+Vazhidharu uyirkkulam valugeḍa uḍaiyumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- கண்டல் = அலையாத்திக் காட்டு மரம் (Mangrove Tree)
+- முண்டகம் = நெய்தல் நிலக் கழிமுகைப் பூ (Coastal Water-Lily / Marsh Flower)
+- மணல்நீர் = கடற்கரை மணற்கிணற்று நன்னீர் (Freshwater of Coastal Sand-Wells)
+- அன்றில் = இணைபிரியாது வாழும் கடற்கரைப் பறவை (Coastal Curlew / Ibis)
+- அளம் = உப்பளம் / உப்புப் பண்டமாற்று வளம் (Salt Pan / Salt-Barter Wealth)
+- வழிதரு உயிர்க்குலம் = தலைமுறை தாண்டித் தொடரும் பல்லுயிர் சமூகம் (Generational Web of Coastal Biodiversity)
+- உடையுமே = சிதறி உடைந்துபோகும் (Shatters / Breaks Apart)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+நெய்தல் நிலத்தில் அலையாத்திக் கண்டல் மரங்களும் (கண்டலும்), புன்னை, ஞாழல் மரங்களும் உப்புநீர்க் கழிமுகத்தையும் (உவர்க்கழி) கடற்கரை மணல்வெளியையும் (கரைமணல்) தம் வேர்களால் தழுவிப் பிணைக்கும்போது (தழுவ), கடற்கரை மணற்கிணற்று நன்னீரின் (மணல்நீர்) அருகாமை பெற்று முண்டகம், நெய்தல், தாழை ஆகிய கடற்கரை மலர்கள் இயல்பாக மலர்கின்றன (நெய்தலும் மலரும்). அக்கடல் எல்லையில் இணைபிரியாத அன்றில் பறவைகளும் (அன்றிலும்), கடற்காகங்களும், அலைகடலில் நீந்தும் சுறா (அலைசுறா), முதலை ஆகிய உயிரினங்களும், வருணனைப் போற்றி வாழும் பரதவர், பரத்தியர், நுளையர் மக்களும் (பரதவர்) ஒன்றையொன்று அழிக்காமல் இணங்கி வாழும்போது (மருவ), தூய கடலின் நன்மீன் வளமும் (நன்மீன் நல்வளம்) உப்பளத்தின் பண்டமாற்றுப் பொருளாதாரமும் (அளமொடு) ஒத்திசைந்து புணர்ந்து கூட்டு வாழ்வைப் படைக்கின்றன (புணர்ந்திடும்). ஆனால், பேராசையால் கடற்கழிமுகங்களொடு (கழியொடு) கண்டல், புன்னை முதலிய கடற்கரை மரமலர்களும் (மரமலர்) சிதைந்து குலைந்துவிட்டால் (குலைந்திடின்), தலைமுறைகளைத் தாங்கி வழிநடத்தும் அம்முழு கடலோரப் பல்லுயிர்ச் சமூகமும் (வழிதரு உயிர்க்குலம்) தம் காப்பு வலிமை இழந்து உடைந்து சிதறிவிடும் (உடையுமே).
+
+[4_ENGLISH_EXPLANATION]
+As coastal mangroves (Kandal) alongside Punnai and Gnaazhal groves clasp the saltwater backwaters (Uvarkazhi) and sandy shore (Karaimanal) in living embrace (Thazhuva), coastal Mundagam, Thaazhai, and blue Neithal water lilies bloom beside freshwater sand-wells (Manalneer). When lifelong-paired Andril birds, seagulls, ocean sharks (Alaisuraa) and crocodiles, and coastal Parathavar and Nulaiyar communities coexist in harmony (Maruva), healthy fish abundance (Nanmeen Nalvalam) unites in reciprocal symbiosis (Punarndhidum) with the salt-pan barter economy (Alamodu). Yet if saltwater lagoons (Kazhiyodu) and coastal trees and flora (Maramalar) collapse (Kulaindhidin), the generational web of marine and coastal life (Vazhidharu Uyirkkulam) loses its protective strength and shatters apart (Udaiyume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+Coastal mangroves (Kandal), saltwater estuaries (Uvarkazhi), and dune-filtered freshwater lenses (Manarkinaru) form one of Earth's most intricate biological alliances. Mangrove root networks lock shoreline sand against cyclones, trap blue carbon, and serve as nurseries for juvenile fish (Nanmeen); coastal blooms (Neithal, Mundagam, Thaazhai) stabilize dunes; apex marine predators (Suraa, Muthalai) keep coastal waters healthy; and traditional Parathavar and Nulaiyar communities sustained generational fish-and-salt livelihoods (Alam) without exhausting the sea. When coastal real-estate reclamation, mangrove clearing, chemical aquaculture runoff, plastic waste, and overfishing break those lagoons and trees (கழியொடு மரமலர் குலைந்திடின்), storm defenses fail, fisheries collapse, saltwater invades drinking wells, and coastal ecosystems shatter.
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+கண்டலும் கழியும் மணல்நீரும் அன்றிலும் பரதவரும் புணர்ந்து காக்கும் கடற்கரையே வாழ்வளிக்கும்; கழியும் மரமலரும் குலைந்தால் உயிர்க்கூட்டே உடையும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+Mangroves, lagoons, sand-wells, marine life, and fisherfolk co-create coastal resilience only in union—break the backwaters and roots, and the generational web shatters.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'உடையுமே' (Egara Eeru — evoking broken mangrove barriers and shattered marine food webs) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: கண்டலும் (கூவிளம்) | உவர்க்கழி (கருவிளம்) | கரைமணல் (கருவிளம்) | தழுவ (புளிமா)
+  L2: முண்டகம் (கூவிளம்) | மணல்நீர் (புளிமா) | நெய்தலும் (கூவிளம்) | மலரும் (புளிமா)
+  L3: அன்றிலும் (கூவிளம்) | அலைசுறா (கருவிளம்) | பரதவர் (கருவிளம்) | மருவ (புளிமா)
+  L4: நன்மீன் (தேமா) | நல்வளம் (கூவிளம்) | அளமொடு (கருவிளம்) | புணர்ந்திடும் (கருவிளம்)
+  L5: கழியொடு (கருவிளம்) | மரமலர் (கருவிளம்) | குலைந்திடின் (கருவிளம்)
+  L6: வழிதரு (கருவிளம்) | உயிர்க்குலம் (கருவிளம்) | வலுகெட (கருவிளம்) | உடையுமே (கருவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: கண்டலும் / முண்டகம் | L3-L4: அன்றிலும் / நன்மீன் | L5-L6: கழியொடு / வழிதரு | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: கண்டலும்/கரைமணல் | L2: முண்டகம்/மணல்நீர்/மலரும் | L3: அன்றிலும்/அலைசுறா | L4: நன்மீன்/நல்வளம் | L5: கழியொடு/குலைந்திடின் | L6: வழிதரு/வலுகெட & உயிர்க்குலம்/உடையுமே | STATUS: PASS (All 6 lines)
+Karupporul Verification :
+  - Water & Flora        : உவர்க்கழி, மணல்நீர், கழி, கண்டல், முண்டகம், நெய்தல், மரமலர்
+  - Fauna & Birds        : அன்றில், அலைசுறா
+  - People & Food        : பரதவர், நன்மீன், அளம்
+  - Muthal Porul Exclusion: Neithal's space/time markers (எற்பாடு, அறுவகைப் பருவமும்) cleanly reserved for P-04 | STATUS: PASS
+
+[POEM_END]

@@ -1,0 +1,84 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-02
+POEM_NUMBER   : பாடல் 02 (Poem 02)
+URIPPORUL     : புணர்தல் (Union: Harmony, Alignment, Symbiosis & Co-creation)
+PORUL_TYPE    : முதற்பொருள் (Space & Time)
+TINAI         : முல்லை (Forests & Pastoral Lands)
+NILAM         : காடும் காடு சார்ந்த இடமும் — செம்புலம் (Forests, Woodlands & Fertile Red Earth)
+PERUMPOZHUTHU : கார் காலம் (Monsoon / Rainy Season — ஆவணி, புரட்டாசி)
+SIRUPOZHUTHU  : மாலை (Evening / Dusk — 6:00 PM to 10:00 PM)
+STAMP         : P-02 · புணர்தல் (Union: Harmony, Alignment, Symbiosis & Co-creation) · முதற்பொருள் (Space & Time) · முல்லை (Forests & Pastoral Lands)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+கானம் மாலை கார்முகில் தழுவ
+வானம் செம்புலம் வளமுறப் புணரும்
+சீர்கொள் காலமும் செறிந்திடும் இயைபும்
+பார்மேல் ஆக்கமாம் பெருந்துணை படைக்கும்
+காடும் மாரியும் குலையின்
+வாடும் செம்புலம் வளமும் வற்றுமே.
+
+[1_POEM_TRANSLITERATION]
+Kāṉam mālai kārmugil thazhuva
+Vāṉam sempulam vaḷamuṟap puṇarum
+Sīrkoḷ kālamum seṟindhiḍum iyaibum
+Pārmēl ākkamām perundhuṇai paḍaikkum
+Kāḍum māriyum kulaiyiṉ
+Vāḍum sempulam vaḷamum vaṟṟumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- கானம் = காடு (Forest / Woodland)
+- செம்புலம் = செம்மண் நிலம் (Fertile Red Earth)
+- இயைபு = இணக்கம் (Harmony)
+- ஆக்கம் = கூட்டுப்படைப்பு / வளர்ச்சி (Co-creation / Flourishing)
+- மாரி = கார்கால மழை (Monsoon Rain)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+முல்லை நிலத்துக் காட்டை (கானம்) மாலைப் பொழுதில் கார்கால மேகங்கள் (கார்முகில்) தழுவி நிற்கும்போது, வானமும் செம்மண் பூமியும் (செம்புலம்) வளம் பெருகும் வகையில் ஒன்றோடொன்று இணைகின்றன (புணரும்). இவ்வாறு ஒத்திசைவு கொண்ட கால ஒழுங்கும் (சீர்கொள் காலமும்), ஆழமாகச் செறிந்த இணக்கமும் (செறிந்திடும் இயைபும்) ஒன்றுசேரும்போது, இப்புவியின் மேல் (பார்மேல்) கூட்டுப்படைப்பாகிய (ஆக்கமாம்) மாபெரும் உயிர்த்துணை வாழ்வை (பெருந்துணை) அவை உருவாக்குகின்றன (படைக்கும்). ஆனால், மனிதத் தலையீட்டால் காடும் (காடும்) அதன் பருவமழை ஒழுங்கும் (மாரியும்) சிதைந்துபோனால் (குலையின்), வளமான செம்மண் நிலம் வறண்டு வாடிவிடும்; அதன் உயிர்வளமும் முற்றிலும் வற்றிப்போகும்.
+
+[4_ENGLISH_EXPLANATION]
+As dark monsoon clouds (Karmugil) embrace the forest (Kanam) at evening dusk (Maalai), sky and fertile red earth (Sempulam) unite in richness. When aligned seasonal timing (Seerkol Kaalam) and deep-rooted harmony (Iyaibu) converge, they co-create (Padaikkum) a vast, generative symbiosis (Perundhunai) across the Earth. Yet if both the forests and the rhythm of the monsoon fracture (Kulaiyin), the living red soil withers into barrenness, and its fertility dries up completely.
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+Forests and monsoons operate as a two-way atmospheric contract: trees transpire moisture that pulls rain inland, while timely monsoon showers awaken dormant soil life and replenish deep woodland water tables. Alignment with seasonal timing achieves effortlessly in one dusk what human engineering cannot replicate by force. When deforestation, land fragmentation, and climate-driven global warming shatter this Mullai Muthal Porul bond, erratic monsoons strike exposed earth—stripping topsoil, baking fertile red soil into lifeless crust, and accelerating ecological collapse and biodiversity loss.
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+கால ஒழுங்கும் கானக இணக்கமும் கூடிப் படைக்கும் வளத்தை, காடும் மழையும் சிதையும்போது எச்சக்தியாலும் மீட்க இயலாது.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+What aligned seasons and living forests co-create in a single monsoon dusk vanishes into dry dust the moment their bond is broken.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'வற்றுமே' (Egara Eeru — signature Asiriyappa close) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: கானம் (தேமா) | மாலை (தேமா) | கார்முகில் (கூவிளம்) | தழுவ (புளிமா)
+  L2: வானம் (தேமா) | செம்புலம் (கூவிளம்) | வளமுறப் (கருவிளம்) | புணரும் (புளிமா)
+  L3: சீர்கொள் (தேமா) | காலமும் (கூவிளம்) | செறிந்திடும் (கருவிளம்) | இயைபும் (புளிமா)
+  L4: பார்மேல் (தேமா) | ஆக்கமாம் (கூவிளம்) | பெருந்துணை (கருவிளம்) | படைக்கும் (புளிமா)
+  L5: காடும் (தேமா) | மாரியும் (கூவிளம்) | குலையின் (புளிமா)
+  L6: வாடும் (தேமா) | செம்புலம் (கூவிளம்) | வளமும் (புளிமா) | வற்றுமே (கூவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: கானம் / வானம் | L3-L4: சீர்கொள் / பார்மேல் | L5-L6: காடும் / வாடும் | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: கானம்/கார்முகில் | L2: வானம்/வளமுறப் | L3: சீர்கொள்/செறிந்திடும் | L4: பார்மேல்/பெருந்துணை/படைக்கும் | L5: காடும்/குலையின் | L6: வாடும்/வளமும்/வற்றுமே | STATUS: PASS (All 6 lines)
+Muthal Porul Verification:
+  - நிலம் (Land)         : கானம், செம்புலம், காடு (Forests & Red Earth)
+  - பெரும்பொழுது (Season) : கார்முகில், மாரி (Kaar / Monsoon)
+  - சிறுபொழுது (Time)   : மாலை (Evening / Dusk)
+  - Karupporul Exclusion : Flora (Mullai jasmine), deer, herds, and forest streams cleanly reserved for P-07 | STATUS: PASS
+
+[POEM_END]

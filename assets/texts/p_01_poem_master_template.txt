@@ -1,0 +1,83 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-01
+POEM_NUMBER   : பாடல் 01 (Poem 01)
+URIPPORUL     : புணர்தல் (Union: Harmony, Alignment, Symbiosis & Co-creation)
+PORUL_TYPE    : முதற்பொருள் (Space & Time)
+TINAI         : குறிஞ்சி (Mountains)
+NILAM         : மலையும் மலை சார்ந்த இடமும் (Mountains & Hilly Tracts)
+PERUMPOZHUTHU : கூதிர், முன்பனி (Cool Autumn & Early Dew — ஐப்பசி முதல் தை வரை)
+SIRUPOZHUTHU  : யாமம் (Midnight — 10:00 PM to 2:00 AM)
+STAMP         : P-01 · புணர்தல் (Union: Harmony, Alignment, Symbiosis & Co-creation) · முதற்பொருள் (Space & Time) · குறிஞ்சி (Mountains)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+மலைமேல் யாமம் மைமுகில் தழுவ
+நிலைகொள் கூதிர் முன்பனி நிறைய
+இணைவும் சீரும் இன்னீர் ஈனும்
+துணைதரு புணர்ச்சி தொல்புவி புரக்கும்
+குன்றும் கூதிரும் குலையின்
+நன்றும் ஆக்கமும் நலிந்து மாயுமே.
+
+[1_POEM_TRANSLITERATION]
+Malaimēl yāmam maimugil thazhuva
+Nilaikoḷ kūdhir muṉpaṉi niṟaiya
+Iṇaivum sīrum iṉṉīr īṉum
+Thuṇaidharu puṇarcchi tholpuvi purakkum
+Kuṉṟum kūdhirum kulaiyiṉ
+Naṉṟum ākkamum nalindhu māyumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- யாமம் = நள்ளிரவு (Midnight)
+- கூதிர் = குளிர்காலம் (Cool Autumn)
+- சீர் = ஒத்திசைவு (Alignment / Order)
+- புரக்கும் = காக்கும் (Protects / Sustains)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+குறிஞ்சி நிலத்தின் உயர்ந்த மலைமுகட்டில், அமைதியான நள்ளிரவுப் பொழுதில் (யாமம்) கார்முகில்கள் மலையைத் தழுவி நிற்கின்றன. நிலையான கூதிர் காலமும் (குளிர் பருவம்) முன்பனிப் பொழுதும் (பனிப் பருவம்) தவறாமல் வந்து நிறைகின்றன. இவ்வாறு நிலமும் காலமும் ஒன்றோடொன்று இணக்கத்துடனும் (இணைவு), துல்லியமான ஒத்திசைவுடனும் (சீர்) செயல்படும்போது, உயிர்களைக் காக்கும் இனிய ஊற்றுநீர் (இன்னீர்) பிறக்கிறது. ஒன்றையொன்று தாங்கும் இந்தக் கூட்டுப்படைப்பும் உயிரிணைவும் (துணைதரு புணர்ச்சி) பழமையான இப்பூமி முழுவதையும் காத்துப் போற்றுகிறது. ஆனால், பேராசையால் மலையும் (குன்று) அதன் குளிர்கால ஒழுங்கும் (கூதிர்) சிதைந்துபோனால், இயற்கையின் நலமும் அதன் படைப்பாற்றலும் (ஆக்கம்) வலிமை குன்றி அழிந்துவிடும்.
+
+[4_ENGLISH_EXPLANATION]
+High upon the mountain crest at midnight (Yamam), dark rain-bearing clouds embrace the peaks while steadfast autumn (Koothir) and early winter dew (Munpani) arrive in full seasonal rhythm. When land and time align with such quiet harmony (Inaivu) and order (Seer), they co-create sweet, life-giving headwaters (Inneer). This mutually sustaining symbiosis (Thunaidharu Punarcchi) nourishes and protects the ancient Earth far beyond the summit. Yet if the mountains are ravaged and the cool seasonal balance fractures, both ecological well-being and nature's creative power wither away and perish.
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+Mountains are not passive mounds of rock—they are Earth's high-altitude water engines built on alignment and co-creation. Cloud forests, cool seasonal cycles, and elevation work together in silent symbiosis to condense atmospheric moisture into the perennial springs that feed plains, farms, and cities downstream. When human activity disturbs this mountain Muthal Porul—through hill-slope deforestation, quarrying, unrestrained construction, and climate-driven warming—the union between summit and sky breaks. The result is never confined to the hills: it triggers landslides, flash floods, dried headwater rivers, and collapsing biodiversity across entire river basins.
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+உயர்ந்த மலையும் உரிய பருவமும் இணைந்து படைக்கும் நீரே, உலக உயிர்களின் கூட்டு வாழ்வைக் காக்கும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+When elevation and season align in silent symbiosis, what is born at the summit sustains the entire living world.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'மாயுமே' (Egara Eeru — signature Asiriyappa close) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: மலைமேல் (புளிமா) | யாமம் (தேமா) | மைமுகில் (கூவிளம்) | தழுவ (புளிமா)
+  L2: நிலைகொள் (புளிமா) | கூதிர் (தேமா) | முன்பனி (கூவிளம்) | நிறைய (புளிமா)
+  L3: இணைவும் (புளிமா) | சீரும் (தேமா) | இன்னீர் (தேமா) | ஈனும் (தேமா)
+  L4: துணைதரு (கருவிளம்) | புணர்ச்சி (புளிமா) | தொல்புவி (கூவிளம்) | புரக்கும் (புளிமா)
+  L5: குன்றும் (தேமா) | கூதிரும் (கூவிளம்) | குலையின் (புளிமா)
+  L6: நன்றும் (தேமா) | ஆக்கமும் (கூவிளம்) | நலிந்து (புளிமா) | மாயுமே (கூவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : Every internal linkage across all 6 lines is pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS (17/17 internal bonds)
+Couplet Rhyme (Edugai)  : L1-L2: மலைமேல் / நிலைகொள் | L3-L4: இணைவும் / துணைதரு | L5-L6: குன்றும் / நன்றும் | STATUS: PASS (Exact vowel-length match)
+Alliteration (Monai)    : L1: மலைமேல்/மைமுகில் | L2: நிலைகொள்/நிறைய | L3: இணைவும்/இன்னீர்/ஈனும் | L4: துணைதரு/தொல்புவி & புணர்ச்சி/புரக்கும் | L5: குன்றும்/கூதிரும்/குலையின் | L6: நன்றும்/நலிந்து | STATUS: PASS (All 6 lines)
+Muthal Porul Verification:
+  - நிலம் (Land)         : மலை, குன்று (Mountains & High Peaks)
+  - பெரும்பொழுது (Season) : கூதிர், முன்பனி (Cool Autumn & Early Dew)
+  - சிறுபொழுது (Time)   : யாமம் (Midnight)
+  - Karupporul Exclusion : Flora (Kurinji bloom), bees, honey, and mountain wildlife cleanly reserved for P-06 | STATUS: PASS
+
+[POEM_END]
