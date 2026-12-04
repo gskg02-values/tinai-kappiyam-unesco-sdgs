@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- PURPOSE: Core document encoding & mobile responsiveness -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The World Tinai Kappiyam | Ecological Literacy & Timeless Wisdom</title>
+  <meta
+    name="description"
+    content="Fifty Nerisai Asiriyappa poems inspired by Tolkappiyam—a public-good ecological literacy resource for ESD for 2030, UN SDGs, and UNESCO 2027."
+  />
+
+  <!-- PURPOSE: Lightweight premium typography (Editorial Serif + Modern Sans + Classical Tamil) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Tamil:wght@400;500;600&family=Noto+Serif+Tamil:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- PURPOSE: Link our separated stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-tinai="kurinji">
+
+  <!-- =========================================================================
+       SECTION 1: HEADER (Left Logo + 2-Line Motto | Center Title | Right Hamburger)
+       ========================================================================= -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <!-- PURPOSE: Left Logo slot (logo.jpg) with fallback & 2-line motto directly underneath -->
+      <a href="#top" class="brand-logo" aria-label="The World Tinai Kappiyam Home">
+        <img
+          id="siteLogo"
+          src="assets/images/logo.jpg"
+          alt="The World Tinai Kappiyam Logo"
+          onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';"
+        />
+        <div id="logoFallback" class="logo-fallback" style="display:none;" aria-hidden="true">
+          <span>திணை</span>
+        </div>
+
+        <!-- PURPOSE: 2-line signature tagline anchored beneath the logo -->
+        <div class="logo-motto">
+          <span class="motto-line-1">MOST OBSERVE NATURE</span>
+          <span class="motto-line-2">WE DECODE ITS BLUEPRINT</span>
+        </div>
+      </a>
+
+      <!-- PURPOSE: Center monumental title & subtitle (populated dynamically from data/datas.js) -->
+      <div class="brand-title-group">
+        <p class="tamil-super-title" id="siteTitleTamil">உலகத் திணைக் காப்பியம்</p>
+        <h1 class="site-title" id="siteTitleEng">THE WORLD TINAI KAPPIYAM</h1>
+        <p class="site-subtitle" id="siteSubtitle">
+          Tolkappiyam Reawakened for Timeless Human &amp; Planetary Wisdom
+        </p>
+
+<!-- PURPOSE: Additional 4th-line sub-header beneath the main subtitle -->
+        <p class="site-sub-tagline">
+          Epic length is measured by the size of the truth, not by the number of papers
+        </p>
+
+      </div>
+
+      <!-- PURPOSE: Right minimalist 3-line Hamburger button -->
+      <button
+        id="menuToggle"
+        class="hamburger-btn"
+        aria-label="Open Navigation Menu"
+        aria-expanded="false"
+        aria-controls="navDrawer"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       SECTION 2: SLIDE-OUT NAVIGATION DRAWER (About, Mission, Vision, Author, Other Topics)
+       ========================================================================= -->
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+  <nav id="navDrawer" class="nav-drawer" aria-label="Primary Navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-label">EXPLORE</span>
+      <button id="drawerClose" class="icon-close" aria-label="Close Menu">&times;</button>
+    </div>
+
+    <!-- PURPOSE: Opens editorial reading modals powered by MENU_PAGES in data/datas.js -->
+    <ul class="drawer-links">
+      <li><button class="nav-modal-trigger" data-page="about">About</button></li>
+      <li><button class="nav-modal-trigger" data-page="mission">Mission</button></li>
+      <li><button class="nav-modal-trigger" data-page="vision">Vision</button></li>
+      <li><button class="nav-modal-trigger" data-page="author">About the Author</button></li>
+      <li><button class="nav-modal-trigger" data-page="topics">Other Topics &amp; UNESCO / SDGs</button></li>
+    </ul>
+
+    <div class="drawer-footer">
+      <p>Public Good Resource · Open Ecological Literacy</p>
+      <p class="drawer-tags">ESD for 2030 · UN SDGs · UNESCO 2027</p>
+    </div>
+  </nav>
+
+  <!-- =========================================================================
+       SECTION 3: FULL-WIDTH HERO BANNER (UNCROPPED) + LIVE 50-POEM COUNTER BAR
+       ========================================================================= -->
+  <section id="top" class="hero-section" aria-label="Hero Banner and Progress Counter">
+    <!-- PURPOSE: Displays full hero-image.jpg edge-to-edge without cropping -->
+    <div class="hero-artwork-wrap">
+      <img
+        id="heroImg"
+        class="hero-bg-img"
+        src="assets/images/hero-image.jpg"
+        alt="The Five Tinai – Nature's Living Classifications"
+        onerror="this.parentElement.style.display='none';"
+      />
+    </div>
+
+    <!-- PURPOSE: Docked red-soil status strip with Public Good badges & live X / 50 counter -->
+    <div class="hero-status-bar">
+      <div class="hero-content container">
+        <div class="hero-badges">
+          <span class="pill-badge">Public Good Resource</span>
+          <span class="pill-badge">ESD for 2030 · UN SDGs · UNESCO 2027</span>
+        </div>
+
+        <!-- PURPOSE: Automated 50-poem & 10-summary counter (calculated dynamically from data/datas.js) -->
+        <div class="counter-widget" aria-live="polite">
+          <div class="counter-top">
+            <span class="counter-kicker">CANON PROGRESS · 50 SUTRAS</span>
+            <span class="counter-fraction">
+              <strong id="craftedCount">00</strong>
+              <span class="counter-divider">/</span>
+              <span id="totalGoal">50</span>
+              <small>Poems Crafted</small>
+            </span>
+          </div>
+
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="50" id="progressBarAria">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+
+          <div class="counter-meta">
+            <span id="progressPercent">0% Complete</span>
+            <span id="summaryCounterMeta">00/10 Pillar Summaries</span>
+            <span>5 Uripporuls × 2 Poruls × 5 Tinais</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION 4: 3-TIER 50-POEM MATRIX NAVIGATOR (5 URIPPORULS × 2 PORULS × 5 TINAIS + SUMMARY)
+       PURPOSE: Maps all 50 poems + 10 Pillar Summaries into clickable, auto-updating tabs.
+       ========================================================================= -->
+  <section class="matrix-nav-bar" aria-label="50-Poem Tinai Matrix Navigation">
+    <div class="container matrix-nav-inner">
+
+      <!-- TIER 1: 5 URIPPORUL CHAPTER TABS (Injected dynamically by js/script.js) -->
+      <div class="matrix-tier">
+        <div class="tier-header">
+          <span class="tier-label">STEP 1 · URIPPORUL (உரிப்பொருள் · 5 HUMAN EXPERIENCES)</span>
+          <span class="tier-hint">Select a chapter (10 poems + 2 summaries each)</span>
+        </div>
+        <div class="uripporul-tabs" id="uripporulTabs" role="tablist" aria-label="Select Uripporul Chapter"></div>
+      </div>
+
+      <!-- TIER 2: 2 PORUL DIMENSIONS (A. MUTHAL PORUL / B. KARUPPORUL) + SEQUENTIAL CONTROLS -->
+      <div class="matrix-tier matrix-tier-split">
+        <div class="porul-group">
+          <span class="tier-label">STEP 2 · PORUL DIMENSION (பொருள் · A &amp; B)</span>
+          <div class="porul-tabs" id="porulTabs" role="tablist" aria-label="Select Porul Dimension"></div>
+        </div>
+
+        <!-- PURPOSE: Continuous sequential navigation across all crafted poems & summaries -->
+        <div class="poem-nav-controls" aria-label="Quick Navigate Crafted Poems">
+          <button id="prevBtn" class="nav-arrow-btn" aria-label="Previous Crafted Poem">&larr; Prev</button>
+          <select id="poemSelect" class="poem-select" aria-label="Jump to Crafted Poem or Summary"></select>
+          <button id="nextBtn" class="nav-arrow-btn" aria-label="Next Crafted Poem">Next &rarr;</button>
+        </div>
+      </div>
+
+      <!-- TIER 3: 5 TINAI LANDSCAPE SLOTS + 6TH PILLAR CLOSING SUMMARY SLOT -->
+      <div class="matrix-tier">
+        <div class="tier-header">
+          <span class="tier-label">STEP 3 · TINAI LANDSCAPE &amp; PILLAR SUMMARY (ஐந்திணை + சுருக்கம்)</span>
+          <span class="tier-legend">
+            <span class="legend-dot is-crafted"></span> Crafted
+            <span class="legend-dot is-upcoming"></span> Forthcoming
+          </span>
+        </div>
+        <div class="tinai-slot-tabs" id="tinaiTabs" role="tablist" aria-label="Select Tinai Landscape Poem or Pillar Summary"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION 5: MAIN SHOWCASE (CRAFTED POEM | FORTHCOMING PREVIEW | PILLAR SUMMARY)
+       ========================================================================= -->
+  <main class="main-showcase container" id="poemCard">
+
+    <!-- =======================================================================
+         5A. ACTIVE CRAFTED POEM CONTAINER (Shown when selected slot exists in data/datas.js)
+         ======================================================================= -->
+    <div id="poemShowcaseWrap" class="poem-showcase-wrap">
+
+      <!-- PURPOSE: 1-Line Classification Stamp (from poem.stamp in data/datas.js) -->
+      <div class="classification-stamp" id="poemBadge"></div>
+
+      <!-- PURPOSE: Centered Introduction / Landscape Artwork Frame -->
+      <figure class="intro-image-frame">
+        <img id="poemImg" src="" alt="" />
+        <!-- PURPOSE: Artistic fallback displayed automatically if intro-pXX.jpg is not uploaded yet -->
+        <div id="poemImgFallback" class="intro-image-fallback" hidden>
+          <span class="fallback-tinai-tamil" id="fallbackTamil"></span>
+          <span class="fallback-tinai-eng" id="fallbackEng"></span>
+          <span class="fallback-hint">Place artwork in assets/images/ to display here</span>
+        </div>
+        <figcaption id="poemImgCaption" class="image-caption"></figcaption>
+      </figure>
+
+      <!-- PURPOSE: Dynamic [POEM_START] Archival Blueprint Specification
+           (Automatically adapts between Muthal Porul fields & 8 Karupporul fields via js/script.js) -->
+      <section class="poem-blueprint-card" aria-label="Poem Classification and Ecological Blueprint">
+        <div class="blueprint-header">
+          <span class="blueprint-kicker" id="blueprintKicker">TINAI ARCHIVAL BLUEPRINT · திணைப் பதிவேடு</span>
+          <span class="blueprint-id-pill" id="bpId">P-01</span>
+        </div>
+
+        <dl class="blueprint-grid" id="blueprintGrid"></dl>
+      </section>
+
+      <!-- PURPOSE: Monumental 6-Line Nerisai Asiriyappa Centerpiece -->
+      <article class="poem-stage" aria-label="Six-Line Nerisai Asiriyappa Poem">
+        <header class="poem-stage-header">
+          <span class="meter-tag" id="poemMeterTag">Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)</span>
+          <h2 class="poem-heading" id="poemHeading">பாடல் 01 (Poem 01)</h2>
+          <div class="ornamental-rule" aria-hidden="true"><span>❖</span></div>
+        </header>
+
+        <!-- PURPOSE: JavaScript injects the 6 Tamil lines here (Line 5 gets the fracture-line accent) -->
+        <div class="poem-lines-box" id="poemLines"></div>
+
+        <!-- PURPOSE: Collapsible Phonetic Transliteration toggle -->
+        <div class="poem-tools">
+          <button id="translitToggle" class="subtle-toggle-btn" aria-expanded="false">
+            Show Phonetic Transliteration
+          </button>
+        </div>
+
+        <div id="poemTranslit" class="poem-translit" hidden></div>
+
+        <!-- PURPOSE: Micro-Glossary (அருஞ்சொற்பொருள்) chips -->
+        <div class="glossary-bar">
+          <span class="glossary-title">அருஞ்சொற்பொருள் · MICRO-GLOSSARY</span>
+          <div id="glossaryList" class="glossary-chips"></div>
+        </div>
+      </article>
+
+      <!-- PURPOSE: Dual-View Switcher (Reader View vs Scholar View) -->
+      <div class="view-switcher-wrap" role="tablist" aria-label="Switch between Reader View and Scholar View">
+        <button
+          id="tabReader"
+          class="view-tab-btn active"
+          role="tab"
+          aria-selected="true"
+          aria-controls="readerPanel"
+          data-view="reader"
+        >
+          <span class="tab-tamil">வாசகர் பார்வை</span>
+          <span class="tab-eng">Reader View</span>
+        </button>
+        <button
+          id="tabScholar"
+          class="view-tab-btn"
+          role="tab"
+          aria-selected="false"
+          aria-controls="scholarPanel"
+          data-view="scholar"
+        >
+          <span class="tab-tamil">புலவர் பார்வை</span>
+          <span class="tab-eng">Scholar View · Prosody Audit</span>
+        </button>
+      </div>
+
+      <!-- PANEL A: READER VIEW (Tamil & Eng Framed Cards + Forest Green Thinking + Quote) -->
+      <section id="readerPanel" class="explanation-panel view-panel" role="tabpanel" aria-labelledby="tabReader">
+        <div class="explanation-grid">
+          <div class="exp-column exp-tamil">
+            <h3>தமிழ் விளக்கம்</h3>
+            <p id="tamilExp"></p>
+          </div>
+          <div class="exp-column exp-english">
+            <h3>English Explanation</h3>
+            <p id="engExp"></p>
+          </div>
+        </div>
+
+        <!-- PURPOSE: Dark Forest Green Ecological Literacy / ESD Takeaway -->
+        <div class="green-thinking-box">
+          <div class="green-label">GREEN THINKING · பசுமைச் சிந்தனை (ESD &amp; Sustainability Lens)</div>
+          <p id="greenTakeaway"></p>
+        </div>
+
+        <!-- PURPOSE: Distilled One-Line Quote (சுருக்கப் பொன்மொழி) -->
+        <blockquote class="distilled-quote">
+          <span class="quote-kicker">சுருக்கப் பொன்மொழி · DISTILLED WISDOM</span>
+          <p class="quote-tamil" id="quoteTamil"></p>
+          <p class="quote-eng" id="quoteEng"></p>
+        </blockquote>
+      </section>
+
+      <!-- PANEL B: SCHOLAR VIEW (Full 7-Point யாப்பிலக்கணப் பின்னிணைப்பு Audit) -->
+      <section id="scholarPanel" class="scholar-panel view-panel" role="tabpanel" aria-labelledby="tabScholar" hidden>
+        <header class="scholar-header">
+          <div>
+            <span class="scholar-kicker" id="scholarSectionTitle">புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு</span>
+            <h3 class="scholar-title" id="scholarAuditTitle">Prosody &amp; Structural Audit Checkpoints</h3>
+          </div>
+          <span class="master-pass-badge">ALL 7 CHECKPOINTS · PASS</span>
+        </header>
+
+        <!-- PURPOSE: Audit Cards for Meter, Classical Ending, Asiriyathalai, Edugai, Monai -->
+        <div class="scholar-audit-grid" id="scholarGrid"></div>
+
+        <!-- PURPOSE: Dedicated L1-L6 Pure Iyarseer Foot Scan Manuscript Card -->
+        <div class="foot-scan-card">
+          <div class="audit-card-top">
+            <h4 class="audit-card-title">Pure Iyarseer Foot Scan (ஈரசைச்சீர் அலகிடல் · L1–L6)</h4>
+            <span class="status-pill" id="scholarFootScanStatus">PASS</span>
+          </div>
+          <div class="foot-scan-lines" id="scholarFootScanLines"></div>
+        </div>
+
+        <!-- PURPOSE: Muthal / Karupporul Verification & Exclusion Ledger -->
+        <div class="muthal-verify-card">
+          <div class="audit-card-top">
+            <h4 class="audit-card-title" id="scholarVerifyTitle">Porul Verification &amp; Exclusion Guardrail</h4>
+            <span class="status-pill" id="scholarMuthalStatus">PASS</span>
+          </div>
+          <div class="muthal-verify-grid" id="scholarMuthalGrid"></div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =======================================================================
+         5B. FORTHCOMING SLOT PLACEHOLDER CARD (Shown for uncrafted poems or summaries)
+         PURPOSE: Lets visitors explore the full 50-poem + 10-summary matrix cleanly.
+         ======================================================================= -->
+    <section id="upcomingCard" class="upcoming-card" aria-live="polite" hidden>
+      <span class="upcoming-pill" id="upcomingSlotId">P-11 · FORTHCOMING SUTRA</span>
+      <h2 class="upcoming-title" id="upcomingTitle">Iruthal · Muthal Porul × Kurinji</h2>
+      <p class="upcoming-meta" id="upcomingMeta"></p>
+      <div class="ornamental-rule" aria-hidden="true"><span>❖</span></div>
+      <p class="upcoming-desc" id="upcomingDesc">
+        This Nerisai Asiriyappa poem is scheduled in our 50-poem ecological canon. Once crafted and added to <code>data/datas.js</code>, this slot will automatically unlock with its full Tamil verse, bilingual explanation, Green Thinking takeaway, and 7-point Scholar Prosody Audit.
+      </p>
+      <button id="backToCraftedBtn" class="upcoming-cta-btn">
+        &larr; Return to Latest Crafted Poem
+      </button>
+    </section>
+
+    <!-- =======================================================================
+         5C. PILLAR CLOSING SUMMARY SHOWCASE (1A–5A & 1B–5B — 10 SUMMARIES)
+         PURPOSE: Displayed when clicking the 6th Summary button in Step 3.
+         ======================================================================= -->
+    <section id="summaryCard" class="summary-showcase" aria-live="polite" hidden>
+      <header class="summary-header">
+        <span class="summary-pill" id="sumBadge">SEC-1A · P-01 TO P-05</span>
+        <h2 class="summary-title-tamil" id="sumTitleTamil"></h2>
+        <h3 class="summary-title-eng" id="sumTitleEng"></h3>
+        <p class="summary-subtitle" id="sumSubtitle"></p>
+
+        <!-- PURPOSE: Classical 'ஏ' Ending Suite progression & optional Pillar Milestone badge -->
+        <div class="summary-ending-bar">
+          <span class="ending-label">CLASSICAL ‘ஏ’ ENDING SUITE:</span>
+          <span class="ending-chain" id="sumEndingSuite"></span>
+        </div>
+        <div class="summary-milestone-pill" id="sumMilestone" hidden></div>
+
+        <div class="ornamental-rule" aria-hidden="true"><span>❖</span></div>
+      </header>
+
+      <!-- PURPOSE: 1. Original Tolkappiyam vs Reawakened Vision comparison table -->
+      <div class="summary-block">
+        <h4 class="summary-block-title">1. Original Tolkappiyam vs. Reawakened Vision</h4>
+        <div class="table-scroll">
+          <table class="summary-table">
+            <thead>
+              <tr>
+                <th>Dimension</th>
+                <th>Classical Tolkappiyam</th>
+                <th>Reawakened Ulaga Tinai Kappiyam</th>
+              </tr>
+            </thead>
+            <tbody id="sumCompareBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- PURPOSE: 2. Five-Landscape Snapshot tracing Symbiosis, L5 Fracture, Crisis Mirror & Closing ஏ -->
+      <div class="summary-block">
+        <h4 class="summary-block-title">2. Five-Landscape Snapshot, Crisis Mirror &amp; Closing Verdicts</h4>
+        <div class="table-scroll">
+          <table class="summary-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Tinai Landscape</th>
+                <th id="sumSnapContextHead">Time &amp; Season</th>
+                <th>Living Symbiosis</th>
+                <th>Line 5 Fracture Beat</th>
+                <th>Modern Crisis Mirror</th>
+                <th>Closing ‘ஏ’</th>
+              </tr>
+            </thead>
+            <tbody id="sumSnapshotBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- PURPOSE: 3 & 4. Bilingual Tamil & English Multi-Paragraph Closing Synopses -->
+      <div class="explanation-grid">
+        <div class="exp-column exp-tamil summary-prose">
+          <h3>தமிழ் நிறைவுச் சுருக்கம்</h3>
+          <div id="sumTamilBox"></div>
+        </div>
+        <div class="exp-column exp-english summary-prose">
+          <h3>English Closing Synopsis</h3>
+          <div id="sumEngBox"></div>
+        </div>
+      </div>
+
+      <!-- PURPOSE: 5. Master Distilled Axiom for this 5-poem pillar -->
+      <blockquote class="summary-axiom-box">
+        <span class="quote-kicker" id="sumAxiomLabel">முதன்மைப் பொன்மொழி · MASTER DISTILLED AXIOM</span>
+        <p class="quote-tamil" id="sumAxiomTamil"></p>
+        <p class="quote-eng" id="sumAxiomEng"></p>
+      </blockquote>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       SECTION 6: EDITORIAL MODAL (Displays About, Mission, Vision, Author, Other Topics)
+       ========================================================================= -->
+  <div id="infoModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modalTitle">Title</h2>
+        <button id="modalClose" class="icon-close" aria-label="Close Dialog">&times;</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       SECTION 7: PUBLIC-GOOD FOOTER WITH MANIFESTO QUOTE & COVENANT LINE
+       ========================================================================= -->
+  <footer class="site-footer">
+    <!-- PURPOSE: Anchored cleanly to the top-right corner inside the footer, below the divider line -->
+    <a href="#top" class="back-to-top-tab" aria-label="Back to Top">
+      <span class="top-arrow" aria-hidden="true">&uarr;</span>
+      <span>BACK TO TOP</span>
+    </a>
+
+    <div class="container footer-inner">
+      <blockquote class="footer-quote">
+        <span class="footer-quote-mark" aria-hidden="true">“</span>
+        <p>A small book carrying a vast, unshakable law is also the most enduring way to reach a distracted world.</p>
+      </blockquote>
+
+      <div class="footer-divider" aria-hidden="true"></div>
+
+      <p class="footer-covenant">
+        &copy; Copyright 2026 &nbsp;|&nbsp; FOR PLANET &middot; FOR FUTURE &nbsp;|&nbsp; FOR LEGACY &middot; FOR CONTINUITY
+      </p>
+
+      <p class="footer-sub">
+        Open Public Good Resource for Ecological Literacy &middot; Supporting ESD for 2030, UN SDGs &amp; UNESCO 2027 &middot; Hosted on GitHub Pages
+      </p>
+    </div>
+  </footer>
+
+  <!-- PURPOSE: Load data FIRST, then 50-poem + 10-summary matrix automation engine SECOND -->
+  <script src="data/datas.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
