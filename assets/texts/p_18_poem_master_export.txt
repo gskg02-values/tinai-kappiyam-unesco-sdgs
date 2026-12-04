@@ -1,0 +1,91 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-18
+POEM_NUMBER   : பாடல் 18 (Poem 18)
+URIPPORUL     : இருத்தல் (Waiting: Steadfastness, Dormancy, Trust in Cycles & Continuity)
+PORUL_TYPE    : கருப்பொருள் (Natural & Cultural Elements)
+TINAI         : மருதம் (Fertile Agricultural Plains)
+DEITY         : வேந்தன் / இந்திரன் (Vendhan / Indran — Guardian of timely rains, river order & agrarian continuity)
+WATER         : ஆற்று நீர், கிணற்று நீர், குளம் — தண்குளம், சுவைப்புனல் (Cool village ponds, freshwater rivers & well-fed channels)
+TREES         : மருதம், காஞ்சி, வஞ்சி (Arjuna, Portia, Willow)
+FLOWERS       : தாமரை, குவளை, செங்கழுநீர் (Lotus, Water Lily, Red Water Lily)
+FAUNA         : எருமை, நீர்நாய் (Water Buffalo, River Otter)
+BIRDS         : நாரை, நீர்க்கோழி, அன்னம் (Stork, Waterhen, Swan)
+PEOPLE        : உழவர், உழத்தியர் (Farmers)
+FOOD          : செந்நெல், வெண்ணெல் — விதைமணி, அறுவடை (Seed-Paddy, Red & White Rice Harvest)
+STAMP         : P-18 · இருத்தல் (Waiting: Steadfastness, Dormancy, Trust in Cycles & Continuity) · கருப்பொருள் (Natural & Cultural Elements) · மருதம் (Fertile Agricultural Plains)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+தாமரை குவளை தண்குளம் அடங்க
+சேமமாய் மருதமும் சுவைப்புனல் விழைந்திடும்
+கழனியில் விதைமணி கவின்பெறக் கனிந்திட
+உழவொடு எருமை அன்னமும் உயர்ந்திடும்
+பொறுத்தலும் பொருளற வறண்டிடின்
+அறுவடை உயிர்நிலை அடிபட அழியுமே.
+
+[1_POEM_TRANSLITERATION]
+Thāmarai kuvaḷai thaṇkuḷam aḍaṅga
+Sēmamāy marudhamum suvaippuṉal vizhaindhiḍum
+Kazhaṉiyil vidhaimaṇi kaviṉpeṟak kaṉindhiḍa
+Uzhavoḍu erumai aṉṉamum uyarndhiḍum
+Poṟutthalum poruḷaṟa vaṟaṇḍiḍiṉ
+Aṟuvaḍai uyirnilai aḍipaḍa azhiyumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- தண்குளம் அடங்க = குளிர்ந்த குளத்தின் சேற்றுக்குள் உயிர்ப்பை அடக்கி ஒடுங்கி இருக்க (Resting Dormant Beneath Cool Pond Silt)
+- சேமமாய் = சிதையாமல் பாதுகாப்பாக நிலைத்திருந்து (Safely Intact / Preserved in Steadfastness)
+- சுவைப்புனல் = ஆற்று மற்றும் கிணற்று நன்னீர் (Sweet Freshwater of Rivers & Wells)
+- விதைமணி = செந்நெல், வெண்ணெல் விதை நெல்மணிகள் (Seed-Grains of Red & White Paddy)
+- பொருளற = காத்திருப்பின் பயனும் அர்த்தமும் அற்றுப்போக (Losing All Meaning and Fulfillment)
+- அடிபட அழியுமே = வேரோடு சிதைந்து அழிவை நோக்கிச் செல்லும் (Is Uprooted and Perishes Into Destruction)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+மருத நிலத்துத் தாமரை, குவளை, செங்கழுநீர் ஆகிய நீர்ப்பூக்களின் கிழங்குகள் வறண்ட நாட்களில் குளிர்ந்த குளத்துச் சேற்றுக்குள் (தண்குளம்) உயிர்ப்பை அடக்கி அமைதியாக ஒடுங்கி இருக்கின்றன (அடங்க). ஆற்றங்கரையில் நிற்கும் மருதம், வஞ்சி, காஞ்சி மரங்களும் சிதையாமல் உறுதியாகப் பாதுகாப்பாக நிலைத்து நின்று (சேமமாய் மருதமும்) நன்னீர்ப் பெருக்கு வரும் காலத்தை நம்பிக்கையோடு எதிர்நோக்குகின்றன (சுவைப்புனல் விழைந்திடும்). அக்காத்திருப்பு பருவச் சுழற்சியால் நிறைவேறி, வயல்கழனியில் (கழனியில்) விதைக்கப்பட்ட செந்நெல், வெண்ணெல் விதைமணிகள் (விதைமணி) அவசரப்படாமல் அழகுறப் பக்குவப்பட்டுக் கனியும்போது (கவின்பெறக் கனிந்திட), உழவர் உழத்தியரொடு (உழவொடு) எருமை, நீர்நாய், நாரை, நீர்க்கோழி, அன்னம் (எருமை அன்னமும்) ஆகிய அனைத்து மருதக் கருப்பொருட்களும் சிதையாமல் செழித்து உயர்கின்றன (உயர்ந்திடும்). ஆனால், அத்தகைய நெடிய பொறுமையும் காத்திருப்பும் (பொறுத்தலும்) எந்தப் பயனுமின்றிப் பொருளற்றுப் போகுமாறு (பொருளற) ஆறுகளும் குளங்களும் வறண்டு போய்விட்டால் (வறண்டிடின்), அறுவடை வளத்தோடு (அறுவடை) அந்தக் கருப்பொருட்கள் அனைத்தின் உயிர்நிலையும் வேரோடு அடிபட்டு அழிவை நோக்கி முற்றிலும் அழிந்துவிடும் (உயிர்நிலை அடிபட அழியுமே).
+
+[4_ENGLISH_EXPLANATION]
+As lotus (Thamarai), water lily (Kuvalai), and red lily rhizomes sleep dormant beneath the silt of cool village ponds (Thankulam Adanga), steadfast Marutham (Arjuna), Vanchi, and Kanchi trees remain safely intact (Semamaay), trusting the seasonal return of sweet freshwater rivers and wells (Suvaippunal Vizhaindhidum). When that patient cycle is honored and seed-paddy (Vidhaimani) matures gracefully across the fields (Kazhaniyil Kavinperak Kanindhida), farmers (Uzhavodu), water buffaloes (Erumai), river otters, storks, waterhens, and swans (Annamum) all thrive together intact (Uyarndhidum). Yet if patient waiting itself (Porutthalum) turns barren and meaningless (Porulara) as waters dry up (Varandidin), both the harvest (Aruvadai) and the living foundation of every Marutham element (Uyirnilai) are uprooted and march toward total destruction (Adipada Azhiyume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+Agricultural wetlands (Marutham) survive on an ancient ecological contract: dormancy and patience keep every living element intact, provided the water cycle returns to reward them. Lotus and Kuvalai rhizomes wait silently in dry tank beds until pond water refills; riverbank Marutham, Vanchi, and Kanchi trees anchor bunds across dry spells; native Sen-nel and Ven-nel seed grains wait patiently for soil moisture before ripening; and farmers (Uzhavar), water buffaloes (Erumai), river otters (Neernaai), storks (Naarai), and swans (Annam) depend on that unbroken seasonal rhythm. Today, river diversion, dried-up village ponds (ஏரி, குளம்), toxic agricultural runoff, and destabilized monsoons render nature's patience fruitless (பொறுத்தலும் பொருளற வறண்டிடின்). When waiting no longer brings clean water back, the biological purpose of seeds, wetland flora, aquatic birds, and farming heritage evaporates—accelerating the entire agrarian web from quiet dormancy into structural collapse (அடிபட அழியுமே).
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+குளத்தில் அடங்கும் தாமரையும் கழனியில் கனியும் விதைமணியும் உழவோடு உயரும்; ஆனால் பொறுத்தல் பொருளற வறண்டால் அறுவடையும் உயிர்நிலையும் அடிபட அழியும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+Dormant lotuses, steadfast river trees, ripening paddy, wildlife, and farmers stay intact when patience is rewarded—when waiting turns fruitless and waters dry, the entire living foundation perishes from the root.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'அழியுமே' (Egara Eeru — directly expressing root-level ecological destruction when waiting turns fruitless; 100% distinct from all 17 prior endings P-01 through P-17) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: தாமரை (கூவிளம்) | குவளை (புளிமா) | தண்குளம் (கூவிளம்) | அடங்க (புளிமா)
+  L2: சேமமாய் (கூவிளம்) | மருதமும் (கருவிளம்) | சுவைப்புனல் (கருவிளம்) | விழைந்திடும் (கருவிளம்)
+  L3: கழனியில் (கருவிளம்) | விதைமணி (கருவிளம்) | கவின்பெறக் (கருவிளம்) | கனிந்திட (கருவிளம்)
+  L4: உழவொடு (கருவிளம்) | எருமை (புளிமா) | அன்னமும் (கூவிளம்) | உயர்ந்திடும் (கருவிளம்)
+  L5: பொறுத்தலும் (கருவிளம்) | பொருளற (கருவிளம்) | வறண்டிடின் (கருவிளம்)
+  L6: அறுவடை (கருவிளம்) | உயிர்நிலை (கருவிளம்) | அடிபட (கருவிளம்) | அழியுமே (கருவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: தாமரை / சேமமாய் | L3-L4: கழனியில் / உழவொடு | L5-L6: பொறுத்தலும் / அறுவடை | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: தாமரை/தண்குளம் | L2: சேமமாய்/சுவைப்புனல் | L3: கழனியில்/கவின்பெறக்/கனிந்திட (triple) | L4: உழவொடு/உயர்ந்திடும் | L5: பொறுத்தலும்/பொருளற | L6: அறுவடை/அடிபட/அழியுமே (triple) | STATUS: PASS (All 6 lines)
+Karupporul Verification :
+  - Water & Flora        : தண்குளம், சுவைப்புனல், தாமரை, குவளை, மருதம்
+  - Fauna & Birds        : எருமை, அன்னம்
+  - People & Food        : உழவர், விதைமணி, அறுவடை
+  - Behavioral Iruthal   : Expresses Waiting purely through lived action (தண்குளம் அடங்க, சேமமாய் சுவைப்புனல் விழைந்திடும், விதைமணி கவின்பெறக் கனிந்திட, பொறுத்தலும் பொருளற வறண்டிடின்)
+  - Muthal Porul Exclusion: Marutham's space/time markers (வைகறை, அறுவகைப் பருவமும், வண்டல்) cleanly reserved for P-03 & P-13 | STATUS: PASS
+
+[POEM_END]

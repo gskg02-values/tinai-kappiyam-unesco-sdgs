@@ -1,0 +1,95 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-19
+POEM_NUMBER   : பாடல் 19 (Poem 19)
+URIPPORUL     : இருத்தல் (Waiting: Steadfastness, Dormancy, Trust in Cycles & Continuity)
+PORUL_TYPE    : கருப்பொருள் (Natural & Cultural Elements)
+TINAI         : நெய்தல் (Seashore & Coastal Region)
+DEITY         : வருணன் (Varunan — Guardian of ocean balance, winds & coastal cycles)
+WATER         : மணற்கிணறு, உவர்க்கழி — கடுவுவர், நெடுங்கழி, மணற்கரை (Saline tides, vast backwaters/lagoons & freshwater-holding sandy shores)
+TREES         : புன்னை, ஞாழல், கண்டல் (Laurelwood, Coastal Cassia, Mangrove)
+FLOWERS       : நெய்தல், தாழை, முண்டகம் (Blue Water Lily, Screwpine, Mundagam)
+FAUNA         : முதலை, சுறா, நண்டு — இளமீன் (Crocodile, Shark, Crab & Juvenile Nursery Fish)
+BIRDS         : கடற்காகம், அன்றில் (Seagull, Coastal Curlew/Ibis)
+PEOPLE        : பரதவர், பரத்தியர், நுளையர் (Fisherfolk, Salt Makers)
+FOOD          : மீன், உப்புக்குப் பெற்ற பொருள் — இளமீன், அளம் (Juvenile & Mature Fish, Salt-Pan Harvest)
+STAMP         : P-19 · இருத்தல் (Waiting: Steadfastness, Dormancy, Trust in Cycles & Continuity) · கருப்பொருள் (Natural & Cultural Elements) · நெய்தல் (Seashore & Coastal Region)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+கடுவுவர் பொறுத்துக் கண்டலும் உறைந்திட
+நெடுங்கழி அலைவலி நெறிப்படத் தணித்திடும்
+இளமீன் அன்றிலும் இயல்புறக் கனிந்திட
+அளமொடு பரதவர் அமைதியில் நிலைப்பர்
+வேரொடு மணற்கரை வழுவின்
+ஊரகம் உயிர்வளம் உலைவுறக் கவிழுமே.
+
+[1_POEM_TRANSLITERATION]
+Kaḍuvuvar poṟutthuk kaṇḍalum uṟaindhiḍa
+Neḍuṅkazhi alaivali neṟippaḍat thaṇitthiḍum
+Iḷamīṉ aṉṟilum iyalpuṟak kaṉindhiḍa
+Aḷamoḍu paradhavar amaidhiyil nilaippar
+Vēroḍu maṇaṟkarai vazhuviṉ
+Ūragam uyirvaḷam ulaivuṟak kavizhumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- கடுவுவர் = மற்ற மரங்களை வாட்டும் கடலின் கடுமையான உப்புநீர் (Harsh Coastal Salinity / Brine)
+- கண்டல் = உவர்நீரில் ஆழவேரூன்றி நிலைக்கும் அலையாத்தி மரம் (Mangrove Tree)
+- உறைந்திட = சலியாது ஆழமாய்த் தங்கி நிலைத்திருக்க (To Abide Steadfastly Deep in Place)
+- நெடுங்கழி = கடற்கரை நெடுகப் பரந்திருக்கும் உவர்க்கழிப் பின்னீர்வெளி (Vast Coastal Backwater / Lagoon)
+- அலைவலி நெறிப்படத் தணித்திடும் = சீறி வரும் கடலலைகளின் வேகத்தை ஒழுங்குற அமைதிப்படுத்தும் (Steadily Absorbs and Calms the Force of Ocean Waves)
+- இளமீன் = அலையாத்தி வேர்களில் வளரும் இளம் மீன் குஞ்சுகள் (Juvenile Fish / Nursery Fry)
+- இயல்புறக் கனிந்திட = அவசரமின்றித் தம் இயற்கைச் சுழற்சியில் பக்குவப்பட்டு முதிர (To Mature Naturally at Their Unhurried Pace)
+- அளமொடு = வெயிலில் மெல்ல உப்பு விளையும் உப்பளங்களோடு (Alongside Slow Sun-Evaporated Salt Pans)
+- வழுவின் = இயற்கை ஒழுங்கிலிருந்து பிறழ்ந்து சிதைந்தால் (If They Slip Out of Alignment / Falter)
+- கவிழுமே = புயலில் படகுபோல் தலைகீழாய்க் கவிழ்ந்து அழியும் (Capsizes / Overturns in Ruin)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+மற்ற மரங்களை வாட்டிவிடும் கடுமையான கடல் உப்புநீரைச் (கடுவுவர்) சலியாது பொறுத்துக்கொண்டு (பொறுத்துக்), அலையாத்திக் கண்டல் மரங்களும் (கண்டலும்), புன்னை, ஞாழல், தாழை, நெய்தல் தாவரங்களும் கடலோரச் சேற்றில் உறுதியாக நிலைத்துத் தங்கி வாழும்போது (உறைந்திட), நீண்டு பரந்திருக்கும் உவர்க்கழிப் பின்னீர்வெளிகளும் (நெடுங்கழி) ஏரிகளும் கடலிலிருந்து சீறி வரும் அலைகளின் பேராற்றலை ஒழுங்காகத் தணித்துச் சமன்செய்கின்றன (அலைவலி நெறிப்படத் தணித்திடும்). அந்த அமைதியான வேர்க்காப்புப் புகலிடத்தில், இளம் மீன் குஞ்சுகளும் (இளமீன்), நண்டு, சுறா, முதலை முதலிய கடலுயிர்களும், அன்றில் மற்றும் கடற்காகப் பறவைகளும் (அன்றிலும்) தம் இனப்பெருக்கக் காலச் சுழற்சியில் எவ்விதக் குறுக்கீடுமின்றி இயல்பாகப் பக்குவப்பட்டு முதிர்ச்சி அடையும்போது (இயல்புறக் கனிந்திட), மீன்பிடித் தடைக்காலத்தையும் வெயிலில் மெல்ல உப்பு விளையும் உப்பளக் காலத்தையும் (அளமொடு) மதித்து வாழும் பரதவர், நுளையர் மக்கள் (பரதவர்) தலைமுறை தாண்டி அமைதியோடு நிலைத்து வாழ்கிறார்கள் (அமைதியில் நிலைப்பர்). ஆனால், கடலோரக் காப்பரணாகிய அலையாத்தி வேர்களொடு (வேரொடு) நன்னீரைத் தேக்கும் மணற்கிணற்றுக் கடற்கரையும் (மணற்கரை) தம் இயற்கை ஒழுங்கிலிருந்து பிறழ்ந்து வழுவிவிட்டால் (வழுவின்), கடற்கரைப் பட்டினங்களும் பாக்கங்களுமான மனித ஊரகமும் (ஊரகம்) கடல்சார் உயிர்வளமும் (உயிர்வளம்) நிலைகுலைந்து (உலைவுற), புயலில் சிக்கிய படகுபோல் முற்றிலும் கவிழ்ந்து அழிந்துவிடும் (கவிழுமே).
+
+[4_ENGLISH_EXPLANATION]
+As hardy coastal mangroves (Kandal)—alongside Punnai, Gnaazhal, Thaazhai, and Neithal flora—steadfastly endure harsh marine brine (Kaduvuvar Porutthu) and abide rooted in tidal mud (Uraindhida), sprawling backwaters and lagoons (Nedungkazhi) quietly absorb and calm the pounding force of ocean waves in steady order (Alaivali Nerippadat Thanitthidum). Within that patient living refuge, juvenile fish (Ilameen), crabs, marine fauna, and coastal curlews (Andrilum) mature naturally at their own unhurried pace (Iyalpurak Kanindhida); honoring seasonal breeding pauses and the slow solar rhythm of salt pans (Alamodu), fisherfolk communities (Parathavar) abide in calm, generational continuity (Amaidhiyil Nilaippar). Yet if mangrove roots (Verodu) and coastal sand barriers hosting freshwater wells (Manarkarai) slip out of alignment (Vazhuvin), coastal settlements (Ooragam) and marine biodiversity (Uyirvalam) are thrown into turmoil (Ulaivura) and capsize like an unshielded vessel in a storm (Kavizhume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+Coastal mangroves (Kandal), backwaters (Nedungkazhi / Uvarkkazhi), lagoons, and sand-dune barriers (Manarkarai) reveal the quiet power of Iruthal: enduring harsh conditions without breaking so an entire coastal civilization can thrive. Mangroves tolerate intense salinity (கடுவுவர் பொறுத்து) that kills inland trees, locking down shifting silt, capturing immense "blue carbon," and breaking cyclone wave energy (அலைவலி நெறிப்படத் தணித்திடும்). Beneath their submerged roots, backwater lagoons act as calm, dormant nurseries where juvenile fish (இளமீன்), shrimp, and crabs grow safely before entering the open ocean—meaning deep-sea fisheries depend directly on leaving coastal nurseries undisturbed. Traditional Parathavar and Nulaiyar livelihoods endured across centuries by mirroring that patience: respecting breeding bans, guarding freshwater sand-wells (மணற்கிணறு) from saltwater intrusion, and waiting calmly on sun and wind in salt pans (அளம்). When coastal encroachment, destructive aquaculture, port dredging, untreated effluents, and sand mining break mangrove roots and choke backwaters (வேரொடு மணற்கரை வழுவின்), the misalignment hits four ways at once—fish stocks collapse, coastal groundwater turns saline, cyclones slam unbuffered into towns, and coastal life capsizes (ஊரகம் உயிர்வளம் உலைவுறக் கவிழுமே).
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+கடுவுவர் பொறுத்து உறைந்திடும் கண்டலும் அலைவலி தணிக்கும் நெடுங்கழியும் இளமீன் கனியக் காக்கும் அமைதியுமே கடற்கரை வாழ்வு; வேரும் மணற்கரையும் வழுவினால் ஊரும் உயிர்வளமும் கவிழும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+Mangroves enduring harsh brine, backwaters calming wave fury, and patient stewardship letting juvenile marine life mature sustain the coast—break those roots and shores, and both towns and ocean life capsize.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'கவிழுமே' (Egara Eeru — evoking coastal towns and ecosystems capsizing like a ship in unshielded seas; 100% distinct from all 18 prior endings P-01 through P-18) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: கடுவுவர் (கருவிளம்) | பொறுத்துக் (புளிமா) | கண்டலும் (கூவிளம்) | உறைந்திட (கருவிளம்)
+  L2: நெடுங்கழி (கருவிளம்) | அலைவலி (கருவிளம்) | நெறிப்படத் (கருவிளம்) | தணித்திடும் (கருவிளம்)
+  L3: இளமீன் (புளிமா) | அன்றிலும் (கூவிளம்) | இயல்புறக் (கருவிளம்) | கனிந்திட (கருவிளம்)
+  L4: அளமொடு (கருவிளம்) | பரதவர் (கருவிளம்) | அமைதியில் (கருவிளம்) | நிலைப்பர் (புளிமா)
+  L5: வேரொடு (கூவிளம்) | மணற்கரை (கருவிளம்) | வழுவின் (புளிமா)
+  L6: ஊரகம் (கூவிளம்) | உயிர்வளம் (கருவிளம்) | உலைவுறக் (கருவிளம்) | கவிழுமே (கருவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: கடுவுவர் / நெடுங்கழி | L3-L4: இளமீன் / அளமொடு | L5-L6: வேரொடு / ஊரகம் (வருக்க எதுகை) | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: கடுவுவர்/கண்டலும் | L2: நெடுங்கழி/நெறிப்படத் | L3: இளமீன்/இயல்புறக் | L4: அளமொடு/அமைதியில் | L5: வேரொடு/வழுவின் | L6: ஊரகம்/உயிர்வளம்/உலைவுறக் (triple) | STATUS: PASS (All 6 lines)
+Karupporul Verification :
+  - Water & Flora        : கடுவுவர், நெடுங்கழி, மணற்கரை, கண்டல், வேரொடு
+  - Fauna & Birds        : இளமீன், அன்றில்
+  - People & Food        : பரதவர், அளம், ஊரகம்
+  - Behavioral Iruthal   : Expresses Waiting purely through lived action (கடுவுவர் பொறுத்து உறைந்திட, நெறிப்படத் தணித்திடும், இயல்புறக் கனிந்திட, அமைதியில் நிலைப்பர்)
+  - Muthal Porul Exclusion: Neithal's space/time markers (எற்பாடு, அறுவகைப் பருவமும்) cleanly reserved for P-04 & P-14 | STATUS: PASS
+
+[POEM_END]
