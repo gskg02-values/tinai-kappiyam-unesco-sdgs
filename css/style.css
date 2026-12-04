@@ -1,0 +1,1858 @@
+/* ============================================================================
+   1. DESIGN TOKENS (DARK GOLDEN-BROWN RED SOIL / SEMPULAM ARCHITECTURAL PALETTE)
+   PURPOSE: Edit any color, font, or corner radius here to restyle the entire site.
+   ============================================================================ */
+:root {
+  /* Core red-soil palette: deep Sempulam golden-brown + warm palm-leaf ivory ink */
+  --bg-page: #331C12;          /* Rich dark golden-brown red soil background */
+  --bg-surface: #422417;       /* Warm terracotta-brown for elevated cards */
+  --bg-tinted: #26140C;        /* Deep roasted earth shade for tracks & footer */
+  --ink-primary: #F7EFE2;      /* Warm palm-leaf ivory text for crisp contrast */
+  --ink-secondary: #DECBB4;    /* Soft sandstone cream for editorial paragraphs */
+  --ink-muted: #B99B7F;        /* Muted warm ochre for labels & micro-captions */
+  --border-subtle: #5D3927;    /* Earthy clay-bronze hairlines */
+
+  /* Signature Gold & Verification Emerald */
+  --accent: #D9A441;
+  --accent-soft: rgba(217, 164, 65, 0.16);
+  --gold-accent: #E2B04F;
+  --gold-glow: rgba(226, 176, 79, 0.32);
+  --pass-bg: rgba(95, 184, 134, 0.16);
+  --pass-border: rgba(140, 217, 172, 0.42);
+  --pass-text: #8CD9AC;
+
+  /* Typography Families */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-tamil-serif: 'Noto Serif Tamil', serif;
+  --font-tamil-sans: 'Noto Sans Tamil', sans-serif;
+
+  /* Layout & Sharp 90-Degree Geometry (Change any 0px token later if you ever want beveled corners) */
+  --max-width: 1140px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-pill: 0px;
+  --shadow-soft: 0 18px 46px rgba(15, 7, 3, 0.42);
+  --transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* PURPOSE: Luminous Tinai accents that automatically adapt per landscape */
+body[data-tinai="kurinji"]  { --accent: #7EC8A0; --accent-soft: rgba(126, 200, 160, 0.14); } /* Mountain Mist Jade */
+body[data-tinai="mullai"]   { --accent: #D9A441; --accent-soft: rgba(217, 164, 65, 0.16); }  /* Forest Canopy Gold */
+body[data-tinai="marutham"] { --accent: #EAC064; --accent-soft: rgba(234, 192, 99, 0.16); }  /* Harvest Sun Gold */
+body[data-tinai="neithal"]  { --accent: #72C2D8; --accent-soft: rgba(114, 194, 216, 0.15); } /* Coastal Horizon Blue */
+body[data-tinai="palai"]    { --accent: #EA8D62; --accent-soft: rgba(234, 141, 98, 0.16); }  /* Sun-Baked Amber */
+
+/* ============================================================================
+   2. RESET, AMBIENT BACKDROP & BASE TYPOGRAPHY
+   PURPOSE: Standardizes box-sizing, smooth scrolling, hidden enforcement & canvas lighting.
+   ============================================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+
+/* PURPOSE: Guarantees the HTML `hidden` attribute always hides fallback boxes & panels */
+[hidden] {
+  display: none !important;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  /* PURPOSE: Subtle warm lantern-glow depth over rich red-soil canvas */
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(ellipse 80% 40% at 50% 0%, rgba(226, 176, 79, 0.08), transparent 65%),
+    radial-gradient(ellipse 60% 35% at 50% 100%, rgba(20, 9, 4, 0.45), transparent 70%);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: min(92%, var(--max-width));
+  margin-inline: auto;
+}
+
+@keyframes gentleReveal {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ============================================================================
+   3. HEADER (Left Logo + 2-Line Motto | Center Title | Right Hamburger)
+   PURPOSE: Sticky frosted red-soil navigation bar anchored near screen edges.
+   ============================================================================ */
+
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  /* PURPOSE: Matches --bg-page (#331C12) so the header merges seamlessly into the gap below */
+  background: rgba(51, 28, 18, 0.96);
+  backdrop-filter: blur(14px);
+  /* PURPOSE: Removes the floating divider line above the hero gap */
+  border-bottom: none;
+}
+
+
+.header-inner {
+  width: 100%;
+  display: grid;
+  /* PURPOSE: Symmetric 210px outer columns keep the center title optically centered */
+  grid-template-columns: 210px 1fr 210px;
+  align-items: center;
+  gap: 1rem;
+
+  /* PURPOSE: Top (1rem) | Left & Right (edge margin) | Bottom (1.45rem extra room below 4th line) */
+  padding: 1rem clamp(1rem, 2.5vw, 36px) 1.65rem;
+
+}
+
+.brand-logo {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.35rem;
+  text-decoration: none;
+  justify-self: start;
+}
+
+.brand-logo img {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(226, 176, 79, 0.28);
+}
+
+/* PURPOSE: 2-line signature motto directly below the logo */
+.logo-motto {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+  letter-spacing: 0.09em;
+}
+
+.motto-line-1 {
+  font-size: 0.64rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.motto-line-2 {
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: var(--gold-accent);
+}
+
+/* PURPOSE: Sharp square fallback emblem if logo image fails to load */
+.logo-fallback {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-tamil-serif);
+  font-weight: 700;
+  font-size: 0.85rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-title-group { text-align: center; }
+
+.tamil-super-title {
+  margin: 0 0 0.15rem;
+  font-family: var(--font-tamil-serif);
+  font-size: 0.94rem;
+  color: var(--accent);
+  letter-spacing: 0.05em;
+}
+
+.site-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 3.1vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.1;
+  color: var(--ink-primary);
+}
+
+.site-subtitle {
+  margin: 0.3rem 0 0;
+  font-size: clamp(0.78rem, 1.3vw, 0.92rem);
+  color: var(--ink-secondary);
+  font-weight: 400;
+}
+
+/* PURPOSE: Controls font size, spacing & color of the 4th sub-header line */
+.site-sub-tagline {
+  margin: 1rem 0 0;
+  font-size: clamp(0.7rem, 1.1vw, 0.82rem);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-accent); /* Swap with any hex code if you want a different shade */
+}
+
+
+/* PURPOSE: Sharp 90-degree minimalist 3-line Hamburger button */
+.hamburger-btn {
+  justify-self: end;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+
+.hamburger-btn:hover {
+  border-color: var(--gold-accent);
+  box-shadow: 0 0 14px rgba(226, 176, 79, 0.25);
+  transform: translateY(-1px);
+}
+
+.hamburger-btn .bar {
+  width: 20px;
+  height: 2px;
+  background: var(--ink-primary);
+  border-radius: 0px;
+}
+
+/* ============================================================================
+   4. SLIDE-OUT NAVIGATION DRAWER (About, Mission, Vision, Author, Other Topics)
+   PURPOSE: Off-canvas menu panel triggered by the top-right hamburger button.
+   ============================================================================ */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(15, 8, 4, 0.58);
+  backdrop-filter: blur(4px);
+}
+
+.nav-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 100;
+  width: min(350px, 86vw);
+  height: 100dvh;
+  background: var(--bg-page);
+  border-left: 1px solid rgba(226, 176, 79, 0.25);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: -16px 0 40px rgba(0, 0, 0, 0.35);
+}
+
+.nav-drawer.open { transform: translateX(0); }
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.drawer-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--gold-accent);
+}
+
+.icon-close {
+  background: none;
+  border: 1px solid var(--border-subtle);
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  font-size: 1.4rem;
+  line-height: 1;
+  color: var(--ink-primary);
+  cursor: pointer;
+  transition: border-color var(--transition), color var(--transition);
+}
+
+.icon-close:hover {
+  border-color: var(--gold-accent);
+  color: var(--gold-accent);
+}
+
+.drawer-links {
+  list-style: none;
+  padding: 1.5rem 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.nav-modal-trigger {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition), padding-left var(--transition);
+}
+
+.nav-modal-trigger:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding-left: 1.35rem;
+}
+
+.drawer-footer {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+.drawer-tags {
+  color: var(--gold-accent);
+  font-weight: 600;
+  margin-top: 0.25rem;
+}
+
+/* ============================================================================
+   5. FULL-WIDTH HERO BANNER & LIVE 50-POEM COUNTER BAR
+   PURPOSE: Displays full uncropped hero artwork + docked X / 50 progress bar.
+   ============================================================================ */
+
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-page);
+  border-bottom: 1px solid var(--border-subtle);
+  /* PURPOSE: Creates clean breathing space between the upper header and the hero image */
+  padding-top: 1.5rem; /* Increase to 2rem–2.5rem for a wider gap */
+}
+
+
+.hero-artwork-wrap {
+  width: 100%;
+  background: var(--bg-tinted);
+  line-height: 0;
+  /* PURPOSE: Anchors the subtle gold border directly onto the top edge of the hero image */
+  border-top: 1px solid rgba(226, 176, 79, 0.35);
+}
+
+
+.hero-bg-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-status-bar {
+  background:
+    radial-gradient(circle at 18% 25%, rgba(226, 176, 79, 0.2), transparent 45%),
+    linear-gradient(125deg, #27140C 0%, #462516 52%, #321A10 100%);
+  padding: 1.65rem 0;
+  border-top: 1px solid rgba(226, 176, 79, 0.22);
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.pill-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.95rem;
+  border-radius: var(--radius-pill);
+  color: #F6F3EC;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(226, 176, 79, 0.32);
+  backdrop-filter: blur(8px);
+}
+
+/* PURPOSE: Sharp counter card displaying automated X / 50 progress */
+.counter-widget {
+  width: min(100%, 580px);
+  padding: 1.35rem 1.7rem;
+  border-radius: var(--radius-md);
+  background: rgba(66, 36, 23, 0.9);
+  border: 1px solid rgba(226, 176, 79, 0.36);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
+}
+
+.counter-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.counter-kicker {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: var(--ink-muted);
+}
+
+.counter-fraction {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  color: var(--ink-primary);
+}
+
+.counter-fraction strong {
+  color: var(--accent);
+  font-size: 2.15rem;
+}
+
+.counter-fraction small {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--ink-secondary);
+  margin-left: 0.35rem;
+}
+
+.progress-track {
+  width: 100%;
+  height: 8px;
+  margin: 0.75rem 0 0.65rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-tinted);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--accent), var(--gold-accent));
+  transition: width 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.counter-meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+/* ============================================================================
+   6. 3-TIER 50-POEM MATRIX NAVIGATOR (STEP 1 · STEP 2 · STEP 3)
+   PURPOSE: Styles the 5 Uripporuls × 2 Poruls × [5 Tinais + 1 Summary] buttons
+            with crisp 90-degree architectural geometry.
+   ============================================================================ */
+.matrix-nav-bar {
+  background: linear-gradient(180deg, rgba(56, 30, 19, 0.96) 0%, rgba(44, 23, 14, 0.98) 100%);
+  border-bottom: 1px solid rgba(226, 176, 79, 0.26);
+  padding: 1.65rem 0 1.85rem;
+}
+
+.matrix-nav-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* PURPOSE: Individual shelf container for each Step (1, 2, and 3) */
+.matrix-tier {
+  background: rgba(38, 20, 12, 0.55);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.25rem;
+}
+
+/* PURPOSE: Splits Step 2 (Porul buttons left) and Prev/Select/Next controls (right) */
+.matrix-tier-split {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.porul-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  flex: 1 1 480px;
+}
+
+.tier-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.tier-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-accent);
+}
+
+.tier-hint,
+.tier-legend {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+/* PURPOSE: Sharp square Crafted vs Forthcoming legend markers in Step 3 */
+.legend-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: var(--radius-sm);
+  display: inline-block;
+  margin-left: 0.35rem;
+}
+
+.legend-dot.is-crafted {
+  background: #6DD39B;
+  box-shadow: 0 0 8px rgba(109, 211, 155, 0.6);
+}
+
+.legend-dot.is-upcoming {
+  background: transparent;
+  border: 1.5px dashed var(--ink-muted);
+}
+
+/* PURPOSE: Step 1 (5 Uripporuls) & Step 3 (5 Tinais + 1 Pillar Summary) grids */
+.uripporul-tabs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.tinai-slot-tabs {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+/* PURPOSE: Step 2 (Muthal Porul A & Karupporul B) side-by-side tabs */
+.porul-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+/* PURPOSE: Sharp 90-degree button styling for ALL Step 1, Step 2 & Step 3 buttons */
+.uripporul-tabs button,
+.porul-tabs button,
+.tinai-slot-tabs button {
+  appearance: none;
+  -webkit-appearance: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.2rem;
+  text-align: left;
+  padding: 0.68rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-page);
+  color: var(--ink-primary);
+  font-family: var(--font-tamil-sans);
+  font-size: 0.8rem;
+  line-height: 1.38;
+  cursor: pointer;
+  transition: border-color var(--transition), background var(--transition),
+              box-shadow var(--transition), transform var(--transition);
+}
+
+.porul-tabs button {
+  flex: 1 1 240px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding: 0.65rem 1rem;
+}
+
+/* PURPOSE: Distinctive gold-framed style for the 6th Summary slot in Step 3 */
+.tinai-slot-tabs button.is-summary-tab {
+  border-color: rgba(226, 176, 79, 0.55);
+  background: linear-gradient(135deg, rgba(66, 36, 23, 0.96) 0%, rgba(44, 23, 14, 0.98) 100%);
+}
+
+/* PURPOSE: Warm gold hover glow across all Step 1–3 tabs */
+.uripporul-tabs button:hover,
+.porul-tabs button:hover,
+.tinai-slot-tabs button:hover {
+  border-color: var(--gold-accent);
+  background: var(--bg-surface);
+  box-shadow: 0 0 16px rgba(226, 176, 79, 0.24);
+  transform: translateY(-1px);
+}
+
+/* PURPOSE: Crafted poem slot indicator (subtle emerald accent edge) */
+.uripporul-tabs button.is-crafted,
+.porul-tabs button.is-crafted,
+.tinai-slot-tabs button.is-crafted,
+.tinai-slot-tabs button[data-crafted="true"] {
+  border-left: 3px solid #6DD39B;
+}
+
+/* PURPOSE: Forthcoming / uncrafted slot subtle dashed styling */
+.uripporul-tabs button.is-upcoming,
+.porul-tabs button.is-upcoming,
+.tinai-slot-tabs button.is-upcoming,
+.tinai-slot-tabs button[data-crafted="false"],
+.uripporul-tabs button.is-empty,
+.porul-tabs button.is-empty,
+.tinai-slot-tabs button.is-empty {
+  opacity: 0.62;
+  border-style: dashed;
+  background: rgba(38, 20, 12, 0.55);
+}
+
+.uripporul-tabs button.is-upcoming:hover,
+.porul-tabs button.is-upcoming:hover,
+.tinai-slot-tabs button.is-upcoming:hover {
+  opacity: 0.92;
+}
+
+/* PURPOSE: Active selected tab — solid luminous gold with deep dark-soil ink */
+.uripporul-tabs button.active,
+.uripporul-tabs button[aria-selected="true"],
+.porul-tabs button.active,
+.porul-tabs button[aria-selected="true"],
+.tinai-slot-tabs button.active,
+.tinai-slot-tabs button[aria-selected="true"] {
+  opacity: 1;
+  border-style: solid;
+  border-color: var(--gold-accent);
+  background: linear-gradient(135deg, var(--gold-accent) 0%, #C7922E 100%);
+  color: #1F1009;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(226, 176, 79, 0.34);
+}
+
+/* PURPOSE: Ensures any nested <span> count badges stay legible inside active gold buttons */
+.uripporul-tabs button.active *,
+.uripporul-tabs button[aria-selected="true"] *,
+.porul-tabs button.active *,
+.porul-tabs button[aria-selected="true"] *,
+.tinai-slot-tabs button.active *,
+.tinai-slot-tabs button[aria-selected="true"] * {
+  color: #1F1009;
+}
+
+/* PURPOSE: Sequential Prev / Dropdown / Next quick controls in Step 2 */
+.poem-nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-arrow-btn,
+.poem-select {
+  border: 1px solid rgba(226, 176, 79, 0.32);
+  background: var(--bg-page);
+  color: var(--ink-primary);
+  padding: 0.56rem 0.95rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color var(--transition), color var(--transition), box-shadow var(--transition);
+}
+
+.nav-arrow-btn:hover:not(:disabled),
+.poem-select:hover {
+  border-color: var(--gold-accent);
+  color: var(--gold-accent);
+  box-shadow: 0 0 12px rgba(226, 176, 79, 0.22);
+}
+
+.nav-arrow-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* ============================================================================
+   7. MAIN POEM SHOWCASE (Stamp -> Image -> Blueprint -> 6-Line Poem)
+   PURPOSE: Core reading sanctuary structured directly from your master schema.
+   ============================================================================ */
+.main-showcase {
+  padding: 3rem 0 5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* PURPOSE: Centers every child block inside #poemShowcaseWrap cleanly */
+.poem-showcase-wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.2rem;
+}
+
+.poem-showcase-wrap[hidden],
+.upcoming-card[hidden] {
+  display: none;
+}
+
+/* PURPOSE: 1-Line Classification Stamp */
+.classification-stamp {
+  width: fit-content;
+  max-width: 100%;
+  text-align: center;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.6rem 1.4rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(226, 176, 79, 0.28);
+}
+
+/* PURPOSE: Centered Introduction Image Frame with sharp edges & subtle gold hover */
+.intro-image-frame {
+  width: min(100%, 780px);
+  margin: 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--bg-surface);
+  border: 1px solid rgba(226, 176, 79, 0.26);
+  box-shadow: var(--shadow-soft);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.intro-image-frame:hover {
+  border-color: var(--gold-accent);
+  box-shadow: 0 18px 46px rgba(15, 7, 3, 0.5), 0 0 20px rgba(226, 176, 79, 0.18);
+}
+
+.intro-image-frame img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+.intro-image-fallback {
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, var(--accent-soft) 0%, var(--bg-tinted) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+.fallback-tinai-tamil {
+  font-family: var(--font-tamil-serif);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.fallback-tinai-eng {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--ink-secondary);
+  margin-top: 0.35rem;
+}
+
+.fallback-hint {
+  margin-top: 1rem;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.image-caption {
+  padding: 0.85rem 1.4rem;
+  font-size: 0.83rem;
+  color: var(--ink-muted);
+  text-align: center;
+  border-top: 1px solid var(--border-subtle);
+  background: rgba(38, 20, 12, 0.55);
+}
+
+/* PURPOSE: Complete Archival Blueprint Card with sharp 90-degree corners & 6-track symmetry */
+.poem-blueprint-card {
+  width: 100%;
+  background: var(--bg-surface);
+  border: 1px solid rgba(226, 176, 79, 0.3);
+  border-top: 3px solid var(--gold-accent);
+  border-radius: var(--radius-lg);
+  padding: 1.45rem 1.7rem;
+  box-shadow: var(--shadow-soft);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.poem-blueprint-card:hover {
+  border-color: var(--gold-accent);
+  box-shadow: 0 0 22px rgba(226, 176, 79, 0.22);
+}
+
+.blueprint-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.9rem;
+  margin-bottom: 1.1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.blueprint-kicker {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--gold-accent);
+}
+
+.blueprint-id-pill {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1F1009;
+  background: var(--gold-accent);
+  padding: 0.15rem 0.75rem;
+  border-radius: var(--radius-pill);
+}
+
+/* PURPOSE: 6-track grid fits 3-column rows (2+2+2), 2-column rows (3+3), and full-width rows (6) */
+.blueprint-grid {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.bp-row {
+  grid-column: span 2;
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1.05rem;
+}
+
+.bp-wide {
+  grid-column: span 6;
+}
+
+/* PURPOSE: Reusable 50/50 row class for Muthal Porul & 8-element Karupporul Blueprints */
+.blueprint-grid .bp-row.bp-half,
+.blueprint-grid .bp-row:nth-child(6),
+.blueprint-grid .bp-row:nth-child(7) {
+  grid-column: span 3;
+}
+
+.bp-row dt {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--gold-accent);
+  margin-bottom: 0.3rem;
+}
+
+.bp-row dd {
+  margin: 0;
+  font-family: var(--font-tamil-sans);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--ink-primary);
+}
+
+.bp-stamp-row {
+  background: var(--bg-tinted);
+  border-color: rgba(226, 176, 79, 0.28);
+}
+
+.bp-stamp-row dd {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* PURPOSE: Monumental 6-Line Poem Sanctuary with Sharp Double-Frame Aesthetic */
+.poem-stage {
+  width: min(100%, 840px);
+  background: linear-gradient(180deg, rgba(66, 36, 23, 0.96) 0%, rgba(56, 30, 19, 0.98) 100%);
+  border: 1px solid rgba(226, 176, 79, 0.3);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.85rem, 4vw, 3.15rem);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.meter-tag {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--gold-accent);
+  margin-bottom: 0.4rem;
+}
+
+.poem-heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.7vw, 2rem);
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+/* PURPOSE: Classic manuscript hairline flourish between title and verse */
+.ornamental-rule {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
+  margin: 1rem auto 1.65rem;
+  width: min(260px, 70%);
+  color: var(--gold-accent);
+  font-size: 0.85rem;
+}
+
+.ornamental-rule::before,
+.ornamental-rule::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(226, 176, 79, 0.55), transparent);
+}
+
+/* PURPOSE: 6-line poem container with sharp corners & luminous gold halo on hover */
+.poem-lines-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 1.8rem 1.35rem;
+  background: var(--bg-page);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(226, 176, 79, 0.3);
+  transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+
+.poem-lines-box:hover {
+  border-color: var(--gold-accent);
+  box-shadow:
+    0 0 26px var(--gold-glow),
+    inset 0 0 18px rgba(226, 176, 79, 0.09);
+  transform: translateY(-2px);
+}
+
+.poem-line {
+  font-family: var(--font-tamil-serif);
+  font-size: clamp(1.1rem, 2.25vw, 1.46rem);
+  font-weight: 600;
+  color: var(--ink-primary);
+  line-height: 1.72;
+}
+
+/* PURPOSE: Line 5 (3-seer Ecological Fracture Beat) warm ember highlight */
+.poem-line.fracture-line {
+  color: #FF9C73;
+  padding-top: 0.35rem;
+}
+
+.poem-tools { margin-top: 1.3rem; }
+
+.subtle-toggle-btn {
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-secondary);
+  padding: 0.44rem 1.1rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.subtle-toggle-btn:hover { border-color: var(--gold-accent); color: var(--gold-accent); }
+
+.poem-translit {
+  margin-top: 1rem;
+  padding: 1.1rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-tinted);
+  border: 1px solid var(--border-subtle);
+  font-style: italic;
+  font-size: 0.93rem;
+  color: var(--ink-secondary);
+  line-height: 1.85;
+  animation: gentleReveal 0.3s ease;
+}
+
+.glossary-bar {
+  margin-top: 1.7rem;
+  padding-top: 1.3rem;
+  border-top: 1px dashed rgba(226, 176, 79, 0.28);
+}
+
+.glossary-title {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+  margin-bottom: 0.75rem;
+}
+
+.glossary-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+.glossary-chip {
+  font-size: 0.81rem;
+  padding: 0.38rem 0.82rem;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  border: 1px solid rgba(226, 176, 79, 0.18);
+  color: var(--ink-primary);
+  font-family: var(--font-tamil-sans);
+}
+
+.glossary-chip strong { color: var(--accent); }
+
+/* ============================================================================
+   8. DUAL-AUDIENCE VIEW SWITCHER (READER VIEW vs SCHOLAR VIEW)
+   PURPOSE: Sharp architectural segmented toggle for Reader & Pulavar panels.
+   ============================================================================ */
+.view-switcher-wrap {
+  display: inline-flex;
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.38rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-tinted);
+  border: 1px solid rgba(226, 176, 79, 0.32);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);
+  gap: 0.35rem;
+}
+
+.view-tab-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.62rem 1.6rem;
+  border-radius: var(--radius-pill);
+  border: none;
+  background: transparent;
+  color: var(--ink-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.view-tab-btn:hover:not(.active) {
+  color: var(--ink-primary);
+  background: rgba(226, 176, 79, 0.08);
+}
+
+.view-tab-btn.active {
+  background: linear-gradient(135deg, var(--gold-accent), #C7922E);
+  color: #1F1009;
+  box-shadow: 0 4px 18px rgba(226, 176, 79, 0.35);
+}
+
+.tab-tamil {
+  font-family: var(--font-tamil-serif);
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.tab-eng {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.view-panel {
+  animation: gentleReveal 0.32s ease;
+}
+
+/* ============================================================================
+   9. READER VIEW PANEL (Tamil & Eng Framed Cards + Forest Green Thinking + Quote)
+   PURPOSE: Accessible bilingual reading panel for students, educators & public.
+   ============================================================================ */
+.explanation-panel {
+  width: 100%;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3.5vw, 2.6rem);
+  box-shadow: var(--shadow-soft);
+}
+
+.explanation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.6rem;
+}
+
+/* PURPOSE: Individual sharp framed cards for Tamil & English explanations with gold hover glow */
+.exp-column {
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.55rem 1.7rem;
+  transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+
+.exp-column:hover {
+  border-color: var(--gold-accent);
+  box-shadow:
+    0 0 22px rgba(226, 176, 79, 0.28),
+    inset 0 0 12px rgba(226, 176, 79, 0.06);
+  transform: translateY(-2px);
+}
+
+.exp-column h3 {
+  margin: 0 0 0.85rem;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 0.55rem;
+}
+
+.exp-tamil p {
+  margin: 0;
+  font-family: var(--font-tamil-sans);
+  font-size: 0.97rem;
+  line-height: 1.92;
+  color: var(--ink-secondary);
+}
+
+.exp-english p {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.82;
+  color: var(--ink-secondary);
+}
+
+/* PURPOSE: Dark Forest Green ecological takeaway card + subtle title divider */
+.green-thinking-box {
+  margin-top: 1.85rem;
+  padding: 1.55rem 1.8rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #122E22 0%, #306000 100%);
+  border: 1px solid rgba(114, 196, 149, 0.28);
+  border-left: 4px solid #4B9600;
+  transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+
+.green-thinking-box:hover {
+  border-color: rgba(140, 217, 172, 0.58);
+  box-shadow: 0 0 24px rgba(95, 184, 134, 0.26);
+  transform: translateY(-1px);
+}
+
+.green-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  color: #8CD9AC;
+  padding-bottom: 0.65rem;
+  margin-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(140, 217, 172, 0.28);
+}
+
+.green-thinking-box p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #E8F2EC;
+}
+
+/* PURPOSE: Monumental Distilled Quote footer inside Reader View */
+.distilled-quote {
+  margin: 2rem 0 0;
+  padding: 1.65rem 1.8rem 1.2rem;
+  border-top: 1px solid rgba(226, 176, 79, 0.28);
+  text-align: center;
+}
+
+.quote-kicker {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--gold-accent);
+  margin-bottom: 0.75rem;
+}
+
+.quote-tamil {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-tamil-serif);
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.quote-eng {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  font-style: italic;
+  color: var(--ink-secondary);
+}
+
+/* ============================================================================
+   10. SCHOLAR VIEW PANEL (புலவர் பார்வை · 7-POINT PROSODY AUDIT LEDGER)
+   PURPOSE: Formal grammatical verification panel for Tamil Pulavars & scholars.
+   ============================================================================ */
+.scholar-panel {
+  width: 100%;
+  background: var(--bg-surface);
+  border: 1px solid rgba(226, 176, 79, 0.34);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.5rem, 3.5vw, 2.6rem);
+  box-shadow: var(--shadow-soft);
+}
+
+.scholar-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1.35rem;
+  margin-bottom: 1.65rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.scholar-kicker {
+  display: block;
+  font-family: var(--font-tamil-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--gold-accent);
+  margin-bottom: 0.25rem;
+}
+
+.scholar-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+  color: var(--ink-primary);
+}
+
+.master-pass-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-pill);
+  background: var(--pass-bg);
+  border: 1px solid var(--pass-border);
+  color: var(--pass-text);
+}
+
+/* PURPOSE: 2-column grid where an odd 5th card (Alliteration / Monai) spans full width */
+.scholar-audit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.scholar-audit-grid .audit-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.audit-card {
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.4rem;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.audit-card:hover {
+  border-color: var(--gold-accent);
+  box-shadow: 0 0 18px rgba(226, 176, 79, 0.2);
+}
+
+.audit-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.audit-card-title {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--gold-accent);
+}
+
+.status-pill {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.24rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background: var(--pass-bg);
+  border: 1px solid var(--pass-border);
+  color: var(--pass-text);
+}
+
+.audit-card-detail {
+  margin: 0;
+  font-family: var(--font-tamil-sans);
+  font-size: 0.88rem;
+  line-height: 1.7;
+  color: var(--ink-secondary);
+}
+
+/* PURPOSE: Dedicated Full-Width L1–L6 Pure Iyarseer Foot Scan Manuscript Box */
+.foot-scan-card,
+.muthal-verify-card {
+  margin-top: 1.35rem;
+  background: var(--bg-page);
+  border: 1px solid rgba(226, 176, 79, 0.28);
+  border-radius: var(--radius-md);
+  padding: 1.4rem 1.55rem;
+}
+
+.foot-scan-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+
+.foot-scan-row {
+  padding: 0.65rem 0.95rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-tinted);
+  border-left: 3px solid var(--gold-accent);
+  font-family: var(--font-tamil-sans);
+  font-size: 0.88rem;
+  color: var(--ink-primary);
+  line-height: 1.6;
+}
+
+/* PURPOSE: Highlights L5 (Eetrayaladi Muchcheer — 3-Seer Fracture Line) in Scholar Scan */
+.foot-scan-row.is-fracture {
+  border-left-color: #FF9C73;
+  color: #FFC6AE;
+  background: rgba(255, 156, 115, 0.08);
+}
+
+/* PURPOSE: 2x2 Grid for Muthal / Karupporul Verification & Exclusion */
+.muthal-verify-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 0.9rem;
+}
+
+.verify-item {
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-tinted);
+  border: 1px solid var(--border-subtle);
+}
+
+.verify-wide {
+  grid-column: 1 / -1;
+}
+
+.verify-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.3rem;
+}
+
+.verify-val {
+  margin: 0;
+  font-family: var(--font-tamil-sans);
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+.verify-exclusion {
+  border-color: rgba(140, 217, 172, 0.3);
+}
+
+.scholar-empty {
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+/* ============================================================================
+   10B. FORTHCOMING POEM PLACEHOLDER CARD (#upcomingCard)
+   PURPOSE: Sharp roadmap preview when visitors click uncrafted slots (P-11 to P-50).
+   ============================================================================ */
+.upcoming-card {
+  width: min(100%, 760px);
+  margin: 1rem auto 2rem;
+  background: linear-gradient(180deg, rgba(66, 36, 23, 0.95) 0%, rgba(44, 23, 14, 0.98) 100%);
+  border: 1px dashed rgba(226, 176, 79, 0.45);
+  border-radius: var(--radius-lg);
+  padding: clamp(2rem, 4vw, 3.2rem);
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+  animation: gentleReveal 0.32s ease;
+}
+
+.upcoming-pill {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-accent);
+  background: rgba(226, 176, 79, 0.12);
+  border: 1px solid rgba(226, 176, 79, 0.36);
+  padding: 0.38rem 1rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: 1rem;
+}
+
+.upcoming-title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  color: var(--ink-primary);
+}
+
+.upcoming-meta {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--accent);
+}
+
+.upcoming-desc {
+  margin: 0 auto 1.8rem;
+  max-width: 58ch;
+  font-size: 0.94rem;
+  color: var(--ink-secondary);
+  line-height: 1.8;
+}
+
+.upcoming-desc code {
+  background: var(--bg-tinted);
+  color: var(--gold-accent);
+  padding: 0.12rem 0.45rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.86rem;
+}
+
+.upcoming-cta-btn {
+  border: 1px solid var(--gold-accent);
+  background: linear-gradient(135deg, var(--gold-accent) 0%, #C7922E 100%);
+  color: #1F1009;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 700;
+  padding: 0.7rem 1.5rem;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.upcoming-cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(226, 176, 79, 0.35);
+}
+
+/* ============================================================================
+   10C. PILLAR CLOSING SUMMARY SHOWCASE (#summaryCard)
+   PURPOSE: Sharp editorial styling for all 10 Pillar Closing Summaries (1A–5B).
+   ============================================================================ */
+.summary-showcase {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  background: var(--bg-surface);
+  border: 1px solid rgba(226, 176, 79, 0.36);
+  border-top: 4px solid var(--gold-accent);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.6rem, 3.8vw, 2.8rem);
+  box-shadow: var(--shadow-soft);
+  animation: gentleReveal 0.32s ease;
+}
+
+.summary-showcase[hidden] { display: none; }
+.summary-header { text-align: center; }
+
+.summary-pill {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--gold-accent);
+  background: rgba(226, 176, 79, 0.14);
+  border: 1px solid rgba(226, 176, 79, 0.38);
+  padding: 0.36rem 1rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: 0.85rem;
+}
+
+.summary-title-tamil {
+  margin: 0;
+  font-family: var(--font-tamil-serif);
+  font-size: clamp(1.35rem, 2.6vw, 1.85rem);
+  color: var(--ink-primary);
+}
+
+.summary-title-eng {
+  margin: 0.25rem 0 0.45rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  font-weight: 600;
+  color: var(--gold-accent);
+}
+
+.summary-subtitle {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+.summary-ending-bar {
+  margin: 1rem auto 0;
+  max-width: 820px;
+  padding: 0.65rem 1.1rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-tinted);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.82rem;
+  line-height: 1.65;
+}
+
+.ending-label {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--gold-accent);
+  margin-right: 0.45rem;
+}
+
+.ending-chain {
+  font-family: var(--font-tamil-sans);
+  color: #FF9C73;
+  font-weight: 500;
+}
+
+.summary-milestone-pill {
+  display: inline-block;
+  margin-top: 0.85rem;
+  padding: 0.38rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--pass-bg);
+  border: 1px solid var(--pass-border);
+  color: var(--pass-text);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.summary-milestone-pill[hidden] { display: none; }
+
+.summary-block {
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.35rem 1.5rem;
+}
+
+.summary-block-title {
+  margin: 0 0 1rem;
+  font-size: 0.94rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--gold-accent);
+}
+
+.table-scroll { overflow-x: auto; }
+
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+  text-align: left;
+}
+
+.summary-table th {
+  padding: 0.72rem 0.85rem;
+  background: var(--bg-tinted);
+  color: var(--gold-accent);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(226, 176, 79, 0.32);
+}
+
+.summary-table td {
+  padding: 0.78rem 0.85rem;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--ink-secondary);
+  font-family: var(--font-tamil-sans);
+  vertical-align: top;
+  line-height: 1.6;
+}
+
+.summary-table tbody tr:hover { background: rgba(226, 176, 79, 0.06); }
+.summary-table td.fracture-cell { color: var(--ink-primary); font-weight: 500; }
+.summary-table td.verdict-cell { color: #FF9C73; font-weight: 600; white-space: nowrap; }
+
+.summary-prose p + p { margin-top: 0.9rem; }
+
+.summary-axiom-box {
+  margin: 0;
+  padding: 1.65rem 1.8rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #122E22 0%, #306000 100%);
+  border: 1px solid rgba(140, 217, 172, 0.35);
+  border-left: 4px solid var(--gold-accent);
+  text-align: center;
+}
+
+/* ============================================================================
+   11. EDITORIAL MODAL, UPGRADED FOOTER & TOP-RIGHT BACK-TO-TOP TAB
+   PURPOSE: Reading modal, closing manifesto quote, 2026 covenant & sharp corner button.
+   ============================================================================ */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(15, 8, 4, 0.62);
+  backdrop-filter: blur(6px);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.modal-overlay[hidden] { display: none; }
+
+.modal-card {
+  width: min(680px, 100%);
+  max-height: 85dvh;
+  overflow-y: auto;
+  background: var(--bg-page);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(226, 176, 79, 0.32);
+  padding: 2rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  color: var(--gold-accent);
+}
+
+.modal-body p {
+  color: var(--ink-secondary);
+  margin: 0 0 1rem;
+}
+
+/* PURPOSE: Public-Good Footer with Quote, 2026 Covenant & relative anchor for Back-to-Top */
+.site-footer {
+  position: relative;
+  border-top: 1px solid rgba(226, 176, 79, 0.28);
+  background: linear-gradient(180deg, #2A160D 0%, #1F1009 100%);
+  padding: 3.4rem 0 3.6rem;
+  text-align: center;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-quote {
+  margin: 0;
+  max-width: 760px;
+  position: relative;
+}
+
+.footer-quote-mark {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 3rem;
+  line-height: 0.6;
+  color: rgba(226, 176, 79, 0.45);
+  margin-bottom: 0.5rem;
+}
+
+.footer-quote p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.18rem, 2.2vw, 1.52rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--ink-primary);
+}
+
+.footer-divider {
+  width: min(240px, 60%);
+  height: 1px;
+  margin: 1.65rem auto 1.35rem;
+  background: linear-gradient(90deg, transparent, var(--gold-accent), transparent);
+}
+
+.footer-covenant {
+  margin: 0 0 1rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-accent);
+}
+
+.footer-brand {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+.footer-sub {
+  margin: 0.35rem 0 0;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+/* PURPOSE: Sharp 90-degree BACK TO TOP tab docked below the footer's top border line */
+.back-to-top-tab {
+  position: absolute;
+  top: 1.25rem;                        /* Leaves ~20px margin below the footer top divider line */
+  right: clamp(1rem, 2.5vw, 36px);     /* Aligns flush with the top header's right edge */
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 1.1rem;
+  border-radius: var(--radius-pill);
+  background: rgba(42, 22, 14, 0.94);
+  border: 1px solid rgba(226, 176, 79, 0.45);
+  color: var(--gold-accent);
+  text-decoration: none;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.32);
+  transition: background var(--transition), color var(--transition),
+              transform var(--transition), box-shadow var(--transition);
+}
+
+.back-to-top-tab .top-arrow {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.back-to-top-tab:hover {
+  background: linear-gradient(135deg, var(--gold-accent) 0%, #C7922E 100%);
+  color: #1F1009;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(226, 176, 79, 0.38);
+}
+
+/* ============================================================================
+   12. MOBILE & TABLET RESPONSIVENESS
+   PURPOSE: Stacks all grids cleanly on screens <= 860px wide.
+   ============================================================================ */
+@media (max-width: 860px) {
+  .header-inner { grid-template-columns: 124px 1fr 48px; }
+  .brand-logo img, .logo-fallback { width: 44px; height: 44px; font-size: 0.72rem; }
+  .motto-line-1, .motto-line-2 { font-size: 0.52rem; letter-spacing: 0.04em; }
+
+  .uripporul-tabs,
+  .tinai-slot-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .matrix-tier-split { align-items: stretch; }
+  .poem-nav-controls { justify-content: center; width: 100%; }
+
+  .blueprint-grid,
+  .explanation-grid,
+  .scholar-audit-grid,
+  .muthal-verify-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bp-row,
+  .bp-wide,
+  .blueprint-grid .bp-row.bp-half,
+  .blueprint-grid .bp-row:nth-child(6),
+  .blueprint-grid .bp-row:nth-child(7) {
+    grid-column: span 1;
+  }
+
+  .view-switcher-wrap { width: 100%; }
+  .view-tab-btn { flex: 1; padding: 0.6rem 0.75rem; }
+  .site-footer { padding-top: 4.5rem; }
+}
