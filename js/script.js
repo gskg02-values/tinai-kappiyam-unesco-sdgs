@@ -53,7 +53,7 @@
         code: "04",
         tamil: "இரங்கல்",
         eng: "Irangal",
-        theme: "Lament",
+        theme: "Yearning / Lament",
         desc: "Humility Before Vastness, Empathy & Moral Conscience"
       },
       {
