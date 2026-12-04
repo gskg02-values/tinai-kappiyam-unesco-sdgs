@@ -1,0 +1,93 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-29
+POEM_NUMBER   : பாடல் 29 (Poem 29)
+URIPPORUL     : ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning)
+PORUL_TYPE    : கருப்பொருள் (Natural & Cultural Elements)
+TINAI         : நெய்தல் (Seashore & Coastal Region)
+DEITY         : வருணன் (Varunan — Guardian of marine balance, tides & ethical coastal limits)
+WATER         : மணற்கிணறு, உவர்க்கழி — கேணிகள், கழியினில் (Coastal freshwater sand-wells & tidal backwater lagoons)
+TREES         : புன்னை, ஞாழல், கண்டல் (Laurelwood, Coastal Cassia, Mangrove)
+FLOWERS       : நெய்தல், தாழை, முண்டகம் (Blue Water Lily, Screwpine, Mundagam)
+FAUNA         : முதலை, சுறா, நண்டு (Crocodile, Shark, Crab)
+BIRDS         : கடற்காகம், அன்றில், குருகு — குருகினம் (Seagull, Curlew, Coastal Heron)
+PEOPLE        : பரதவர், பரத்தியர், நுளையர் — பரதர், பாக்கம், படகு, மடிவலை (Fisherfolk, Coastal Hamlets, Boats & Trawl Nets)
+FOOD          : மீன், உப்பு — மீன்வளம் (Marine Fish Wealth & Salt)
+STAMP         : P-29 · ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning) · கருப்பொருள் (Natural & Cultural Elements) · நெய்தல் (Seashore & Coastal Region)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+கண்டல் புன்னை கேணிகள் கெடுக்க
+நண்டொடு குருகினம் கழியினில் நசுங்கிடும்
+வரம்பற மடிவலை சுறவொடு வழித்திட
+பரதரின் படகும் பாக்கமும் பழுதுறும்
+பொறுப்பறக் கழிவுகள் புகுத்திடின்
+மறுவழி அறவே மீன்வளம் சிதறுமே.
+
+[1_POEM_TRANSLITERATION]
+Kaṇḍal puṉṉai kēṇigaḷ keḍukka
+Naṇḍoḍu kurugiṉam kazhiyiṉil nasuṅgiḍum
+Varambaṟa maḍivalai suṟavoḍu vazhitthiḍa
+Paradhariṉ paḍagum pākkamum pazhudhuṟum
+Poṟuppaṟak kazhivugaḷ pugutthiḍiṉ
+Maṟuvazhi aṟavē mīṉvaḷam sidhaṟumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- கண்டல் புன்னை கேணிகள் கெடுக்க = கடலோர அலையாத்தி மரங்கள், புன்னைச் சோலைகள் மற்றும் நன்னீர் மணற்கிணறுகளை அழித்துக் கெடுக்க (Destroying Coastal Mangroves, Laurelwood Groves & Freshwater Sand-Wells)
+- குருகினம் = கடற்கரை நாரை, அன்றில், கடற்காகம் முதலிய பறவை இனங்கள் (Flocks of Coastal Waterbirds / Herons)
+- கழியினில் நசுங்கிடும் = உவர்க்கழிப் பின்னீர்வெளியில் மூச்சுத்திணறி நசுங்கி மடியும் (Crushed and Suffocated Inside Backwater Lagoons)
+- வரம்பற = தன்னடக்கமும் சுயக்கட்டுப்பாடும் இன்றி (Without Self-Restraint / Stripped of Boundaries)
+- மடிவலை வழித்திட = கடலடியை முற்றிலும் சுரண்டி அழிக்கும் இழுவை மடிவலைகள் வழித்து எடுக்க (Bottom-Trawling Drag-Nets Scraping the Seabed Clean)
+- பாக்கமும் பழுதுறும் = கடற்கரை மீனவர் ஊர்கள் வாழ்வாதாரம் சிதைந்து சீர்குலையும் (Coastal Hamlets Fall Into Ruin and Decay)
+- பொறுப்பறக் கழிவுகள் புகுத்திடின் = அறப்பொறுப்பும் கணக்குக்கூறும் உணர்வும் இன்றி நச்சுக்கழிவுகளைக் கடலில் கொட்டிப் புகுத்தினால் (If Toxic Wastes Are Poured Into the Sea Without Ethical Accountability)
+- மறுவழி அறவே சிதறுமே = மீண்டும் மீட்க எவ்வித மறுவழியும் இன்றி மீளா அழிவாய் முற்றிலும் சிதறிப்போகும் (Irreversibly Shatters With Every Path of Recovery Erased)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+கடற்கரை அரணான கண்டல் அலையாத்திகளையும், புன்னை, ஞாழல், தாழை, நெய்தல் தாவரங்களையும், நன்னீர் ஊறும் மணற்கேணிகளையும் மனித ஆக்கிரமிப்புகள் சிதைத்துக் கெடுக்கும்போது (கண்டல் புன்னை கேணிகள் கெடுக்க), உவர்க்கழிப் பின்னீர்வெளிகளை நம்பி வாழும் நண்டுகளும் குருகினப் பறவைகளும் அன்றில் முதலிய கடற்கரை உயிர்களும் வாழ்விடமிழந்து கழியினுள்ளேயே நசுங்கி மடிகின்றன (நண்டொடு குருகினம் கழியினில் நசுங்கிடும்). தன்னடக்கமும் சுயக்கட்டுப்பாடும் அற்று (வரம்பற) கடலடியைச் சுரண்டும் மடிவலைகள் சுறா, முதலை முதலிய கடலுயிர்களோடு இளமீன் குஞ்சுகளையும் முற்றிலும் வழித்தெடுத்து அழிக்கும்போது (மடிவலை சுறவொடு வழித்திட), தலைமுறை தலைமுறையாய்க் கடலை நம்பி வாழும் பரதவர் மற்றும் நுளையர்களின் படகுகளும் கடற்கரைப் பாக்கங்களும் வாழ்வாதாரமிழந்து சீர்குலைந்து போகின்றன (பரதரின் படகும் பாக்கமும் பழுதுறும்). இவ்வாறு எவ்வித அறப்பொறுப்பும் பொறுப்புணர்வும் இன்றி (பொறுப்பற), நெகிழி, எண்ணெய், வேதி மற்றும் நகரக் கழிவுகளைக் கடலுக்குள் தொடர்ந்து கொட்டிப் புகுத்தினால் (கழிவுகள் புகுத்திடின்), மீண்டும் பழைய நிலைக்குத் திரும்ப எவ்வித மறுவழியும் இல்லாதபடி (மறுவழி அறவே) கடலின் உயிர் ஆதாரமான மீன்வளமும் கடல்சார் உயிர்சூழலும் மீளா அழிவாய் முற்றிலும் சிதறிவிடும் (மீன்வளம் சிதறுமே).
+
+[4_ENGLISH_EXPLANATION]
+When coastal encroachment ruins mangroves (Kandal), laurelwood (Punnai), screwpine, and freshwater sand-wells (Kenigal Kedukka), crabs (Nandodu) alongside flocks of coastal birds (Kuruginam) are crushed and suffocated inside degraded backwater lagoons (Kazhiyinil Nasungidum). When bottom-trawling drag-nets operated without self-restraint (Varambara Madivalai) scrape the seabed clean of sharks (Suravodu), marine fauna, and breeding grounds (Vazhitthida), both the fishing boats (Padagum) and coastal hamlets (Paakkamum) of Parathavar communities fall into ruin (Pazhudhurum). If humanity keeps pouring industrial, plastic, and chemical wastes into coastal waters with zero ethical accountability (Porupparak Kazhivugal Pugutthidin), every path of recovery is erased (Maruvazhi Arave)—and the ocean's living abundance shatters irreversibly (Meenvalam Sidharume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+In Neithal, creative friction (Oodal) only heals when it calls humanity back to self-restraint (வரம்பு) and ethical accountability (பொறுப்பு). When those two guardrails fail, human-induced coastal disruption crosses tipping points that cannot simply be reversed. Clearing coastal mangroves (கண்டல்), Punnai shelterbelts, and freshwater sand-wells (கேணிகள்) for ports, concrete seawalls, and unchecked sprawl strips away coastal buffers and suffocates estuary nurseries (கழியினில் நசுங்கிடும்). Industrial bottom-trawling (வரம்பற மடிவலை) destroys seafloor habitats and apex marine predators (சுறா) faster than oceans can replenish them—turning short-term catch booms into long-term collapse for traditional Parathavar boats and coastal towns (படகும் பாக்கமும் பழுதுறும்). Compounding that extraction with unaccountable dumping of plastics, oil spills, micro-pollutants, and untreated sewage (பொறுப்பறக் கழிவுகள் புகுத்திடின்) creates oxygen-starved marine dead zones and toxic food chains—driving coastal ecosystems past the point of no return (மறுவழி அறவே மீன்வளம் சிதறுமே). True coastal ethics demands binding limits on trawling, zero-waste discharge, and strict legal accountability for every shore we touch.
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+கண்டலும் கேணியும் கெடுத்து வரம்பற மடிவலையால் வழித்துப் பொறுப்பறக் கழிவுகளைப் புகுத்தினால், மறுவழி அறவே கடலின் மீன்வளம் சிதறும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+Destroy mangroves and sand-wells, scrape seabeds without self-restraint, and dump wastes without ethical accountability—and coastal marine abundance shatters with every path of recovery erased.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'சிதறுமே' (Egara Eeru — evoking marine biodiversity & coastal abundance shattering irreversibly; 100% distinct from all 28 prior endings P-01 through P-28) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: கண்டல் (தேமா) | புன்னை (தேமா) | கேணிகள் (கூவிளம்) | கெடுக்க (புளிமா)
+  L2: நண்டொடு (கூவிளம்) | குருகினம் (கருவிளம்) | கழியினில் (கருவிளம்) | நசுங்கிடும் (கருவிளம்)
+  L3: வரம்பற (கருவிளம்) | மடிவலை (கருவிளம்) | சுறவொடு (கருவிளம்) | வழித்திட (கருவிளம்)
+  L4: பரதரின் (கருவிளம்) | படகும் (புளிமா) | பாக்கமும் (கூவிளம்) | பழுதுறும் (கருவிளம்)
+  L5: பொறுப்பறக் (கருவிளம்) | கழிவுகள் (கருவிளம்) | புகுத்திடின் (கருவிளம்)
+  L6: மறுவழி (கருவிளம்) | அறவே (புளிமா) | மீன்வளம் (கூவிளம்) | சிதறுமே (கருவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: கண்டல் / நண்டொடு | L3-L4: வரம்பற / பரதரின் | L5-L6: பொறுப்பறக் / மறுவழி | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: கண்டல்/கேணிகள்/கெடுக்க (triple) | L2: நண்டொடு/நசுங்கிடும் | L3: வரம்பற/வழித்திட | L4: பரதரின்/படகும்/பாக்கமும்/பழுதுறும் (quadruple) | L5: பொறுப்பறக்/புகுத்திடின் | L6: மறுவழி/மீன்வளம் | STATUS: PASS (All 6 lines)
+Karupporul Verification :
+  - Water & Flora        : கேணிகள், கழியினில், கண்டல், புன்னை
+  - Fauna & Birds        : நண்டு, குருகினம், சுறா, மீன்வளம்
+  - People & Gear        : மடிவலை, பரதர், படகு, பாக்கம்
+  - Behavioral Oodal     : Expresses collapsed self-restraint & ethical accountability purely through concrete action (கேணிகள் கெடுக்க, வரம்பற மடிவலை வழித்திட, பொறுப்பறக் கழிவுகள் புகுத்திடின், மறுவழி அறவே சிதறுமே)
+  - Muthal Porul Exclusion: Neithal's space/time markers (எற்பாடு, அறுவகைப் பருவமும், பெருமணல்) cleanly reserved for P-04, P-14 & P-24 | STATUS: PASS
+
+[POEM_END]

@@ -1,0 +1,93 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-30
+POEM_NUMBER   : பாடல் 30 (Poem 30)
+URIPPORUL     : ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning)
+PORUL_TYPE    : கருப்பொருள் (Natural & Cultural Elements)
+TINAI         : பாலை (Arid & Parched Wasteland)
+DEITY         : கொற்றவை (Kotravai — Guardian of dryland endurance & ecological limits)
+WATER         : வற்றிய சுனை, வற்றிய கிணறு — அருஞ்சுனை, ஆழ்துளை (Scarce desert springs & aquifers drained by mechanized deep borewells)
+TREES         : இலுப்பை, பாலை, ஓமை (Indian Butter Tree, Ivory Tree, Omai)
+FLOWERS       : குரவம், பாதிரி, மராஅம் (Bottle-Flower, Trumpet Flower, Maraam)
+FAUNA         : வலி இழந்த யானை, புலி, செந்நாய் (Fatigued Elephant, Tiger, Wild Dog)
+BIRDS         : கழுகு, பருந்து, புறா — புள்ளினம் (Vulture, Kite & Dove)
+PEOPLE        : எயினர், எயிற்றியர், மறவர் (Resilient Dryland Dwellers)
+FOOD          : வழிப்பொருள் (Scarce Survival Routes & Foraged Sustenance)
+STAMP         : P-30 · ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning) · கருப்பொருள் (Natural & Cultural Elements) · பாலை (Arid & Parched Wasteland)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+அன்று பாலை பாதிரி அரும்ப
+இன்று வேரற இலுப்பை வீழும்
+செந்நாய் புள்ளினம் நிழலறச் சுருங்க
+வெந்திட வழியற எயினரும் பிரிவர்
+ஆழ்துளை அருஞ்சுனை உறிஞ்சின்
+பாழ்படப் பசையற வெறுமணல் பொசுங்குமே.
+
+[1_POEM_TRANSLITERATION]
+Aṉṟu pālai pādhiri arumpa
+Iṉṟu vēraṟa iluppai vīzhum
+Sennāy puḷḷiṉam nizhalaraṟac curuṅga
+Vendhiḍa vazhiyaṟa eyiṉarum pirivar
+Āzhthuḷai aruñcuṉai uṟiñjiṉ
+Pāzhpaḍap pasaiyaṟa veṟumaṇal posuṅgumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- அன்று பாலை பாதிரி அரும்ப = சங்க காலப் பாலைநிலம் உயிர்ப்பற்ற வெற்றுப் பாலைவனமன்றி, பாதிரி முதலிய மலர்கள் அரும்பி வாழும் தகவமைப்பு நிலமாக விளங்க (Whereas in the Sangam Era Even Palai Supported Budding Paathiri Blooms)
+- இன்று வேரற இலுப்பை வீழும் = இன்றைய நவீன காலத்தில் மனித அழிப்பால் வேரோடு சாய்ந்து வறட்சி தாங்கும் இலுப்பை மரங்களே வீழ்ந்து அழியும் (Today, Stripped to the Roots, Even Drought-Hardy Iluppai Trees Fall)
+- செந்நாய் புள்ளினம் = பாலை நிலத்துச் செந்நாய்களும் கழுகு, பருந்து, புறா முதலிய பறவையினங்களும் (Wild Dogs & Flocks of Dryland Birds)
+- நிழலறச் சுருங்க = தங்கி இளைப்பாறக் குறுநிழலும் அற்று உயிர்த்தொகை சுருங்கி அழிய (Dwindling Away Stripped of Shade)
+- வெந்திட வழியற = மண் வெந்து தகித்து வாழ்வாதார வழிகள் முற்றிலும் அற்றுப்போக (As Earth Scorches and Every Survival Path Vanishes)
+- எயினரும் பிரிவர் = வறட்சியிலும் தளராத பாலை எயினர் மக்களும் வாழ இயலாது இடம்பெயர்ந்து பிரிவார்கள் (Even Resilient Eyinar Dwellers Are Forced to Depart)
+- ஆழ்துளை அருஞ்சுனை உறிஞ்சின் = ஆழ்துளை எந்திரங்கள் நிலத்தடி நீரையும் அரிய பாலைச் சுனைகளையும் முற்றிலும் உறிஞ்சி எடுத்தால் (If Deep Borewells Suck Dry the Last Precious Springs)
+- பாழ்படப் பசையற வெறுமணல் பொசுங்குமே = உயிர்ப்பசை முற்றிலும் வற்றிப் பாழாகி, உயிரற்ற நவீன வெறுமணல் பாலைவனமாய்ப் பொசுங்கிவிடும் (Ruined and Stripped of All Living Moisture, Sterile Desert Sand Scorches Lifeless)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+சங்க காலத்தில் 'பாலை' என அழைக்கப்பட்ட நிலம் இன்றைய உயிரற்ற பாலைவனத்தைப் போன்றதன்று; வறட்சிக் காலத்திலும் தன்னைத் தகவமைத்துக்கொண்டு பாலை, ஓமை, இலுப்பை மரங்களொடு பாதிரி, குரவம், மராஅம் மலர்கள் அரும்பி உயிர்களைக் காக்கும் வாழ்வியல் நிலமாகவே அன்று விளங்கியது (அன்று பாலை பாதிரி அரும்ப). ஆனால் இன்றைய நவீன காலத்தில் மனித ஆக்கிரமிப்பு, சுரங்கத் தோண்டல் மற்றும் மரமழிப்பால் வேரோடு பிடுங்கப்பட்டு, கடுமையான வறட்சியையும் தாங்கி நிற்கும் இலுப்பை மரங்களே சாய்ந்து வீழ்கின்றன (இன்று வேரற இலுப்பை வீழும்). அம்மரங்கள் தந்த குறுநிழலும் அற்றுப்போனதால் (நிழலற), பாலைக்குரிய செந்நாய்களும் களிறுகளும், கழுகு, பருந்து, புறா ஆகிய புள்ளினங்களும் உணவும் தஞ்சமும் இன்றி எண்ணிக்கையில் சுருங்கி மறைகின்றன (செந்நாய் புள்ளினம் நிழலறச் சுருங்க). வெப்பம் மிகுந்து நிலம் வெந்து தகிப்பதால் (வெந்திட) உயிர்வாழும் வழிகள் முற்றிலும் அற்றுப்போய் (வழியற), கடினச் சூழலிலும் உறுதி தளராமல் வாழ்ந்த எயினரும் மறவரும் தம் மண்ணை விட்டு இடம்பெயர்ந்து பிரிய நேரிடுகிறது (எயினரும் பிரிவர்). இவ்வாறு எல்லை மீறிய ஆழ்துளை எந்திரங்கள் நிலத்தின் அடியிலிருக்கும் அரிய ஊற்றுகளையும் சுனைகளையும் கடைசித் துளிவரை உறிஞ்சி எடுத்துக்கொண்டே இருந்தால் (ஆழ்துளை அருஞ்சுனை உறிஞ்சின்), மண்ணின் ஈரப்பசையும் உயிர்ச்சத்தும் முற்றிலும் வற்றிப் பாழாகி (பாழ்படப் பசையற), சங்கப் பாலை தன் உயிர்ப்பை முற்றிலும் இழந்து, உயிரற்ற நவீன வெறுமணல் பாலைவனமாய்ப் பொசுங்கிப்போகும் (வெறுமணல் பொசுங்குமே).
+
+[4_ENGLISH_EXPLANATION]
+Whereas in the Sangam era (Andru) even Palai was an adaptive living dryland where hardy Paalai trees and Paathiri blossoms budded with resilience (Paalai Paathiri Arumpa), today (Indru) human clearing uproots and fells even drought-hardy Iluppai and Omai trees down to their roots (Verara Iluppai Veezhum). Stripped of the sparse canopy shade that once sustained them (Nizhalara), wild dogs (Sennaai), fatigued elephants, and flocks of dryland birds—vultures, kites, and doves (Pullinam)—dwindle away (Surunga). As the exposed earth scorches (Vendhida) and every survival route vanishes (Vazhiyara), even the steadfast Eyinar and Maravar dwellers are forced to leave their homeland (Eyinarum Pirivar). If mechanized deep borewells (Aazhthulai) suck dry the final precious springs and deep aquifers (Arunjunai Urinjin), ruined into waste (Paazhpada) and stripped of every trace of living moisture (Pasaiyara), ancient adaptive Palai collapses into sterile, lifeless modern desert sand that scorches barren (Verumanal Posungume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+There is a profound ecological chasm between Sangam-era Palai and the modern-era Desert we are accelerating today. In classical Tolkappiyam, Palai was a seasonal transformation (திரிபு) that still functioned as a finely tuned dryland ecosystem: deep-rooted Iluppai, Paalai, and Omai trees held subsurface moisture, Paathiri and Kuravam flowered in sparse shade (அன்று பாலை பாதிரி அரும்ப), scarce springs nourished elephants, wild dogs, vultures, and doves, and frugal Eyinar communities endured through tight ecological discipline. Today, human-induced pressures worsen drylands past recovery: bulldozing native scrub and dryland trees (இன்று வேரற இலுப்பை வீழும்) destroys micro-shade and triggers wildlife collapse (செந்நாய் புள்ளினம் நிழலறச் சுருங்க), while mechanized deep borewells (ஆழ்துளை அருஞ்சுனை உறிஞ்சின்) mine fossil aquifers that took millennia to recharge—drying out wells, forcing rural climate displacement (எயினரும் பிரிவர்), and stripping soil of organic moisture until living drylands tip into sterile, scorching deserts (பாழ்படப் பசையற வெறுமணல் பொசுங்குமே). Protecting native dryland trees and capping groundwater extraction is what keeps seasonal aridity from hardening into permanent wasteland.
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+அன்று பாதிரி அரும்பிய சங்கப் பாலையில் இன்று வேரற இலுப்பை வீழ்ந்து ஆழ்துளை சுனையை உறிஞ்சினால், பசையற வெறுமணல் பாலைவனமாய்ப் பொசுங்கும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+Where Sangam Palai once budded with Paathiri, uprooting hardy Iluppai trees and draining aquifers with deep borewells strips the last living moisture—turning adaptive drylands into scorching, lifeless desert.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'பொசுங்குமே' (Egara Eeru — evoking sterile modern desert sand scorching lifeless; 100% distinct from all 29 prior endings P-01 through P-29) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: அன்று (தேமா) | பாலை (தேமா) | பாதிரி (கூவிளம்) | அரும்ப (புளிமா)
+  L2: இன்று (தேமா) | வேரற (கூவிளம்) | இலுப்பை (புளிமா) | வீழும் (தேமா)
+  L3: செந்நாய் (தேமா) | புள்ளினம் (கூவிளம்) | நிழலறச் (கருவிளம்) | சுருங்க (புளிமா)
+  L4: வெந்திட (கூவிளம்) | வழியற (கருவிளம்) | எயினரும் (கருவிளம்) | பிரிவர் (புளிமா)
+  L5: ஆழ்துளை (கூவிளம்) | அருஞ்சுனை (கருவிளம்) | உறிஞ்சின் (புளிமா)
+  L6: பாழ்படப் (கூவிளம்) | பசையற (கருவிளம்) | வெறுமணல் (கருவிளம்) | பொசுங்குமே (கருவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: அன்று / இன்று | L3-L4: செந்நாய் / வெந்திட | L5-L6: ஆழ்துளை / பாழ்படப் | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: அன்று/அரும்ப & பாலை/பாதிரி (double) | L2: இன்று/இலுப்பை & வேரற/வீழும் (double) | L3: செந்நாய்/சுருங்க | L4: வெந்திட/வழியற | L5: ஆழ்துளை/அருஞ்சுனை | L6: பாழ்படப்/பசையற/பொசுங்குமே (triple) | STATUS: PASS (All 6 lines)
+Karupporul Verification :
+  - Water & Flora        : அருஞ்சுனை, பாலை, பாதிரி, இலுப்பை
+  - Fauna & Birds        : செந்நாய், புள்ளினம்
+  - People & Extraction  : எயினர், ஆழ்துளை
+  - Behavioral Oodal     : Expresses Sangam Palai vs Modern Desert ecological breakdown purely through concrete action (வேரற இலுப்பை வீழும், நிழலறச் சுருங்க, வழியற எயினரும் பிரிவர், ஆழ்துளை அருஞ்சுனை உறிஞ்சின், வெறுமணல் பொசுங்குமே)
+  - Muthal Porul Exclusion: Palai's space/time markers (வேனில், பின்பனி, நண்பகல், நெடுஞ்சுரம்) cleanly reserved for P-05, P-15 & P-25 | STATUS: PASS
+
+[POEM_END]
