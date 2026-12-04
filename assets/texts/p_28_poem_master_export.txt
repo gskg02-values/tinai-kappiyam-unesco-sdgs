@@ -1,0 +1,93 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-28
+POEM_NUMBER   : பாடல் 28 (Poem 28)
+URIPPORUL     : ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning)
+PORUL_TYPE    : கருப்பொருள் (Natural & Cultural Elements)
+TINAI         : மருதம் (Fertile Agricultural Plains)
+DEITY         : வேந்தன் / இந்திரன் (Venthan / Indiran — Guardian of rains, rivers & agrarian balance)
+WATER         : ஆறு, மனைக்கிணறு, பொய்கை — நதிமடி, கிணறெலாம், குளமொடு, பொய்கை (Riverbeds, farm & household wells, village tanks & lotus ponds)
+TREES         : காஞ்சி, வஞ்சி, மருதம் (Kanchi, Vanchi, Arjuna/Marutham)
+FLOWERS       : தாமரை, குவளை (Lotus, Water Lily)
+FAUNA         : எருமை, நீர்நாய் (Water Buffalo, River Otter)
+BIRDS         : நாரை, நீர்க்கோழி, அன்னம் (Stork/Heron, Waterfowl, Swan)
+PEOPLE        : உழவர், உழத்தியர், ஊரன் (Farmers)
+FOOD          : செந்நெல், வெண்ணெல், கரும்பு — கழனி, கரும்பு, கதிர்மணி (Paddy Fields, Sugarcane, Ripening Grain Ears)
+STAMP         : P-28 · ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning) · கருப்பொருள் (Natural & Cultural Elements) · மருதம் (Fertile Agricultural Plains)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+மணலெலாம் மருதொடு நதிமடி பறித்திட
+கிணறெலாம் குளமொடு கரையற வறளும்
+காரை பொய்கைத் தாமரை குலைக்க
+நாரை நீர்நாய் அன்னமும் நலிந்திடும்
+உழவரின் உயிர்மண் நஞ்சுறின்
+கழனியும் கரும்பொடு கதிர்மணி அழுகுமே.
+
+[1_POEM_TRANSLITERATION]
+Maṇalelām marudhoḍu nadhimaḍi paṟitthiḍa
+Kiṇaṟelām kuḷamoḍu karaiyaṟa vaṟaḷum
+Kārai poykait thāmarai kulaikka
+Nārai nīrnāy aṉṉamum nalindhiḍum
+Uzhavariṉ uyirmaṇ nañjuṟiṉ
+Kazhaṉiyum karumpoḍu kadhirmaṇi azhugumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- மணலெலாம் நதிமடி பறித்திட = ஆற்றின் மடியிலுள்ள ஆற்றுமணலை முழுமையாக அள்ளிச் சுரண்ட (Mining Out All Riverbed Sand From the River's Lap)
+- மருதொடு = ஆற்றங்கரையைப் பிடித்து நிற்கும் மருதம், காஞ்சி, வஞ்சி மரங்களோடு (Alongside Riverbank Marutham Trees)
+- கரையற வறளும் = நீரின்றி வரப்புகளும் கரைகளும் வெடித்துப் போகும் அளவுக்கு வறண்டுவிடும் (Runs Dry Down to Bare, Cracking Embankments)
+- காரை = நீர்நிலைகளை மூடி ஆக்கிரமிக்கும் சிமெண்ட் காரையும் கட்டிடமும் (Concrete / Cement Paving Encroaching on Wetlands)
+- பொய்கைத் தாமரை குலைக்க = தாமரையும் குவளையும் மலரும் இயற்கைப் பொய்கைகளைத் தூர்த்துச் சிதைக்க (Destroying Natural Ponds Where Lotuses Bloom)
+- நலிந்திடும் = வாழ்விடமும் தூய நீரும் இழந்து மெலிந்து அழியும் (Declines and Wastes Away)
+- உயிர்மண் நஞ்சுறின் = நுண்ணுயிரிகள் வாழும் வேளாண் உயிர்மண் வேதிநச்சுகளால் விஷமானால் (If Living Agricultural Soil Turns Toxic With Chemicals)
+- கதிர்மணி அழுகுமே = அறுவடைக்குத் தயாராகும் நெற்கதிர் மணிகளும் கரும்பும் அழுகிப் பாழாகும் (Ripening Grain Ears & Crops Rot and Decay)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+ஆற்றின் மடியில் நீரைத் தேக்கி நிலத்தடி நீருக்கு ஊற்று தரும் ஆற்றுமணலையெல்லாம், கரை காக்கும் மருதம், காஞ்சி, வஞ்சி மரங்களோடு மனிதப் பேராசை அள்ளிப் பறித்துச் சுரண்டும்போது (மணலெலாம் மருதொடு நதிமடி பறித்திட), நிலத்தடி நீர்மட்டம் சரிந்து, ஊர்களில் உள்ள மனைக்கிணறுகளெல்லாம் குளங்களோடு சேர்ந்து கரைகள் வறண்டு வெடிக்குமளவுக்கு நீரற்றுப் போகின்றன (கிணறெலாம் குளமொடு கரையற வறளும்). நகர விரிவாக்கத்தின் காரைக் கட்டிடங்களும் கான்கிரீட் ஆக்கிரமிப்புகளும் (காரை) தாமரையும் குவளையும் பூக்கும் இயற்கைப் பொய்கைகளைத் தூர்த்துக் குலைக்கும்போது (பொய்கைத் தாமரை குலைக்க), அந்நீர்நிலைகளை நம்பி வாழும் நாரையும், நீர்நாயும், அன்னமும் (நாரை நீர்நாய் அன்னமும்), நீர்க்கோழி மற்றும் எருமை உள்ளிட்ட மருத உயிரினங்களும் வாழ்விடமிழந்து நலிந்து அழிகின்றன (நலிந்திடும்). இவ்வாறு உணவு படைக்கும் உழவர்களின் நுண்ணுயிர் நிறைந்த உயிர்மண் (உழவரின் உயிர்மண்) மிகை வேதிஉரங்களாலும் பூச்சிக்கொல்லி நச்சுகளாலும் விஷமாகிப் போனால் (நஞ்சுறின்), செழித்திருக்க வேண்டிய நெற்கழனிகளும், கரும்பொடு விளைந்த நெற்கதிர் மணிகளும் உயிர்ப்பிழந்து அழுகிப் பாழாகிவிடும் (கழனியும் கரும்பொடு கதிர்மணி அழுகுமே).
+
+[4_ENGLISH_EXPLANATION]
+When uncontrolled sand mining strips away riverbed sand (Manalelaam Nadhimadi Paritthida) alongside riverbank Marutham, Kanchi, and Vanchi trees (Marudhodu), groundwater recharge fails—and household and farm wells (Kinarelaam) alongside village tanks (Kulamodu) run dry right down to bare embankments (Karaiyara Varalum). As concrete paving and urban encroachment (Kaarai) bury natural ponds and destroy blooming lotuses and water lilies (Poykait Thamarai Kulaikka), wetland storks (Naarai), river otters (Neernaai), swans (Annamum), waterfowl, and buffaloes waste away in decline (Nalindhidum). If the living, microbe-rich soil tended by farmers (Uzhavarin Uyirman) turns poisoned with toxic chemicals (Nanjurin), paddy fields (Kazhaniyum) alongside sugarcane (Karumpodu) and ripening grain ears (Kadhirmani) rot and decay (Azhugume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+Fertile river plains (Marutham) are facing a four-front physical assault that directly hits human food and water security. First, illegal riverbed sand mining and riparian tree clearing (மணலெலாம் மருதொடு நதிமடி பறித்திட) rip away the natural sponge that slows river currents and filters water underground—instantly dropping water tables and drying out village tanks and wells (கிணறெலாம் குளமொடு கரையற வறளும்). Second, concrete sprawl over traditional ponds and lakes (காரை பொய்கைத் தாமரை குலைக்க) erases flood-absorbing wetlands and lotus ecosystems, starving indicator species like river otters (நீர்நாய்), storks (நாரை), and swans (அன்னம்) until freshwater biodiversity collapses (நலிந்திடும்). Third, overuse of synthetic pesticides, chemical fertilizers, and untreated effluents poisons the living soil microbiome (உழவரின் உயிர்மண் நஞ்சுறின்), destroying earthworms, beneficial bacteria, and natural drainage until roots choke and harvests of paddy and sugarcane rot (கழனியும் கரும்பொடு கதிர்மணி அழுகுமே). Restoring Marutham starts with banning riverbed sand stripping, reclaiming encroached lakes and ponds, and rebuilding chemical-free living soil.
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+நதிமணலும் மருதமும் பறித்துப் பொய்கையைக் காரையால் மூடி உழவரின் உயிர்மண்ணை நஞ்சாக்கினால், கிணறும் நீருயிரும் வறண்டு கழனியும் கதிர்மணியும் அழுகும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+Strip riverbed sand, pave over lotus ponds with concrete, and poison farmers' living soil—wells dry, wetland wildlife fades, and paddy fields and ripening grain rot away.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'அழுகுமே' (Egara Eeru — evoking stagnant, poisoned fields & rotting harvests; 100% distinct from all 27 prior endings P-01 through P-27) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: மணலெலாம் (கருவிளம்) | மருதொடு (கருவிளம்) | நதிமடி (கருவிளம்) | பறித்திட (கருவிளம்)
+  L2: கிணறெலாம் (கருவிளம்) | குளமொடு (கருவிளம்) | கரையற (கருவிளம்) | வறளும் (புளிமா)
+  L3: காரை (தேமா) | பொய்கைத் (தேமா) | தாமரை (கூவிளம்) | குலைக்க (புளிமா)
+  L4: நாரை (தேமா) | நீர்நாய் (தேமா) | அன்னமும் (கூவிளம்) | நலிந்திடும் (கருவிளம்)
+  L5: உழவரின் (கருவிளம்) | உயிர்மண் (புளிமா) | நஞ்சுறின் (கூவிளம்)
+  L6: கழனியும் (கருவிளம்) | கரும்பொடு (கருவிளம்) | கதிர்மணி (கருவிளம்) | அழுகுமே (கருவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: மணலெலாம் / கிணறெலாம் | L3-L4: காரை / நாரை | L5-L6: உழவரின் / கழனியும் | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: மணலெலாம்/மருதொடு | L2: கிணறெலாம்/குளமொடு/கரையற (triple) | L3: காரை/குலைக்க | L4: நாரை/நீர்நாய்/நலிந்திடும் (triple) | L5: உழவரின்/உயிர்மண் | L6: கழனியும்/கரும்பொடு/கதிர்மணி (triple) | STATUS: PASS (All 6 lines)
+Karupporul Verification :
+  - Water & Flora        : நதிமடி, கிணறெலாம், குளம், பொய்கை, மருதம், தாமரை
+  - Fauna & Birds        : நாரை, நீர்நாய், அன்னம்
+  - People & Food        : உழவர், கழனி, கரும்பு, கதிர்மணி
+  - Behavioral Oodal     : Expresses human-induced ecological disruption purely through concrete action (நதிமடி பறித்திட, காரை பொய்கைத் தாமரை குலைக்க, உயிர்மண் நஞ்சுறின், கதிர்மணி அழுகுமே)
+  - Muthal Porul Exclusion: Marutham's space/time markers (வைகறை, வண்டல், அறுவகைப் பருவமும்) cleanly reserved for P-03, P-13 & P-23 | STATUS: PASS
+
+[POEM_END]

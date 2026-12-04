@@ -1,0 +1,93 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-27
+POEM_NUMBER   : பாடல் 27 (Poem 27)
+URIPPORUL     : ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning)
+PORUL_TYPE    : கருப்பொருள் (Natural & Cultural Elements)
+TINAI         : முல்லை (Forests & Pastoral Lands)
+DEITY         : மாயோன் / திருமால் (Maayon / Thirumal — Guardian of woodland balance & pastoral sustenance)
+WATER         : காட்டாறு — வனப்புனல் (Jungle streams & woodland rivulets)
+TREES         : கொன்றை, காயா, குருந்தம் (Golden Shower, Ironwood, Wild Lime)
+FLOWERS       : முல்லை, பிடவம், தோன்றி (Wild Jasmine, Pidavam, Crimson Lily)
+FAUNA         : மான், முயல், புலி, ஆனிரை (Deer, Hare, Tiger, Cattle Herds)
+BIRDS         : காட்டுக்கோழி, மயில் (Jungle Fowl, Peacock)
+PEOPLE        : ஆயர், ஆய்ச்சியர், இடையர் (Pastoral Herders)
+FOOD          : வரகு, சாமை, பால் (Kodo Millet, Little Millet, Pure Milk)
+STAMP         : P-27 · ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning) · கருப்பொருள் (Natural & Cultural Elements) · முல்லை (Forests & Pastoral Lands)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+அழிவுறக் குருந்தொடு பிடவமும் அகற்றிட
+கழிவுநீர் கசிந்திட வனப்புனல் கலங்கிடும்
+முயலொடு மயிலும் மானும் நீங்கிட
+பயனறப் புலத்தில் ஆனிரை மெலிந்திடும்
+இடையரின் இடமெலாம் சுரண்டிடின்
+தடையுற வரகும் பாலும் தேயுமே.
+
+[1_POEM_TRANSLITERATION]
+Azhivuṟak kurundhoḍu piḍavamum agaṟṟiḍa
+Kazhivunīr kasindhiḍa vaṉappuṉal kalaṅgiḍum
+Muyaloḍu mayilum māṉum nīṅgiḍa
+Payaṉaṟap pulatthil āṉirai melindhiḍum
+Iḍaiyariṉ iḍamelām suraṇḍiḍiṉ
+Thaḍaiyuṟa varagum pālum thēyumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- குருந்தொடு பிடவமும் அகற்றிட = முல்லை நிலக் காட்டு எலுமிச்சை மரங்களையும் பிடவம் மலர்ச்செடிகளையும் வெட்டி அழித்து அகற்ற (Clearing Away Wild Lime Trees & Native Pidavam Woodland Flora)
+- கழிவுநீர் கசிந்திட = தொழிற்சாலை மற்றும் நகரக் கழிவுநீர் காட்டுக்குள் ஊடுருவிக் கசிய (As Toxic Wastewater & Effluents Seep In)
+- வனப்புனல் கலங்கிடும் = தூய காட்டாறு மாசுபட்டுக் கலங்கிப் போகும் (The Jungle Stream Turns Foul and Turbid)
+- நீங்கிட = வாழ்விடம் இழந்து காட்டை விட்டு வெளியேற (To Depart / Be Displaced From Habitat)
+- பயனறப் புலத்தில் = மேய்ச்சல் வளமும் தீவனமும் அற்றுப்போன புல்வெளியில் (Across Degraded, Unproductive Pastureland)
+- ஆனிரை மெலிந்திடும் = பசுக்கூட்டங்கள் ஊட்டமின்றி உடல் மெலிந்து தளரும் (Cattle Herds Grow Gaunt and Weak)
+- இடையரின் இடமெலாம் சுரண்டிடின் = இடையர் வாழும் மேய்ச்சல் வெளிகளையும் வனவளத்தையும் எல்லை மீறிச் சுரண்டினால் (If the Entire Pastoral Domain Is Plundered and Over-Extracted)
+- தடையுறத் தேயுமே = இயற்கைச் சுழற்சி தடைபட்டு மெள்ள அரித்துத் தேய்ந்து குறையும் (Choked in Cycle, Steadily Erodes and Dwindles Away)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+முல்லை நிலத்துக் காடழிப்பால் குருந்தம், கொன்றை, காயா முதலிய மரங்களொடு பிடவம், முல்லை, தோன்றி ஆகிய இயற்கைத் தாவரங்களும் அழிவுறுமாறு வெட்டி அகற்றப்படும்போது (அழிவுறக் குருந்தொடு பிடவமும் அகற்றிட), மனித மாசுபாட்டால் வெளியேறும் கழிவுநீர் காட்டுக்குள் கசிந்து கலந்து (கழிவுநீர் கசிந்திட), உயிர்களுக்கு நன்னீர் தரும் வனப்புனலாகிய காட்டாறு முற்றிலும் கலங்கி மாசுபட்டுப் போகிறது (வனப்புனல் கலங்கிடும்). நிழலும் நீரும் உணவும் இழந்ததால் முயல்களொடு மயில்களும் மான்களும் காட்டுக்கோழிகளும் தம் வாழ்விடத்தை விட்டு நீங்கி வெளியேறிவிட (முயலொடு மயிலும் மானும் நீங்கிட), மேய்ச்சல் வளம் அற்றுப்போன புல்வெளியில் (பயனறப் புலத்தில்) பசுக்கூட்டங்களான ஆனிரைகள் சத்தான தீவனமின்றி மெலிந்து தளர்கின்றன (ஆனிரை மெலிந்திடும்). இவ்வாறு ஆயர், இடையர் மக்கள் சார்ந்து வாழும் மேய்ச்சல் இடங்களையெல்லாம் ஆக்கிரமித்தும் வரம்பின்றியும் சுரண்டிக்கொண்டே சென்றால் (இடையரின் இடமெலாம் சுரண்டிடின்), முல்லை நிலத்தின் உயிர்ச்சுழற்சி தடைபட்டு (தடையுற), இயற்கை உணவான வரகு, சாமை தானியங்களும் தூய பாலும் நாளுக்கு நாள் அரித்துத் தேய்ந்து குன்றிவிடும் (வரகும் பாலும் தேயுமே).
+
+[4_ENGLISH_EXPLANATION]
+When deforestation clears away Mullai's wild lime trees (Kurundhodu), golden shower, ironwood, and native Pidavam woodland blooms (Pidavamum Agarrida), and toxic wastewater seeps into the forest floor (Kazhivuneer Kasindhida), jungle streams turn foul and turbid (Vanappunal Kalangidum). Stripped of clean water, shade, and cover, hares (Muyalodu), peacocks (Mayilum), and deer (Maanum) abandon their degraded habitat (Neengida), while cattle herds (Aanirai) grow gaunt and weak across barren, nutrient-stripped pastures (Payanarap Pulatthil Melindhidum). If unchecked extraction and encroachment strip away the entire pastoral domain of Idaiyar communities (Idaiyarin Idamelaam Surandidin), natural cycles choke (Thadaiyura), and both hardy Kodo millet and pure nourishing milk steadily erode away (Varagum Paalum Theyume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+Pastoral woodlands (Mullai) unravel through a clear chain of human-induced physical disruptions—not abstract conflict. First comes deforestation and land-clearing (குருந்தொடு பிடவமும் அகற்றிட): bulldozing native Kurundham, Kondrai, Kaayaa, and wild understory shrubs for real estate, monocultures, and highways. Next comes water pollution (கழிவுநீர் கசிந்திட வனப்புனல் கலங்கிடும்): untreated sewage, agricultural runoff, and industrial effluents seeping into forest streams. Together, canopy loss and fouled water sever habitats—forcing hares, peacocks, and deer out of their native range (முயலொடு மயிலும் மானும் நீங்கிட) and degrading open grasslands until grazing cattle grow undernourished (பயனறப் புலத்தில் ஆனிரை மெலிந்திடும்). Finally, over-extraction and encroachment on common grazing lands (இடையரின் இடமெலாம் சுரண்டிடின்) choke pastoral livelihoods at the root, eroding both resilient dryland millets (வரகு, சாமை) and the supply of clean, natural milk (வரகும் பாலும் தேயுமே). Protecting woodland corridors, keeping streams effluent-free, and guarding pastoral commons from over-extraction are the concrete steps required to halt Mullai's erosion.
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+குருந்தொடு பிடவம் அகற்றிக் கழிவுநீரால் வனப்புனலைக் கலக்கி இடையரின் இடமெலாம் சுரண்டினால், முயல்மயில் மானும் நீங்கி வரகும் பாலும் தடையுறத் தேயும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+Clear woodland trees, seep wastewater into forest streams, and strip pastoral commons—wildlife departs, herds weaken, and both native millet and pure milk steadily erode away.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'தேயுமே' (Egara Eeru — evoking steady erosion of pastoral sustenance; 100% distinct from all 26 prior endings P-01 through P-26) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: அழிவுறக் (கருவிளம்) | குருந்தொடு (கருவிளம்) | பிடவமும் (கருவிளம்) | அகற்றிட (கருவிளம்)
+  L2: கழிவுநீர் (கருவிளம்) | கசிந்திட (கருவிளம்) | வனப்புனல் (கருவிளம்) | கலங்கிடும் (கருவிளம்)
+  L3: முயலொடு (கருவிளம்) | மயிலும் (புளிமா) | மானும் (தேமா) | நீங்கிட (கூவிளம்)
+  L4: பயனறப் (கருவிளம்) | புலத்தில் (புளிமா) | ஆனிரை (கூவிளம்) | மெலிந்திடும் (கருவிளம்)
+  L5: இடையரின் (கருவிளம்) | இடமெலாம் (கருவிளம்) | சுரண்டிடின் (கருவிளம்)
+  L6: தடையுற (கருவிளம்) | வரகும் (புளிமா) | பாலும் (தேமா) | தேயுமே (கூவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: அழிவுறக் / கழிவுநீர் | L3-L4: முயலொடு / பயனறப் | L5-L6: இடையரின் / தடையுற | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: அழிவுறக்/அகற்றிட | L2: கழிவுநீர்/கசிந்திட/கலங்கிடும் (triple) | L3: முயலொடு/மயிலும்/மானும் (triple) | L4: பயனறப்/புலத்தில் | L5: இடையரின்/இடமெலாம் | L6: தடையுற/தேயுமே | STATUS: PASS (All 6 lines)
+Karupporul Verification :
+  - Water & Flora        : வனப்புனல், குருந்தம், பிடவம்
+  - Fauna & Birds        : முயல், மயில், மான், ஆனிரை
+  - People & Food        : இடையர், வரகு, பால்
+  - Behavioral Oodal     : Expresses human-induced ecological disruption purely through concrete action (அகற்றிட, கழிவுநீர் கசிந்திட, நீங்கிட, சுரண்டிடின், தடையுறத் தேயுமே)
+  - Muthal Porul Exclusion: Mullai's space/time markers (கார் காலம், மாலை, செம்புலம்) cleanly reserved for P-02, P-12 & P-22 | STATUS: PASS
+
+[POEM_END]

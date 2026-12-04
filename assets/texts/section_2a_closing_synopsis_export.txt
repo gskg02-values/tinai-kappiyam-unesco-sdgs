@@ -1,0 +1,104 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+SECTION       : பகுதி 2A நிறைவுச் சுருக்கம் — Section 2A Closing Synopsis
+========================================================================
+
+[SYNOPSIS_START]
+SECTION_ID    : SEC-2A
+COMBINATION   : இருத்தல் (Iruthal — Waiting) -> முதற்பொருள் (Muthal Porul — Space & Time) -> ஐந்திணை (5 Tinai Landscapes)
+POEM_RANGE    : P-11 to P-15
+ENDING_SUITE  : பொலியுமே (Shines forth) -> தழைக்குமே (Flourishes evergreen) -> தொலையுமே (Lost beyond recovery) -> அமிழுமே (Submerges) -> திரியுமே (Mutates into desert)
+
+------------------------------------------------------------------------
+[1_TOLKAPPIYAM_VS_REAWAKENED]
+------------------------------------------------------------------------
+- Core Subject of Iruthal:
+  Classical  : Patient, faithful waiting of the heroine (Thalaivi) for her partner's return during the monsoon dusk.
+  Reawakened : Planetary Steadfastness, Dormancy, Trust in Seasonal Cycles & Intergenerational Continuity across all five ecosystems.
+
+- Landscape Scope:
+  Classical  : Locked Iruthal primarily to Mullai (forests at monsoon dusk).
+  Reawakened : Unlocks Iruthal across all five worlds—revealing how mountain bedrock, untended forests, rain-fed plains, coastal lagoons, and summer drylands each rely on unhurried patience to sustain life.
+
+- Role of Muthal Porul:
+  Classical  : Seasons and hours heighten the emotional ache of waiting.
+  Reawakened : Space and Time operate as Earth's recharge, storage, and buffering clock—proving that dormancy is never idleness, and that breaking seasonal timing betrays nature's waiting.
+
+- Shift in Closing Cadence:
+  Pillar 1 (P-01 to P-10) : Closed uniformly on ecological fracture verdicts.
+  Section 2A (P-11 to P-15): Balances affirmative regeneration verdicts (பொலியுமே, தழைக்குமே) with stark cycle-collapse warnings (தொலையுமே, அமிழுமே, திரியுமே), showing Iruthal purely through lived action without repeating label words.
+
+------------------------------------------------------------------------
+[2_FIVE_LANDSCAPE_SNAPSHOT]
+------------------------------------------------------------------------
+[SNAP_P11]
+ID           : P-11
+TINAI        : குறிஞ்சி (Mountains)
+TIME_SEASON  : Koothir, Munpani | Midnight (Yamam)
+WAITING_LAW  : Mountain bedrock holds winter dew in silent dormancy, releasing pure water only when the appointed season arrives.
+TURN_L5      : பதறாப் போக்கினில் பொறுத்திடின்
+CRISIS_MIRROR: Aquifer over-drilling, impatient extraction, shortened cool recharge seasons -> depleted water reserves before they ripen.
+VERDICT_E    : பொலியுமே (Shines forth / Flourishes)
+
+[SNAP_P12]
+ID           : P-12
+TINAI        : முல்லை (Forests & Pastoral Lands)
+TIME_SEASON  : Kaar Kaalam | Dusk (Maalai)
+WAITING_LAW  : Untended red forest earth banks monsoon rain for both present and future, spontaneously birthing rare medicinal herbs.
+TURN_L5      : இன்றுடன் வருநாள் ஈட்டின்
+CRISIS_MIRROR: Deforestation, concrete sprawl, artificial monocultures -> loss of nature's self-healing pharmacy and natural water bank.
+VERDICT_E    : தழைக்குமே (Flourishes evergreen)
+
+[SNAP_P13]
+ID           : P-13
+TINAI        : மருதம் (Fertile Agricultural Plains)
+TIME_SEASON  : All 6 Seasons (Monsoon) | Dawn (Vaikarai)
+WAITING_LAW  : Irrigated Nanjai and rain-fed Punjai wait through dormancy to turn timely monsoon showers into abundant food for all.
+TURN_L5      : தாளமும் சுழற்சியும் தவறின்
+CRISIS_MIRROR: Shifting monsoons, chemical soil exhaustion, climate instability -> irreversible topsoil and food-security collapse.
+VERDICT_E    : தொலையுமே (Lost beyond recovery)
+
+[SNAP_P14]
+ID           : P-14
+TINAI        : நெய்தல் (Seashore & Coastal Region)
+TIME_SEASON  : All 6 Seasons | Sunset (Erpaadu)
+WAITING_LAW  : Lagoons and vast sandy shores wait quietly through the year to stand as living shields against cyclones and rising seas.
+TURN_L5      : கரையொடு பெருமணல் குலைந்திடின்
+CRISIS_MIRROR: Coastal reclamation, sand mining, mangrove clearing + sea-level rise -> storm surges and floods submerging inland cities.
+VERDICT_E    : அமிழுமே (Submerges)
+
+[SNAP_P15]
+ID           : P-15
+TINAI        : பாலை (Arid & Parched Wasteland)
+TIME_SEASON  : Venil, Pinpani | Midday (Nanpagal)
+WAITING_LAW  : Summer endurance rewarded by dew and timely monsoon enriches soil; unrewarded waiting turns fertile worlds into desert.
+TURN_L5      : பயனறப் பெரும்பெயல் பிசகிடின்
+CRISIS_MIRROR: Runaway global heating & failed monsoons -> mountains, forests, and farmlands alike mutating into parched Palai.
+VERDICT_E    : திரியுமே (Mutates into desert)
+
+------------------------------------------------------------------------
+[3_TAMIL_CLOSING_SYNOPSIS — நிறைவுச் சுருக்கம்]
+------------------------------------------------------------------------
+பகுதி 2A-இல் அமைந்த ஐந்து பாடல்களும் (P-11 முதல் P-15 வரை) இயற்கையின் மௌன ஆற்றலாகிய 'இருத்தல்' (பொறுமை, உறக்க நிலை, காலச் சுழற்சியில் நம்பிக்கை, தலைமுறைத் தொடர்ச்சி) எனும் புவி விதியை முதற்பொருளின் வழியே வெளிப்படுத்துகின்றன.
+
+குறிஞ்சி மலைப் பாறைகளில் முன்பனித் துளிகள் அமைதியாய்க் கனிந்து காலமறிந்து சுரப்பதும் (பொலியுமே); முல்லைச் செம்மண் பேணுநர் இன்றியும் கார்மழையை இன்றும் நாளைக்குமாய்ப் பொதிந்து அரிய மூலிகைகளைப் பிறப்பித்து என்றும் பசுமையாய் இருப்பதும் (தழைக்குமே); மருதத்தின் நன்செயும் புன்செயும் பருவமழை காத்து நின்று உலகிற்கு உணவளிப்பதும், அச்சுழற்சி தவறினால் மீளிலா அழிவு நேர்வதும் (தொலையுமே); நெய்தலின் கழிமுகமும் பெருமணலும் அமைதியாய்ப் பொறுத்துப் புயலையும் உயர்கடலையும் தடுத்து ஊர்களைக் காப்பதும், அவை குலைந்தால் கடல் நிலம் புகுவதும் (அமிழுமே); பாலையில் வெயில் சுமந்த காத்திருப்புக்குப் பருவமழை பிசகினால் வயலும் மலையும் வனமும் வறள்சுரமாய்த் திரிவதும் (திரியுமே) — இவை அனைத்தும் இயற்கையின் காத்திருப்பு என்பது சோம்பல் அன்று; அதுவே வாழ்வின் காப்பு அரண் என்பதை உணர்த்துகின்றன.
+
+------------------------------------------------------------------------
+[4_ENGLISH_CLOSING_SYNOPSIS]
+------------------------------------------------------------------------
+Poems P-11 through P-15 illuminate the quiet planetary law of Iruthal (Waiting: Steadfastness, Dormancy, Trust in Cycles & Continuity) through Muthal Porul (Space & Time) across all five landscapes.
+
+In Kurinji, winter dew matures unseen inside mountain rock until the right season arrives (Poliyume). In Mullai, untended red woodland soil banks monsoon rain for both today and tomorrow, spontaneously birthing rare medicinal herbs and remaining evergreen (Thazhaikkume). In Marutham, irrigated Nanjai and rain-fed Punjai wait through dormancy to feed humanity—warning that breaking seasonal cadence causes irreversible loss (Tholaiyume). In Neithal, lagoons and vast sandy shores wait quietly year-round to intercept cyclones and rising seas, lest the ocean rush inland to submerge settlements (Amizhume). Finally, in Palai, summer endurance proves that when broken monsoons betray nature's waiting, farmlands, mountains, and forests alike mutate into parched desert (Thiriyume).
+
+------------------------------------------------------------------------
+[5_MASTER_AXIOM_TAMIL — பகுதி 2A முதன்மைப் பொன்மொழி]
+------------------------------------------------------------------------
+இயற்கையின் அமைதியான காத்திருப்பு சோம்பல் அன்று; அதுவே நீரையும் வளத்தையும் புயல்காப்பையும் தலைமுறைக்குச் சேமிக்கும் புவி அறம்—அக்காலச் சுழற்சியைச் சிதைத்தால் செழிப்பு அனைத்தும் வறள்சுரமாய்த் திரியும்.
+
+------------------------------------------------------------------------
+[5_MASTER_AXIOM_ENGLISH]
+------------------------------------------------------------------------
+Nature's quiet waiting is never idleness—it is the planetary discipline that banks water, fertility, and storm shields across generations; break those seasonal cycles, and every fertile world mutates into desert.
+
+[SYNOPSIS_END]

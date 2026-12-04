@@ -1,0 +1,93 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-26
+POEM_NUMBER   : பாடல் 26 (Poem 26)
+URIPPORUL     : ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning)
+PORUL_TYPE    : கருப்பொருள் (Natural & Cultural Elements)
+TINAI         : குறிஞ்சி (Mountains)
+DEITY         : சேயோன் / முருகன் (Seyon / Murugan — Guardian of mountain harmony & wild hill life)
+WATER         : அருவி நீர், சுனை நீர் — அருவியும் (Mountain waterfalls & headwater springs)
+TREES         : அகில், வேங்கை, சந்தனம், தேக்கு (Eaglewood, Kino, Sandalwood, Teak)
+FLOWERS       : குறிஞ்சி, காந்தள் (12-Year Kurinji, Glory Lily)
+FAUNA         : புலி, யானை, கரடி, சிங்கம் — புலி, மதகரி (Tiger, Tusked Bull Elephant, Bear, Lion)
+BIRDS         : கிளி, மயில் — கிளியிசை (Parrot, Peacock)
+PEOPLE        : குறவர், குறத்தியர், வெற்பன் — சிறுகுடி (Kuravar Hill Stewards & Mountain Hamlets)
+FOOD          : தினை, மலைநெல், தேன் — தினைப்புனம், மலைத்தேன் (Foxtail Millet Slopes, Hill Paddy, Wild Mountain Honey)
+STAMP         : P-26 · ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning) · கருப்பொருள் (Natural & Cultural Elements) · குறிஞ்சி (Mountains)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+வேங்கை தேக்கும் வேரற அறுக்க
+தீங்குற அருவியும் தினைப்புனம் வறண்டிடும்
+புலியொடு மதகரி சிறுகுடி பொருதிட
+கலியுறக் குறிஞ்சியும் கிளியிசை கரைந்திடும்
+குறவொடு மலைத்தேன் குன்றிடின்
+அறமற அகிலொடு உயிர்த்தொடர் முறியுமே.
+
+[1_POEM_TRANSLITERATION]
+Vēṅgai thēkkum vēraṟa aṟukka
+Thīṅguṟa aruviyum thiṉaippuṉam vaṟaṇḍiḍum
+Puliyoḍu madhagari siṟuguḍi porudhiḍa
+Kaliyuṟak kuṟiñjiyum kiḷiyisai karaindhiḍum
+Kuṟavoḍu malaitthēṉ kuṉṟiḍiṉ
+Aṟamaṟa agiloḍu uyirtthoḍar muṟiyumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- வேரற அறுக்க = மலைமரங்களை வேரோடு முற்றிலும் வெட்டிச் சாய்க்க (Felling Mountain Trees Down to Their Very Roots)
+- தீங்குற = மாசும் அழிவும் சூழ்ந்து கேடு நேரிட (Afflicted With Ecological Harm & Degradation)
+- மதகரி = வலிமை மிக்க மலைக்காட்டு யானை (Mighty Tusked Bull Elephant)
+- சிறுகுடி = குறிஞ்சி நிலத்து மலைக்கிராமம் (Classical Kurinji Mountain Hamlet)
+- பொருதிட = வாழ்விடம் பறிபோன சீற்றத்தால் மனிதக் குடியிருப்புகளோடு மோத (To Clash / Collide in Hostile Conflict)
+- கலியுற = அமைதி குலைந்து பூசலும் துயரமும் மிக (Thrown Into Strife, Discord & Uproar)
+- கிளியிசை = மலைக்காட்டில் எதிரொலிக்கும் கிளிகளின் இன்னிசை (The Melodic Call of Mountain Parrots)
+- உயிர்த்தொடர் முறியுமே = ஒன்றையொன்று சார்ந்து வாழும் பல்லுயிர் உணவுச்சங்கிலியும் உறவும் அறுந்து முறியும் (The Living Web & Ecological Chain Snaps Apart)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+குறிஞ்சி மலைக்காட்டின் அரணாக நிற்கும் வேங்கை, தேக்கு, சந்தனம் முதலிய பழமரங்களை (வேங்கை தேக்கும்) மனிதப் பேராசை வேரோடு அறுத்து வெட்டிச் சாய்க்கும்போது (வேரற அறுக்க), நீர்ப்பிடிப்பு சிதைந்து கேடு சூழ (தீங்குற), வற்றாது பாய வேண்டிய அருவிநீரும் சுனைகளும், அவற்றை நம்பிய தினைப்புனமும் மலைநெல்லும் வறண்டு போகின்றன (அருவியும் தினைப்புனம் வறண்டிடும்). காடும் வழித்தடமும் பறிபோனதால் மலைப்புலியும் வலிமை மிக்க யானைகளும் (புலியொடு மதகரி), கரடி முதலிய வனவிலங்குகளும் இயற்கைப் பிணக்கால் மலைச்சிறுகுடிகளோடும் மனிதக் குடியிருப்புகளோடும் மோதத் தொடங்குகின்றன (சிறுகுடி பொருதிட). இந்தப் பூசலும் குழப்பமும் மிகும்போது (கலியுற), பன்னீராண்டுக்கு ஒருமுறை பூக்கும் குறிஞ்சியும் காந்தள் மலர்களும் சிதைந்து, மலைக்காடெங்கும் ஒலித்த கிளிகளின் இன்னிசையும் மயில்களின் ஆரவாரமும் கரைந்து மௌனமாகிவிடுகின்றன (குறிஞ்சியும் கிளியிசை கரைந்திடும்). இவ்வாறு காட்டைப் பேணி வாழ்ந்த குறவர் மக்களொடு (குறவொடு) வண்டினம் சேர்க்கும் மலைத்தேனும் குன்றி அழிந்துபோனால் (மலைத்தேன் குன்றிடின்), இயற்கை அறம் முற்றிலும் அற்றுப்போய் (அறமற), நறுமணம் வீசும் அகில் மரத்தொடு குறிஞ்சி மலையின் முழு உயிர்த்தொடரும் அறுந்து முறிந்துவிடும் (அகிலொடு உயிர்த்தொடர் முறியுமே).
+
+[4_ENGLISH_EXPLANATION]
+When human excess fells ancient kino (Vengai) and teak (Thekku) trees down to their very roots (Verara Arukka), ecological harm takes hold (Theengura): mountain waterfalls (Aruviyum), springs, and hillside foxtail-millet slopes (Thinaippunam) run dry (Varandidum). Stripped of canopy and ancient corridors, tigers (Puliyodu) and mighty tusked elephants (Madhagari) recoil in Oodal and clash directly with mountain hamlets (Sirugudi Porudhida). As discord and strife spread across the hills (Kaliyura), twelve-year Kurinji blooms (Kurinjiyum), glory lilies, and the vibrant song of parrots (Kiliyisai) and peacocks dissolve into silence (Karaindhidum). If indigenous Kuravar hill stewards (Kuravodu) and wild mountain honey (Malaitthen) dwindle away (Kunridin), stripped of ethical balance (Aramara), eaglewood (Agilodu) and the entire living ecological chain of the mountains snap apart (Uyirtthodar Muriyume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+Every headline today about human-elephant conflict, straying tigers, dried mountain waterfalls, and disappearing mountain birds is the living signature of Kurinji's Oodal. When commercial logging, monoculture plantations, resorts, and road projects clear native shola and timber trees (Vengai, Thekku, Sandhanam, Agil) down to the roots (வேங்கை தேக்கும் வேரற அறுக்க), mountains lose the living sponge that feeds waterfalls and springs (அருவியும் தினைப்புனம் வறண்டிடும்). Blocked from ancient migration paths and stripped of forage, elephants (மதகரி) and apex predators (புலி) have nowhere left to go—entering hill hamlets (சிறுகுடி பொருதிட) in tragic collisions that neither wildlife nor villagers wanted. Meanwhile, invasive weeds and habitat fragmentation erase Neelakurinji and Kaanthal meadows, starving wild bees (மலைத்தேன்), silencing parrots (கிளியிசை) and peacocks, and severing the generational stewardship of indigenous Kuravar communities (குறவொடு). Treating mountain life as extractable timber instead of an interconnected web (உயிர்த்தொடர்) snaps the very chain that keeps highlands—and downstream valleys—alive (உயிர்த்தொடர் முறியுமே).
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+வேங்கையும் தேக்கும் வேரற அறுத்தால் அருவியும் தினையும் வறண்டு புலியும் களிறும் சிறுகுடியோடு பொருதும்; குறவொடு மலைத்தேன் குன்றினால் அகிலொடு மலையின் உயிர்த்தொடரே முறியும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+Fell mountain trees to their roots and waterfalls dry while tigers and elephants clash with hill villages—let indigenous stewards and wild honey dwindle, and the entire living web of the mountains snaps apart.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'முறியுமே' (Egara Eeru — evoking the snapping of the mountain ecological chain; 100% distinct from all 25 prior endings P-01 through P-25) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: வேங்கை (தேமா) | தேக்கும் (தேமா) | வேரற (கூவிளம்) | அறுக்க (புளிமா)
+  L2: தீங்குற (கூவிளம்) | அருவியும் (கருவிளம்) | தினைப்புனம் (கருவிளம்) | வறண்டிடும் (கருவிளம்)
+  L3: புலியொடு (கருவிளம்) | மதகரி (கருவிளம்) | சிறுகுடி (கருவிளம்) | பொருதிட (கருவிளம்)
+  L4: கலியுறக் (கருவிளம்) | குறிஞ்சியும் (கருவிளம்) | கிளியிசை (கருவிளம்) | கரைந்திடும் (கருவிளம்)
+  L5: குறவொடு (கருவிளம்) | மலைத்தேன் (புளிமா) | குன்றிடின் (கூவிளம்)
+  L6: அறமற (கருவிளம்) | அகிலொடு (கருவிளம்) | உயிர்த்தொடர் (கருவிளம்) | முறியுமே (கருவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: வேங்கை / தீங்குற | L3-L4: புலியொடு / கலியுறக் | L5-L6: குறவொடு / அறமற | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: வேங்கை/வேரற | L2: தீங்குற/தினைப்புனம் | L3: புலியொடு/பொருதிட | L4: கலியுறக்/குறிஞ்சியும்/கிளியிசை/கரைந்திடும் (quadruple) | L5: குறவொடு/குன்றிடின் | L6: அறமற/அகிலொடு | STATUS: PASS (All 6 lines)
+Karupporul Verification :
+  - Water & Flora        : அருவி, வேங்கை, தேக்கு, அகில், குறிஞ்சி
+  - Fauna & Birds        : புலி, மதகரி, கிளியிசை
+  - People & Food        : சிறுகுடி, குறவர், தினைப்புனம், மலைத்தேன்
+  - Behavioral Oodal     : Expresses Friction & Estrangement purely through lived action (வேரற அறுக்க, சிறுகுடி பொருதிட, கலியுறக் கரைந்திடும், அறமற உயிர்த்தொடர் முறியுமே)
+  - Muthal Porul Exclusion: Kurinji's space/time markers (யாமம், கூதிர், முன்பனி) cleanly reserved for P-01, P-11 & P-21 | STATUS: PASS
+
+[POEM_END]

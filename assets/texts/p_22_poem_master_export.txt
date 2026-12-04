@@ -1,0 +1,89 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-22
+POEM_NUMBER   : பாடல் 22 (Poem 22)
+URIPPORUL     : ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning)
+PORUL_TYPE    : முதற்பொருள் (Space & Time)
+TINAI         : முல்லை (Forests & Pastoral Lands)
+NILAM         : காடும் காடு சார்ந்த இடமும் — கானகம், வனவெளி, செம்புலம் (Forest Expanse, Woodland Tracts & Red Forest Earth)
+PERUMPOZHUTHU : கார் காலம் — கார்முகில், வளமழை (Monsoon / Rainy Season — ஆவணி, புரட்டாசி)
+SIRUPOZHUTHU  : மாலை (Dusk / Evening — 6:00 PM to 10:00 PM)
+STAMP         : P-22 · ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning) · முதற்பொருள் (Space & Time) · முல்லை (Forests & Pastoral Lands)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+கானகம் கணக்கறக் கனலெழ எரிக்க
+வானகம் வளமழை விலகியே மறுக்கும்
+வெம்மை மாலை கார்முகில் வறள
+செம்புலம் சுடர்மிகச் சிதைவுற வெதும்பிடும்
+பிணக்கொடு வனவெளி பிளந்திடின்
+இணக்கற இருநிலம் இறுகியே வெடிக்குமே.
+
+[1_POEM_TRANSLITERATION]
+Kāṉagam kaṇakkaṟak kaṉalezha erikka
+Vāṉagam vaḷamazhai vilagiyē maṟukkum
+Vemmai mālai kārmugil vaṟaḷa
+Sempulam suḍarmigac cidhaivuṟa vedhumbiḍum
+Piṇakkoḍu vaṉaveḷi piḷandhiḍiṉ
+Iṇakkaṟa irunilam iṟugiyē veḍikkumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- கணக்கற = அளவும் எல்லையும் இன்றி (Recklessly / Without Measure)
+- கனலெழ எரிக்க = காட்டுத்தீயும் வெப்பமும் கொழுந்துவிட்டெரியக் காட்டை அழிக்க (Burning and Clearing Woodlands Amid Raging Heat)
+- விலகியே மறுக்கும் = இயற்கைப் பிணக்கால் மழைமேகங்கள் விலகிச் சென்று மழையை மறுக்கும் (Turns Away in Estrangement and Withholds Rain)
+- வெம்மை மாலை = குளிர் இழந்து வெப்பம் கக்கும் முல்லை மாலைப் பொழுது (Feverish, Heat-Scorched Dusk)
+- வெதும்பிடும் = ஈரமிழந்து வெப்ப வேதனையால் வாடித் துடிக்கும் (Withers and Suffers in Feverish Agony)
+- பிணக்கொடு = இயற்கையோடு கொண்ட முரண்பட்ட பகையுணர்வோடு (With Adversarial Friction / Estrangement)
+- இணக்கற = வானுக்கும் மண்ணுக்குமான நல்லிணக்கம் முற்றிலும் அற்றுப்போக (Stripped of All Ecological Harmony)
+- இருநிலம் = பரந்த பெருநிலம் / பூமி (The Vast Living Earth)
+- இறுகியே வெடிக்குமே = உயிர்ப்பற்றுப் பாறைபோல் இறுகிப் பிளவுற்று வெடிக்கும் (Hardens Into Barren Crust and Cracks Wide Open)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+முல்லை நிலத்துக் கானகத்தை (கானகம்) எவ்வித அளவும் எல்லையும் இன்றி (கணக்கற) வெப்பத் தணல் கொழுந்துவிட்டெரியுமாறு (கனலெழ) மனிதர்கள் அழித்து எரிக்கும்போது (எரிக்க), காட்டோடு உயிர்த்தொடர்பு கொண்ட வானமும் (வானகம்) அவ்வெல்லை மீறலால் பிணங்கி, வளம்தரும் மழையை விலக்கிக் கொண்டு பொழிய மறுத்துவிடுகிறது (வளமழை விலகியே மறுக்கும்). குளிரும் அமைதியும் நிறைந்திருக்க வேண்டிய முல்லை மாலைப் பொழுது (மாலை) வெப்பம் கக்கும் வெம்மை மாலையாக மாறி (வெம்மை மாலை), கார் காலத்து மழைமுகில்கள் நீரற்று வறண்டுபோக (கார்முகில் வறள), பசுமை பொதிய வேண்டிய செம்மண் நிலமான செம்புலம் (செம்புலம்) மிகுதியான சுடர்வெப்பத்தால் சிதைவுற்று வாடி வெதும்புகிறது (சுடர்மிகச் சிதைவுற வெதும்பிடும்). இவ்வாறு இயற்கையின் ஒழுங்கோடு பிணங்கிப் பகைகொண்டு (பிணக்கொடு) விரிந்த வனவெளியைப் பிளந்து அழித்துக்கொண்டே சென்றால் (வனவெளி பிளந்திடின்), வானுக்கும் காட்டுக்கும் இடையிலான இணக்கம் முற்றிலும் அற்றுப்போய் (இணக்கற), வளமான இப்பெருநிலமெல்லாம் ஈரமிழந்து பாறைபோல் இறுகி ஆழமாய் வெடித்துச் சிதறும் (இருநிலம் இறுகியே வெடிக்குமே).
+
+[4_ENGLISH_EXPLANATION]
+When humanity recklessly burns and clears the forest expanse (Kaanagam Kanakkarak Kanalezha Erikka), the sky itself estranges itself in Oodal—pulling away nourishing rains and withholding its grace (Vaanagam Valamazhai Vilagiye Marukkum). As Mullai's once-cool dusk turns feverish (Vemmai Maalai) and monsoon clouds run barren (Kaarmugil Varala), the red woodland earth fractures under searing heat and suffers in dry agony (Sempulam Sudarmigac Sidhaivura Vedhumbidum). If humans persist in cleaving open the forest expanse in hostile friction (Pinakkodu Vanaveli Pilandhidin), stripped of all sky-to-soil harmony (Inakkara), the vast Earth hardens into lifeless crust and splits wide open (Irunilam Irugiye Vedikkume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+Forests do not merely receive rain—forests summon rain. Through evapotranspiration (the "biotic pump"), intact woodlands breathe moisture upward into the sky (கானகம் <-> வானகம்), anchoring monsoon clouds and keeping evening temperatures cool. When reckless deforestation, slash-and-burn clearing, highway fragmentation, and carbon-heavy sprawl tear into forest cover (கானகம் கணக்கறக் கனலெழ எரிக்க), that ancient dialogue between land and sky breaks into Oodal. The atmosphere pushes back: monsoon corridors weaken or shift erratically (வளமழை விலகியே மறுக்கும்), dusk traps urban and wildfire heat (வெம்மை மாலை), and vital carbon sinks flip into carbon sources. Deprived of both canopy shade and seasonal rain, fertile red soil bakes hard, loses microbial life, and cracks into arid fissures (இருநிலம் இறுகியே வெடிக்குமே)—reminding us that a war against forests is a direct war against our own rain and climate stability.
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+கானகத்தைக் கணக்கற எரித்தால் வானகமும் வளமழையை மறுக்கும்; பிணக்கொடு வனவெளியைப் பிளந்தால் இணக்கற இருநிலம் இறுகியே வெடிக்கும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+Burn the forest without measure and the sky withholds its rain—cleave the woodlands in reckless friction, and stripped of harmony, the living Earth hardens and cracks wide open.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'வெடிக்குமே' (Egara Eeru — evoking crusted red earth cracking wide open under drought & severed monsoons; 100% distinct from all 21 prior endings P-01 through P-21) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: கானகம் (கூவிளம்) | கணக்கறக் (கருவிளம்) | கனலெழ (கருவிளம்) | எரிக்க (புளிமா)
+  L2: வானகம் (கூவிளம்) | வளமழை (கருவிளம்) | விலகியே (கருவிளம்) | மறுக்கும் (புளிமா)
+  L3: வெம்மை (தேமா) | மாலை (தேமா) | கார்முகில் (கூவிளம்) | வறள (புளிமா)
+  L4: செம்புலம் (கூவிளம்) | சுடர்மிகச் (கருவிளம்) | சிதைவுற (கருவிளம்) | வெதும்பிடும் (கருவிளம்)
+  L5: பிணக்கொடு (கருவிளம்) | வனவெளி (கருவிளம்) | பிளந்திடின் (கருவிளம்)
+  L6: இணக்கற (கருவிளம்) | இருநிலம் (கருவிளம்) | இறுகியே (கருவிளம்) | வெடிக்குமே (கருவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: கானகம் / வானகம் | L3-L4: வெம்மை / செம்புலம் | L5-L6: பிணக்கொடு / இணக்கற | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: கானகம்/கணக்கறக்/கனலெழ (triple) | L2: வானகம்/வளமழை/விலகியே (triple) | L3: வெம்மை/வறள | L4: செம்புலம்/சுடர்மிகச்/சிதைவுற (triple) | L5: பிணக்கொடு/பிளந்திடின் | L6: இணக்கற/இருநிலம்/இறுகியே (triple) | STATUS: PASS (All 6 lines)
+Muthal Porul Verification:
+  - நிலம் (Land)         : கானகம், வனவெளி, செம்புலம் (Forest Expanse, Woodland Tracts & Red Forest Earth)
+  - பெரும்பொழுது (Season) : கார்முகில், வளமழை (Monsoon / Rainy Season)
+  - சிறுபொழுது (Time)   : மாலை (Dusk / Evening)
+  - Behavioral Oodal     : Expresses Friction & Estrangement purely through lived action (கணக்கறக் கனலெழ எரிக்க, வளமழை விலகியே மறுக்கும், பிணக்கொடு வனவெளி பிளந்திடின்)
+  - Karupporul Exclusion : Mullai's Karupporul elements (கொன்றை, காயா, முல்லை, மான், முயல், மயில், ஆயர், இடையர், வரகு, சாமை, காட்டாறு) cleanly reserved for P-27 | STATUS: PASS
+
+[POEM_END]

@@ -1,0 +1,89 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-25
+POEM_NUMBER   : பாடல் 25 (Poem 25)
+URIPPORUL     : ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning)
+PORUL_TYPE    : முதற்பொருள் (Space & Time)
+TINAI         : பாலை (Arid & Parched Wasteland)
+NILAM         : சுரமும் சுரம் சார்ந்த இடமும் — நெடுஞ்சுரம், வெஞ்சுரம் (Pre-Existing Geographical Desert Advancing Outward to Overtake Mountains & Forests)
+PERUMPOZHUTHU : வேனில் (இளவேனில், முதுவேனில்), பின்பனி (Scorching Summer & Retreating Late Winter Dew)
+SIRUPOZHUTHU  : நண்பகல் (Midday — 10:00 AM to 2:00 PM)
+STAMP         : P-25 · ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning) · முதற்பொருள் (Space & Time) · பாலை (Arid & Parched Wasteland)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+கொடுவளி கொதிப்புற வளமெலாம் கறந்திட
+நெடுஞ்சுரம் நகரப் பின்பனி பிரிந்திடும்
+மலைவனம் வறள நண்பகல் மிகைத்திட
+நிலைகெடப் பருவம் வேனில் நீளும்
+வெஞ்சுரம் விளைவற விரியின்
+பஞ்சமும் பசியொடு புவியெலாம் படருமே.
+
+[1_POEM_TRANSLITERATION]
+Koḍuvaḷi kodhippuṟa vaḷamelām kaṟandhiḍa
+Neḍuñcuram nagarap piṉpaṉi pirindhiḍum
+Malaivaṉam vaṟaḷa naṇpagal migaitthiḍa
+Nilaigeḍap paruvam vēṉil nīḷum
+Veñcuram viḷaivaṟa viriyiṉ
+Pañjamum pasiyoḍu puviyelām paḍarumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- கொடுவளி = வளிமண்டலத்தைக் கெடுக்கும் தீங்கு விளைவிக்கும் நச்சுவாயுக்கள் (Harmful / Toxic Atmospheric Gases)
+- கொதிப்புற = காற்றுமண்டலம் வெப்பத்தால் கொதித்துத் தகிக்க (Superheating the Air Into Boiling Heat)
+- வளமெலாம் கறந்திட = புவியின் இயற்கை வளங்களை எல்லை மீறிச் சுரண்டிக் கறக்க (Over-Extracting Every Drop of Natural Wealth Without Limit)
+- நெடுஞ்சுரம் நகர = இயற்கையான தட்பவெப்ப மண்டலத்தால் முன்னரே அமைந்த பரந்த பாலைநிலம் தன் எல்லையைத் தாண்டி முன்னேறி நகர (As the Pre-Existing Geographical Desert Marches Outward Beyond Its Bounds)
+- மலைவனம் = பசுமை நிறைந்த குறிஞ்சி மலையும் முல்லை வனமும் (Green Kurinji Mountains & Mullai Forests)
+- நண்பகல் மிகைத்திட = நண்பகல் வெப்பம் எல்லை மீறிப் பெருக (As Midday Heat Intensifies Beyond Measure)
+- வேனில் நீளும் = பருவ ஒழுங்கு சிதைந்து கோடைக் காலம் நீண்டுகொண்டே போகும் (Scorching Summer Stretches On Endlessly)
+- விளைவற = வேளாண் விளைச்சலும் அறுவடையும் அற்றுப்போக (Wiping Out Harvests and Crop Yields)
+- பஞ்சமும் பசியொடு படருமே = கொடிய உணவுப் பஞ்சமும் பசியும் உலகெங்கும் பரவும் (Famine Together With Hunger Spreads Across the Earth)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+தீங்கு விளைவிக்கும் கடுமையான நச்சுவாயுக்கள் (கொடுவளி) வளிமண்டலத்தில் கொதிப்பேற்ற (கொதிப்புற), புவியின் இயற்கை வளங்களையெல்லாம் மனிதர்கள் அளவின்றிச் சுரண்டிக் கறக்கும்போது (வளமெலாம் கறந்திட), இயற்கையான தட்பவெப்ப அமைப்பால் முன்னரே வரையறுக்கப்பட்டிருந்த பரந்த பாலைநிலமாகிய நெடுஞ்சுரம் (நெடுஞ்சுரம்) தன் எல்லையைத் தாண்டிப் பசுமை நிலங்களை நோக்கி நகரத் தொடங்கி (நகர), வெப்பத்தைத் தணிக்கும் பின்பனிப் பருவம் விலகிப் பிரிந்துவிடுகிறது (பின்பனி பிரிந்திடும்). அதனால் பசுமையாக விளங்க வேண்டிய குறிஞ்சி மலையும் முல்லை வனமும் (மலைவனம்) ஈரமிழந்து வறண்டுபோக (வறள), பாலைக்குரிய நண்பகல் வெப்பம் அளவுக்கு மீறித் தகிக்க (நண்பகல் மிகைத்திட), புவியின் காலநிலை சமநிலை சிதைந்து (நிலைகெட), பருவச் சுழற்சிகள் மாறுபட்டுக் கோடை வேனில் காலம் நீண்டுகொண்டே செல்கிறது (பருவம் வேனில் நீளும்). இவ்வாறு கொடிய வெஞ்சுரம் (வெஞ்சுரம்) பயிர் விளைச்சலையும் அறுவடையையும் முற்றிலும் அழிக்குமாறு (விளைவற) தொடர்ந்து விரிந்துகொண்டே போனால் (விரியின்), உணவுப் பஞ்சமும் கொடும்பசியும் (பஞ்சமும் பசியொடு) இப்புவியெங்கும் தடுக்க இயலாமல் பரவிவிடும் (புவியெலாம் படருமே).
+
+[4_ENGLISH_EXPLANATION]
+As harmful atmospheric gases (Koduvali) superheat the air (Kodhippura) while humanity relentlessly over-extracts Earth's wealth (Valamelaam Karandhida), the pre-existing sprawling desert (Nedunjuram) begins marching outward past its natural zone (Nagara) and cooling late winter dew retreats (Pinpani Pirindhidum). Forced dry by this clash, once-green Kurinji mountains and Mullai forests parch (Malaivanam Varala) as midday heat intensifies beyond natural bounds (Nanpagal Migaitthida); losing climatic stability (Nilaigeda), weather cycles warp and scorching summer stretches endlessly (Paruvam Venil Neelum). If fierce desert wasteland keeps expanding (Venjuram Viriyin) until harvests fail completely (Vilaivara), famine hand-in-hand with hunger (Panjamum Pasiyodu) will spread across the entire Earth (Puviyelaam Padarume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+Geographically, Earth has always held natural desert zones shaped by planetary wind belts and rainfall shadows (நெடுஞ்சுரம்). The crisis of our century is anthropogenic desertification: humanity's reckless Oodal of excess resource extraction and harmful greenhouse gases (கொடுவளி கொதிப்புற வளமெலாம் கறந்திட) forcing arid boundaries to creep outward into living, green ecosystems (நெடுஞ்சுரம் நகர). As global heating erodes cool dew cycles (பின்பனி பிரிந்திடும்), elevates midday thermal extremes (நண்பகல் மிகைத்திட), and stretches heatwaves into longer summers (வேனில் நீளும்), even lush mountains (Kurinji) and woodlands (Mullai) are forced to dry out and flip into desert (மலைவனம் வறள). That catastrophic climate shift strikes directly at global food security—shriveling staple harvests (விளைவற) and turning ecological neglect into the real threat of widespread hunger and famine (பஞ்சமும் பசியொடு புவியெலாம் படருமே). Curbing harmful emissions and excess extraction is how we keep Palai within its natural borders so Earth's green zones continue feeding humanity.
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+கொடுவளி கொதிப்புற வளமெலாம் கறந்தால் நெடுஞ்சுரம் நகர்ந்து மலைவனத்தையும் வறளச் செய்யும்; வெஞ்சுரம் விளைவற விரிந்தால் பஞ்சமும் பசியும் புவியெலாம் படரும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+Let harmful gases overheat the sky while stripping Earth without limit, and ancient deserts will march across green mountains and forests—let scorching wasteland erase our harvests, and famine will spread across the globe.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'படருமே' (Egara Eeru — evoking desertification & famine spreading unchecked across the globe; 100% distinct from all 24 prior endings P-01 through P-24) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: கொடுவளி (கருவிளம்) | கொதிப்புற (கருவிளம்) | வளமெலாம் (கருவிளம்) | கறந்திட (கருவிளம்)
+  L2: நெடுஞ்சுரம் (கருவிளம்) | நகரப் (புளிமா) | பின்பனி (கூவிளம்) | பிரிந்திடும் (கருவிளம்)
+  L3: மலைவனம் (கருவிளம்) | வறள (புளிமா) | நண்பகல் (கூவிளம்) | மிகைத்திட (கருவிளம்)
+  L4: நிலைகெடப் (கருவிளம்) | பருவம் (புளிமா) | வேனில் (தேமா) | நீளும் (தேமா)
+  L5: வெஞ்சுரம் (கூவிளம்) | விளைவற (கருவிளம்) | விரியின் (புளிமா)
+  L6: பஞ்சமும் (கூவிளம்) | பசியொடு (கருவிளம்) | புவியெலாம் (கருவிளம்) | படருமே (கருவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: கொடுவளி / நெடுஞ்சுரம் | L3-L4: மலைவனம் / நிலைகெடப் | L5-L6: வெஞ்சுரம் / பஞ்சமும் | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: கொடுவளி/கொதிப்புற/கறந்திட (triple) | L2: நெடுஞ்சுரம்/நகரப் & பின்பனி/பிரிந்திடும் (double) | L3: மலைவனம்/மிகைத்திட | L4: நிலைகெடப்/நீளும் | L5: வெஞ்சுரம்/விளைவற/விரியின் (triple) | L6: பஞ்சமும்/பசியொடு/புவியெலாம்/படருமே (quadruple) | STATUS: PASS (All 6 lines)
+Muthal Porul Verification:
+  - நிலம் (Land)         : நெடுஞ்சுரம், வெஞ்சுரம் advancing over மலைவனம் (Pre-Existing Geographical Desert Advancing Over Mountains & Forests)
+  - பெரும்பொழுது (Season) : பின்பனி, வேனில் (Retreating Late Winter Dew & Prolonging Summer)
+  - சிறுபொழுது (Time)   : நண்பகல் (Midday)
+  - Behavioral Oodal     : Expresses Friction & Estrangement purely through lived action (கொடுவளி கொதிப்புற வளமெலாம் கறந்திட, நெடுஞ்சுரம் நகரப் பின்பனி பிரிந்திடும், வெஞ்சுரம் விளைவற விரியின்)
+  - Karupporul Exclusion : Palai's Karupporul elements (இலுப்பை, ஓமை, பாலை tree, குரவம், பாதிரி, மராஅம், களிறு, செந்நாய், கழுகு, பருந்து, புறா, எயினர், மறவர், வற்றிய சுனை/கிணறு) cleanly reserved for P-30 | STATUS: PASS
+
+[POEM_END]

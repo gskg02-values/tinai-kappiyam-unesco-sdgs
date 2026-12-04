@@ -1,0 +1,89 @@
+========================================================================
+PROJECT TITLE : உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam
+SUBTITLE      : Tolkappiyam Reawakened for Timeless Human & Planetary Wisdom
+METER         : Nerisai Asiriyappa (4, 4, 4, 4, 3, 4 Seers | Classical 'ஏ' Close)
+========================================================================
+
+[POEM_START]
+ID            : P-24
+POEM_NUMBER   : பாடல் 24 (Poem 24)
+URIPPORUL     : ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning)
+PORUL_TYPE    : முதற்பொருள் (Space & Time)
+TINAI         : நெய்தல் (Seashore & Coastal Region)
+NILAM         : கடலும் கடல் சார்ந்த இடமும் — கடலடி, விரிதிரை, புணரி, மணற்கரை (Deep Ocean Reservoir, Vast Surging Sea & Sandy Coastline)
+PERUMPOZHUTHU : ஆறு பெரும்பொழுதுகளும் — பற்பல பருவமும் (All Six Seasons of the Year)
+SIRUPOZHUTHU  : எற்பாடு — எற்படு பொழுதினில் (Late Afternoon / Sunset — 2:00 PM to 6:00 PM)
+STAMP         : P-24 · ஊடல் (Friction & Estrangement: Human Excess, Ecological Rift, Climate Feedback & Reckoning) · முதற்பொருள் (Space & Time) · நெய்தல் (Seashore & Coastal Region)
+
+------------------------------------------------------------------------
+[READER_VIEW — வாசகர் பார்வை]
+------------------------------------------------------------------------
+
+[1_POEM_TAMIL]
+கரிப்புகை கனல்மிகக் கடலடி நிறைத்திட
+விரிதிரை வெகுண்டெழ விசைமிகக் குமுறும்
+எற்படு பொழுதினில் எழுபுயல் சுழல
+பற்பல பருவமும் புணரியும் உயரும்
+கோளகம் மனிதரும் குலைக்கின்
+மீளற மணற்கரை உயிர்க்குலம் விழுங்குமே.
+
+[1_POEM_TRANSLITERATION]
+Karippugai kaṉalmigak kaḍalaḍi niṟaitthiḍa
+Viridhirai veguṇḍezha visaimigak kumuṟum
+Eṟpaḍu pozhudhiṉil ezhupuyal suzhala
+Paṟpala paruvamum puṇariyum uyarum
+Kōḷagam maṉidharum kulaikkiṉ
+Mīḷaṟa maṇaṟkarai uyirkkulam vizhuṅgumē.
+
+[2_MICRO_GLOSSARY — அருஞ்சொற்பொருள்]
+- கரிப்புகை = எரிபொருள் எரிப்பால் எழும் கரிமப் புகை (Carbon Smoke / Greenhouse Emissions)
+- கடலடி நிறைத்திட = உலகின் வெப்பமும் கரிமமும் சேமிக்கும் கடலின் ஆழ்கருவூலம் நிரம்பி வழிய (Filling the Deep Ocean Reservoir Beyond Its Carrying Capacity)
+- விரிதிரை = பரந்து விரிந்த கடலலைப் பரப்பு (Vast Expanse of Ocean Waves)
+- வெகுண்டெழ = இயற்கைப் பிணக்கால் சினங்கொண்டு பொங்கியெழ (Rising in Wrathful Recoil / Ecological Oodal)
+- விசைமிகக் குமுறும் = பேராற்றலோடு ஆழத்திலிருந்து சீறிக் குமுறும் (Seethes and Roars From the Deep With Surging Force)
+- எழுபுயல் சுழல = கடும் சூறாவளிப் புயல்கள் உருவாகிச் சுழன்றடிக்க (Severe Cyclonic Storms Rising and Whirling)
+- புணரியும் உயரும் = கடல்நீர் மட்டம் எல்லை மீறி உயரும் (The Ocean Level Swells and Rises)
+- கோளகம் = உயிர்கள் வாழும் புவிக்கோள வீடு (The Planetary Biosphere / Living Globe)
+- மீளற விழுங்குமே = மீண்டும் மீட்க இயலாதபடி முற்றிலும் விழுங்கி அழிக்கும் (Irreversibly Swallows Whole Beyond Recovery)
+
+[3_TAMIL_EXPLANATION — தமிழ் விளக்கம்]
+மனிதச் செயல்களால் எழும் கரிப்புகையும் (கரிப்புகை) கட்டுப்பாடற்ற வெப்பத் தணலும் (கனல்மிக) புவியின் மிகப்பெரிய வெப்ப-கரிமச் சேமிப்புக் கருவூலமான கடலின் ஆழத்தை அளவுக்கு மீறி நிரப்பும்போது (கடலடி நிறைத்திட), இதுவரை அமைதியாகச் சுமை தாங்கிய பரந்த கடற்பரப்பு (விரிதிரை) அவ்வெல்லை மீறலால் பிணங்கிச் சினங்கொண்டெழுந்து (வெகுண்டெழ) பேராற்றலோடு ஆழத்திலிருந்து குமுறத் தொடங்குகிறது (விசைமிகக் குமுறும்). கதிரவன் சாயும் நெய்தலின் எற்படு பொழுதினில் (எற்படு பொழுதினில்) ஆற்றல் மிகுந்த கடும் புயல்கள் எழுந்து சுழன்றடிக்க (எழுபுயல் சுழல), ஆண்டின் அனைத்துப் பருவகாலங்களிலும் (பற்பல பருவமும்) வெப்பத்தால் விரிவடைந்து கடலின் நீர்மட்டம் தொடர்ந்து உயர்ந்துகொண்டே செல்கிறது (புணரியும் உயரும்). இவ்வாறு மனிதர்கள் இப்புவிக்கோளத்தின் சமநிலையைத் தொடர்ந்து குலைத்துக்கொண்டே சென்றால் (கோளகம் மனிதரும் குலைக்கின்), மீண்டும் பழைய நிலைக்குத் திரும்ப இயலாத மீளா அழிவாக (மீளற), பொங்கி வரும் கடலே கடற்கரை மணற்பரப்பையும் கடல்சார் பல்லுயிர்க்குலத்தையும் முற்றிலும் விழுங்கிவிடும் (மணற்கரை உயிர்க்குலம் விழுங்குமே).
+
+[4_ENGLISH_EXPLANATION]
+As carbon-smoke (Karippugai) and intense heat (Kanalmiga) flood the deep ocean reservoir (Kadaladi Niraitthida) beyond what it can bear, the vast expanse of ocean waves (Viridhirai) rises in wrathful Oodal (Vegundezha) and seethes from the depths with surging force (Visaimigak Kumurum). Across Neithal's afternoon sunset hour (Erpadu Pozhudhinil), severe cyclonic storms rise and whirl (Ezhupuyal Suzhala), while through every season of the year (Parpala Paruvamum) the warming sea swells and rises (Punariyum Uyarum). If humanity persists in shattering the equilibrium of our planetary home (Kolagam Manidharum Kulaikkin), the enraged ocean delivers an irreversible reckoning (Meelara)—swallowing sandy coastlines and marine biodiversity whole (Manarkarai Uyirkkulam Vizhungume).
+
+[5_GREEN_THINKING — பசுமைச் சிந்தனை]
+The world's oceans are Earth's silent shield—absorbing over 90% of excess human-generated heat and roughly a quarter of global carbon emissions (கரிப்புகை கனல்மிகக் கடலடி நிறைத்திட). Yet even Earth's largest carbon and thermal reservoir has breaking points. When fossil-fuel combustion pushes ocean heat and acidification past natural limits, the sea turns from patient buffer into fierce Oodal (விரிதிரை வெகுண்டெழ விசைமிகக் குமுறும்). Superheated surface waters fuel rapidly intensifying cyclonic storms (எழுபுயல் சுழல), thermal expansion and melting ice drive relentless sea-level rise across all six seasons (பற்பல பருவமும் புணரியும் உயரும்), and marine heatwaves and acidifying waters trigger cascading biodiversity collapse across reefs and pelagic ecosystems. Worst of all, deep-ocean warming, polar ice-sheet melt, and sea-level rise operate on centuries-long inertia—meaning once humanity shatters this planetary threshold (கோளகம் மனிதரும் குலைக்கின்), coastlines and marine life face irreversible loss (மீளற மணற்கரை உயிர்க்குலம் விழுங்குமே).
+
+[6_ONE_LINE_QUOTE_TAMIL — சுருக்கப் பொன்மொழி]
+கரிப்புகையும் கனலும் கடலடியை நிறைத்தால் விரிதிரை வெகுண்டு புயலாய்ச் சுழன்று உயரும்; மனிதர் கோளகத்தைக் குலைத்தால் கடலே மீளறக் கரையையும் உயிர்க்குலத்தையும் விழுங்கும்.
+
+[6_ONE_LINE_QUOTE_ENGLISH]
+Overload the ocean's deep reservoir with carbon-smoke and heat, and it recoils in cyclones and rising seas—shatter the planetary balance, and the sea irreversibly swallows both coast and living biodiversity.
+
+------------------------------------------------------------------------
+[SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு]
+------------------------------------------------------------------------
+
+[7_PROSODY_AND_STRUCTURAL_AUDIT]
+Meter & Seer Count      : Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer) | STATUS: PASS
+Classical Ending (ஏ)    : Closes on 'விழுங்குமே' (Egara Eeru — visceral oceanic verdict evoking rising seas irreversibly swallowing coasts and marine life; 100% distinct from all 23 prior endings P-01 through P-23) | STATUS: PASS
+Pure Iyarseer Foot Scan :
+  L1: கரிப்புகை (கருவிளம்) | கனல்மிகக் (கருவிளம்) | கடலடி (கருவிளம்) | நிறைத்திட (கருவிளம்)
+  L2: விரிதிரை (கருவிளம்) | வெகுண்டெழ (கருவிளம்) | விசைமிகக் (கருவிளம்) | குமுறும் (புளிமா)
+  L3: எற்படு (கூவிளம்) | பொழுதினில் (கருவிளம்) | எழுபுயல் (கருவிளம்) | சுழல (புளிமா)
+  L4: பற்பல (கூவிளம்) | பருவமும் (கருவிளம்) | புணரியும் (கருவிளம்) | உயரும் (புளிமா)
+  L5: கோளகம் (கூவிளம்) | மனிதரும் (கருவிளம்) | குலைக்கின் (புளிமா)
+  L6: மீளற (கூவிளம்) | மணற்கரை (கருவிளம்) | உயிர்க்குலம் (கருவிளம்) | விழுங்குமே (கருவிளம்)
+  STATUS: PASS (23/23 pure 2-asai Iyarseers)
+Asiriyathalai (தளை)     : 17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை) | STATUS: PASS
+Couplet Rhyme (Edugai)  : L1-L2: கரிப்புகை / விரிதிரை | L3-L4: எற்படு / பற்பல | L5-L6: கோளகம் / மீளற | STATUS: PASS (Exact vowel-length & consonant match)
+Alliteration (Monai)    : L1: கரிப்புகை/கனல்மிகக்/கடலடி (triple) | L2: விரிதிரை/வெகுண்டெழ/விசைமிகக் (triple) | L3: எற்படு/எழுபுயல் | L4: பற்பல/பருவமும்/புணரியும் (triple) | L5: கோளகம்/குலைக்கின் | L6: மீளற/மணற்கரை | STATUS: PASS (All 6 lines)
+Muthal Porul Verification:
+  - நிலம் (Land)         : கடலடி, விரிதிரை, புணரி, மணற்கரை (Deep Ocean Reservoir, Vast Surging Sea & Sandy Coastline)
+  - பெரும்பொழுது (Season) : பற்பல பருவமும் (All Six Seasons)
+  - சிறுபொழுது (Time)   : எற்படு பொழுதினில் (Late Afternoon / Sunset)
+  - Behavioral Oodal     : Expresses Friction & Estrangement purely through lived action (கரிப்புகை கனல்மிகக் கடலடி நிறைத்திட, விரிதிரை வெகுண்டெழ விசைமிகக் குமுறும், கோளகம் மனிதரும் குலைக்கின்)
+  - Karupporul Exclusion : Neithal's Karupporul elements (கண்டல், புன்னை, ஞாழல், தாழை, நெய்தல், சுறா, முதலை, அன்றில், பரதவர், மீன், அளம்) cleanly reserved for P-29 | STATUS: PASS
+
+[POEM_END]
