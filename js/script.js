@@ -47,23 +47,23 @@
         theme: "Quarrel",
         desc: "Creative Friction, Self-Restraint & Ethical Accountability"
       },
-      {
+{
         index: 3,
-        key: "irangal",
+        key: "pirithal",
         code: "04",
+        tamil: "பிரிதல்",
+        eng: "Pirithal",
+        theme: "Separation",
+        desc: "Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift"
+      },
+      {
+        index: 4,
+        key: "irangal",
+        code: "05",
         tamil: "இரங்கல்",
         eng: "Irangal",
         theme: "Yearning / Lament",
         desc: "Humility Before Vastness, Empathy & Moral Conscience"
-      },
-      {
-        index: 4,
-        key: "pirithal",
-        code: "05",
-        tamil: "பிரிதல்",
-        eng: "Pirithal",
-        theme: "Separation",
-        desc: "Transition, Letting Go & Resilience Under Scarcity"
       }
     ],
     poruls: [
