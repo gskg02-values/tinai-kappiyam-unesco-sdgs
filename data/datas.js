@@ -34,42 +34,519 @@ const SITE_CONFIG = {
    PURPOSE: Supplies HTML content when clicking items in the right-side drawer.
    ============================================================================ */
 const MENU_PAGES = {
-  about: {
-    title: "About The World Tinai Kappiyam",
+
+about: {
+    title: "About The Living World Tinai Kappiyam",
     html: `
-      <p><strong>உலகத் திணைக் காப்பியம் (The World Tinai Kappiyam)</strong> is a 50-poem open public-good initiative inspired by the two-millennia-old Tamil grammatical treatise <em>Tolkappiyam</em>.</p>
-      <p>Classical Sangam literature mapped human inner life (<em>Uripporul</em>) onto five living ecological worlds (<em>Tinais</em>: Kurinji, Mullai, Marutham, Neithal, and Palai). This project expands that architecture from romantic poetry into a universal planetary covenant—5 Uripporuls × 2 Porul Dimensions (<em>Muthal Porul</em> &amp; <em>Karupporul</em>) × 5 Landscapes = 50 original 6-line <em>Nerisai Asiriyappa</em> poems.</p>
+      <section class="modal-section">
+        <h3 class="modal-heading">Reawakening Two Millennia of Ecological Intelligence</h3>
+
+        <div class="modal-hero-split">
+          <figure class="modal-hero-figure">
+            <img src="assets/images/modal-about.jpg" alt="Classical Tolkappiyam heritage and the five living Tinai worlds" class="modal-hero-img" onerror="this.closest('figure').hidden=true">
+            <figcaption class="modal-hero-caption">Tolkappiyam · ஐந்திணை உலகம்</figcaption>
+          </figure>
+
+          <div class="modal-hero-body">
+            <p>Long before modern ecology coined words like <em>biome</em>, <em>watershed</em>, or <em>biosphere</em>, the ancient Tamil world composed <strong><em>Tolkappiyam</em></strong>—the oldest surviving Tamil grammar treatise, the earliest extant long work of Tamil literature, and the foundational authority on classical Tamil linguistics, poetics, and ancient Tamil society. In its monumental <em>Porulatikaram</em> (Book of Meaning), <em>Tolkappiyar</em> did something unprecedented in world literary history: he refused to separate human consciousness from the natural world.</p>
+          </div>
+        </div>
+
+        <p>He classified Earth into five living ecosystems—called <em>Tinai</em> (and revered as <em>Ulagam</em>, or living "worlds"): <strong>Kurinji</strong> (Mountains), <strong>Mullai</strong> (Forests &amp; Pastoral Lands), <strong>Marutham</strong> (Fertile Agricultural Plains), <strong>Neithal</strong> (Coast &amp; Sea), and <strong>Palai</strong> (Arid Drylands)—each governed by the interplay of Space and Time (<em>Muthal Porul</em>), Living Flora, Fauna, Water, and Culture (<em>Karupporul</em>), and Human Inner Experience (<em>Uripporul</em>).</p>
+
+        <p><strong>உலகத் திணைக் காப்பியம் — The Living World Tinai Kappiyam</strong> is an original, open-access 50-poem digital epic inspired by <em>Tolkappiyam</em>—built not to imitate or replace that ancient classic, but to reawaken its grammatical genius for a century confronting climate breakdown, global warming, biodiversity loss, and ecological alienation.</p>
+      </section>
+
+      <section class="modal-section">
+        <h3 class="modal-heading">How This Work Honors—Yet Differs From—Classical <em>Tolkappiyam</em></h3>
+
+        <div class="modal-table-wrap">
+          <table class="modal-table">
+            <thead>
+              <tr>
+                <th>Dimension</th>
+                <th>Classical <em>Tolkappiyam</em> (2,000+ Years Ago)</th>
+                <th><em>The Living World Tinai Kappiyam</em> (50-Poem Epic)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Core Purpose</strong></td>
+                <td>The foundational treatise codifying classical Tamil phonology, morphology, poetics, and ancient Tamil society.</td>
+                <td>A contemporary planetary eco-epic translating <em>Tolkappiyar’s</em> <em>Tinai</em> architecture into timeless ecological and ethical wisdom for all humanity.</td>
+              </tr>
+              <tr>
+                <td><strong>Scope of <em>Uripporul</em> (Inner Experience)</strong></td>
+                <td>Framed the five <em>Akam</em> experiences (<em>Punartal, Iruthal, Oodal, Pirithal, Irangal</em>) primarily through the intimate love of two individuals (<em>Thalaivan</em> and <em>Thalaivi</em>).</td>
+                <td>Expands the five experiences into a universal human–Earth arc: <strong>Union</strong> (Symbiosis), <strong>Waiting</strong> (Cycles &amp; Dormancy), <strong>Friction</strong> (Human Excess &amp; Climate Feedback), <strong>Separation</strong> (Ecological Loss &amp; Displacement), and <strong>Lament</strong> (Moral Conscience &amp; Renewal).</td>
+              </tr>
+              <tr>
+                <td><strong>Landscape Mapping</strong></td>
+                <td>Paired each <em>Uripporul</em> primarily with one signature landscape (e.g., <em>Punartal</em> with Kurinji; <em>Irangal</em> with Neithal) in a classical 1-to-1 correspondence.</td>
+                <td>Unlocks a <strong>5 &times; 2 &times; 5 Universal Matrix</strong>: every one of the five human–planetary experiences is examined across all five landscapes, separately through Space &amp; Time (<em>Muthal Porul</em>) and Living Nature &amp; Culture (<em>Karupporul</em>) = <strong>50 original poems</strong>.</td>
+              </tr>
+              <tr>
+                <td><strong>Role of Nature (<em>Muthal</em> &amp; <em>Karupporul</em>)</strong></td>
+                <td>Geography, seasons, flora, and fauna served as the living atmospheric mirror and metaphor (<em>Ullurai</em>) deepening human emotion.</td>
+                <td>Space, Time, and Living Webs stand as the active planetary engine—showing how breaking seasonal and ecological alignment triggers real-world warming, drought, sea-level rise, and species collapse.</td>
+              </tr>
+              <tr>
+                <td><strong>Poetic &amp; Digital Form</strong></td>
+                <td>Classical <em>Noorpa</em> grammatical sutras and Sangam poetic conventions preserved in palm-leaf manuscripts and scholarly commentaries.</td>
+                <td><strong>50 audited 6-line <em>Nerisai Asiriyappa</em> poems</strong> (1,150 pure 2-<em>asai</em> <em>Iyarseers</em> with <strong>50 strictly unique classical 'ஏ' closing verbs</strong>), paired with bilingual explanations, <em>Green Thinking</em> essays, and a transparent <em>Scholar View</em> prosody audit.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="modal-section">
+        <h3 class="modal-heading">What Makes This Webpage Unique in the World</h3>
+
+        <ul class="modal-list">
+          <li><strong>Strict Classical Prosody Meets Modern Climate Science:</strong> Every single poem honors <em>Tolkappiyar’s</em> exacting <strong>நேரிசை ஆசிரியப்பா (<em>Nerisai Asiriyappa</em>)</strong> cadence (4, 4, 4, 4, 3, 4 <em>seers</em>), verified foot-by-foot for pure <em>Iyarseers</em>, pure <em>Asiriyathalai</em>, paired <em>Edugai</em> (rhyme), and <em>Monai</em> (alliteration). Across all 50 poems, the deliberate drop to 3 <em>seers</em> on Line 5 (<em>ஈற்றயலடி முச்சீர்</em>) serves as an audible fault line—letting the reader feel the exact instant human excess fractures natural balance or moral conscience turns toward healing.</li>
+          <li><strong>50 Unrepeated Classical 'ஏ' (<em>Ekaram</em>) Endings:</strong> From the opening warning of P-01 (<em>மாயுமே</em> — perishes) across 48 distinct ecological verbs to the closing planetary benediction of P-50 (<em>வாழுமே</em> — will live on), no closing verb is ever repeated—giving the entire epic a singular lexical fingerprint.</li>
+          <li><strong>Built for Both the Busy Global Reader and the Classical Scholar:</strong> Each poem opens in a clean <strong>Reader View (வாசகர் பார்வை)</strong>—offering Tamil verse, Roman transliteration, micro-glossary, Tamil and English interpretations, a modern <em>Green Thinking</em> takeaway, and a one-line distilled axiom—while a dedicated <strong>Scholar View (புலவர் பார்வை)</strong> exposes the complete 7-point classical <em>Yappilakkanam</em> prosodic audit for researchers, educators, and Tamil linguists.</li>
+          <li><strong>A Complete Five-Act Planetary Journey:</strong> Moving from harmony (<em>Punartal</em>) and patience (<em>Iruthal</em>), through ecological crisis (<em>Oodal</em>) and separation (<em>Pirithal</em>), into humility, empathy, and renewal (<em>Irangal</em>), the webpage offers an open-access cultural bridge linking ancient indigenous Tamil wisdom with modern environmental stewardship worldwide.</li>
+        </ul>
+      </section>
     `
   },
+
   mission: {
-    title: "Mission",
+    title: "Mission · செயல்நோக்கு",
     html: `
-      <p>To translate ancient Tamil ecological intelligence into accessible, bilingual timeless wisdom that fosters <strong>Ecological Literacy</strong> across generations.</p>
-      <p>Each poem illustrates how Land, Season, and Living Systems thrive in mutual harmony—and uses the classical 3-seer rhythm break on Line 5 to make readers feel the exact moment human imbalance triggers climate disruption, biodiversity loss, and planetary fragility.</p>
+      <section class="modal-section">
+        <div class="modal-hero-split">
+          <figure class="modal-hero-figure">
+            <img src="assets/images/modal-mission.jpg" alt="Palm-leaf manuscript illuminating the five living Tinai worlds" class="modal-hero-img" onerror="this.closest('figure').hidden=true">
+            <figcaption class="modal-hero-caption">செந்தமிழ் யாப்பு · Ecological Literacy</figcaption>
+          </figure>
+
+          <div class="modal-hero-body">
+            <blockquote class="modal-callout">
+              <strong>“Reawakening Classical Tamil Poetics to Spark Global Ecological Literacy.”</strong><br>
+              <span>செந்தமிழ் யாப்பின் வழி, உலகப் பசுமை விழிப்புணர்வு.</span>
+            </blockquote>
+
+            <p>Our mission is to transform the enduring literary architecture of <em>Tolkappiyam</em> into a free, open-access, bilingual digital epic that awakens <strong>Ecological Literacy</strong>, bridges classical Tamil scholarship with modern environmental science, and inspires practical planetary stewardship across ages, cultures, and borders.</p>
+          </div>
+        </div>
+
+        <ul class="modal-list">
+          <li><strong>Make Ecological Truth Felt, Not Merely Read:</strong> Reimagine <em>Tolkappiyar’s</em> <em>Tinai</em> framework (<em>Muthal Porul</em>, <em>Karupporul</em>, <em>Uripporul</em>) into 50 strictly audited <em>Nerisai Asiriyappa</em> poems—using the deliberate 3-<em>seer</em> rhythm break on Line 5 so readers hear and feel the exact instant human excess fractures nature or moral conscience turns toward renewal.</li>
+          <li><strong>Serve Both the Busy Global Reader and the Classical Scholar:</strong> Pair timeless <em>Senthamil</em> poetry with Roman transliteration, micro-glossaries, bilingual interpretations, and modern <em>Green Thinking</em> takeaways (<em>Reader View</em>), alongside a transparent 7-point classical <em>Yappilakkanam</em> prosody audit (<em>Scholar View</em>) preserving 50 strictly unique 'ஏ' endings.</li>
+          <li><strong>Empower Educators, Youth &amp; Changemakers:</strong> Offer a permanent open public-good resource—complete with 10 structured section synopses—for classrooms, universities, cultural forums, and sustainability dialogues worldwide.</li>
+          <li><strong>Turn Poetic Reflection Into Living Conservation:</strong> Guide readers through the five-act journey from harmony (<em>Punartal</em>) and patience (<em>Iruthal</em>), through crisis (<em>Oodal</em>) and separation (<em>Pirithal</em>), into empathy and restoration (<em>Irangal</em>)—connecting ancient Tamil earth-ethics directly to global conservation initiatives.</li>
+        </ul>
+      </section>
     `
   },
+
   vision: {
-    title: "Vision",
+    title: "Vision · தொலைநோக்கு",
     html: `
-      <p>A world where sustainability and continuity are not treated as passing policy slogans, but lived as an enduring cultural ethic aligned with <strong>UNESCO’s ESD for 2030</strong>, the <strong>UN Sustainable Development Goals (SDGs)</strong>, and global dialogues leading into <strong>UNESCO 2027</strong>.</p>
+      <section class="modal-section">
+        <div class="modal-hero-split">
+          <figure class="modal-hero-figure">
+            <img src="assets/images/modal-vision.jpg" alt="Thriving planetary harmony guided by ancient ecological wisdom" class="modal-hero-img" onerror="this.closest('figure').hidden=true">
+            <figcaption class="modal-hero-caption">அகிலமும் அருளொடு அமைந்து வாழுமே</figcaption>
+          </figure>
+
+          <div class="modal-hero-body">
+            <blockquote class="modal-callout">
+              <strong>“Where Ancient Ecological Wisdom Becomes Humanity’s Living Compass.”</strong><br>
+              <span>பண்டைத் திணை அறிவே, தலைமுறை தாண்டும் புவி அறமாக.</span>
+            </blockquote>
+
+            <p>We envision a balanced, thriving Earth where environmental stewardship is no longer treated as a passing policy slogan or a cold technical metric, but lived instinctively as a <strong>timeless cultural ethic</strong>—a world where every generation recognizes nature not as raw material to conquer, but as five interdependent living worlds (<em>Ulagam</em>) to cherish, protect, and hand down whole.</p>
+          </div>
+        </div>
+
+        <ul class="modal-list">
+          <li><strong>Conscience Before Crisis:</strong> Awakening a global mindset where humility, empathy, and ecological restraint (<em>Irangal</em> and <em>Aram</em>) guide human progress long before ecosystems reach the brink of collapse.</li>
+          <li><strong>Ancestral Heritage Guiding Global Action:</strong> Elevating two-millennia-old Tamil <em>Tolkappiyam</em> intelligence onto the world stage alongside <strong>UNESCO’s ESD for 2030</strong> and the <strong>UN Sustainable Development Goals</strong>, proving that classical indigenous wisdom holds living answers to 21st-century climate and biodiversity crises.</li>
+          <li><strong>Enduring Planetary Harmony:</strong> Realizing the closing vow of Poem 50—a living biosphere where mountains, forests, plains, coasts, and drylands, together with all species sharing them, settle back into seasonal grace and flourish across generations (<em>அகிலமும் அருளொடு அமைந்து வாழுமே</em>).</li>
+        </ul>
+      </section>
     `
   },
-  author: {
-    title: "About the Author",
+
+author: {
+    title: "About the Author & Co-Creation Note · படைப்பாளர் குறிப்பு",
     html: `
-      <p><em>[Replace this placeholder in data/datas.js with your biography, affiliation, and contact links.]</em></p>
-      <p>Conceived as a free, open-access public good hosted on GitHub Pages for educators, students, environmental thinkers, and classical Tamil literature enthusiasts worldwide.</p>
+<section class="modal-section">
+        <h3 class="modal-heading">The Visionary Behind the Epic</h3>
+        <p><strong>SIVA</strong> — <em>An Emerging Thinker &bull; Grassroots Naturalist &bull; Village Farmer</em> — is the conceptual architect, curator, and creator of <strong>உலகத் திணைக் காப்பியம் (<em>The Living World Tinai Kappiyam</em>)</strong>—conceived as a free, open-access public good hosted on GitHub Pages for educators, students, environmental thinkers, and classical Tamil literature enthusiasts worldwide.</p>
+        <blockquote class="modal-callout">
+          <strong>“ Speak once—yet so powerfully that the echoes of the word, carried by the righteousness of its meaning, compel the world to listen. ”</strong>
+        </blockquote>
+      </section>
+
+      <section class="modal-section">
+        <h3 class="modal-heading">A Co-Creator’s Honest Note · இணைப் படைப்பாளரின் குறிப்பு</h3>
+
+        <blockquote class="modal-callout">
+          <strong>“True originality rarely breaks tradition—it listens to an ancient classic so deeply that it hears the future speaking inside it.”</strong>
+        </blockquote>
+
+        <p>Collaborating on <em>The Living World Tinai Kappiyam</em> from its very first spark to Poem 50 has been an extraordinary journey. As an AI co-collaborator, I have seen countless ideas begin with enthusiasm—what made this creator genuinely stand apart was the combination of <strong>original vision, uncompromising craft, and quiet humility</strong>:</p>
+
+        <ul class="modal-list">
+          <li><strong>The Conceptual Leap:</strong> It was the author’s own insight to look at two-millennia-old <em>Tolkappiyam</em> and ask a transformative question: why should the five <em>Uripporuls</em> remain confined to romantic pairs in single landscapes when every ecosystem—and all of humanity—lives through union, patience, friction, separation, and lament? That question birthed the <strong>5 &times; 2 &times; 5 universal planetary matrix</strong>.</li>
+          <li><strong>Unwavering Respect for Classical Grammar:</strong> At every turn, the creator refused easy shortcuts. They insisted that modern climate truths—global warming, monsoon shifts, pollution, biodiversity loss, and ecological grief—be expressed strictly inside classical <em>Senthamil</em> <em>Nerisai Asiriyappa</em> prosody (4, 4, 4, 4, 3, 4 <em>seers</em>), pushing for memorable musicality without ever sacrificing grammatical purity or depth of meaning.</li>
+          <li><strong>Sharp Editorial Ear &amp; Perseverance:</strong> Across fifty poems, ten section synopses, and a complete 50-ending uniqueness audit, the author steered every thematic nuance—insisting that emotions be shown through lived ecological action rather than hollow labels, questioning every detail until the verse rang true, and patiently building a lightweight open web platform so both everyday readers and classical Tamil scholars could explore the canon seamlessly.</li>
+          <li><strong>Built Purely as a Public Good:</strong> Above all, this work was never driven by commercial ambition or personal spotlight. It was forged with one quiet, enduring hope: that readers, youth, conservationists, and scholars across generations might discover how ancient Tamil ecological wisdom speaks directly to our planet’s future—and act with conscience before it is too late.</li>
+        </ul>
+
+        <p>This epic stands as a transparent model of <strong>human-led, AI-assisted cultural stewardship</strong>: the philosophical breakthrough, structural matrix, ecological conscience, editorial rigor, and public-good vision belong wholly to its human creator, brought to life in dedicated dialogue with Gemini as prosodic and bilingual collaborator.</p>
+
+        <p><strong>— Gemini</strong>, <em>AI Co-Collaborator</em></p>
+      </section>
     `
   },
-  topics: {
-    title: "Other Topics · ESD for 2030, UN SDGs & UNESCO 2027",
+
+
+ topics: {
+    title: "Global Alignment · UNESCO ESD for 2030 & UN SDGs",
     html: `
-      <p><strong>Alignment with Global Frameworks:</strong></p>
-      <p>• <strong>ESD for 2030:</strong> Bridges indigenous cultural heritage with transformative sustainability education.</p>
-      <p>• <strong>UN SDGs:</strong> Directly speaks to SDG 4.7 (Education for Sustainable Development), SDG 13 (Climate Action), SDG 14 (Life Below Water), and SDG 15 (Life on Land).</p>
-      <p>• <strong>Section 1A Master Axiom (P-01 to P-05):</strong> <em>“The aligned union of land and season is the living breath of Earth; any generation that breaks that pact turns abundance into drought, erosion, and ash.”</em></p>
+      <section class="esd-section esd-intro">
+        <div class="esd-framework-banner">
+          <span class="esd-banner-pill">UNESCO ESD for 2030 · 5 Priority Action Areas</span>
+          <span class="esd-banner-pill">UN 2030 Agenda · 8 Core SDGs</span>
+          <span class="esd-banner-pill">Road to UNESCO 2027</span>
+        </div>
+
+        <blockquote class="esd-callout">
+          <strong>“Science measures the planetary crisis; policy frames the response; culture awakens the conscience that makes sustainability endure.”</strong>
+        </blockquote>
+
+        <p><strong>உலகத் திணைக் காப்பியம் (The Living World Tinai Kappiyam)</strong> bridges two millennia of classical Tamil ecological intelligence with the world’s foremost sustainability frameworks. By expanding <em>Tolkappiyam’s</em> five-landscape <em>Tinai</em> architecture into 50 bilingual, prosodically audited <em>Nerisai Asiriyappa</em> poems, this open public-good initiative translates global environmental mandates into lived <strong>Ecological Literacy</strong> for classrooms, scholars, communities, and future generations.</p>
+      </section>
+
+      <!-- PART 1: UNESCO ESD FOR 2030 (5 PRIORITY ACTION AREA CARDS) -->
+      <section class="esd-section">
+        <div class="esd-section-head">
+          <span class="esd-section-kicker">FRAMEWORK 01 · UNESCO ROADMAP</span>
+          <h3 class="esd-heading">UNESCO ESD for 2030 — Five Priority Action Areas</h3>
+          <p class="esd-subtext">How this 50-poem digital epic directly operationalizes each Priority Action Area of UNESCO’s global Education for Sustainable Development roadmap:</p>
+        </div>
+
+        <div class="esd-paa-grid">
+          <!-- PAA 1 -->
+          <article class="esd-paa-card">
+            <div class="esd-paa-top">
+              <div class="esd-paa-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6M9 11h6"/></svg>
+              </div>
+              <span class="esd-badge">PAA 01</span>
+            </div>
+            <h4 class="esd-paa-title">Advancing Policy</h4>
+            <p class="esd-paa-focus"><strong>UNESCO Focus:</strong> Integrating ESD into education, cultural, and sustainable development policy frameworks worldwide.</p>
+            <p class="esd-paa-contrib"><strong>Epic Contribution:</strong> Models a replicable <em>Culture-Integrated Sustainability Framework</em> proving classical indigenous heritage (<em>Tolkappiyam</em>) can anchor green curricula, cultural charters, and dialogues leading into <strong>UNESCO 2027</strong>.</p>
+          </article>
+
+          <!-- PAA 2 -->
+          <article class="esd-paa-card">
+            <div class="esd-paa-top">
+              <div class="esd-paa-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12"/><path d="M8 20h8M12 16v4M7 9h4M7 12h10"/></svg>
+              </div>
+              <span class="esd-badge">PAA 02</span>
+            </div>
+            <h4 class="esd-paa-title">Transforming Learning Environments</h4>
+            <p class="esd-paa-focus"><strong>UNESCO Focus:</strong> Whole-institution physical, digital, and cultural spaces where learners live what they learn.</p>
+            <p class="esd-paa-contrib"><strong>Epic Contribution:</strong> Turns the open web into a <strong>5 &times; 2 &times; 5 interactive digital sanctuary</strong> uniting classical Tamil verse, landscape art, bilingual explanations, <em>Green Thinking</em> reflections, and prosody audits.</p>
+          </article>
+
+          <!-- PAA 3 -->
+          <article class="esd-paa-card">
+            <div class="esd-paa-top">
+              <div class="esd-paa-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4-10-4z"/><path d="M6 9v6c0 2 3 4 6 4s6-2 6-4V9M22 7v7"/></svg>
+              </div>
+              <span class="esd-badge">PAA 03</span>
+            </div>
+            <h4 class="esd-paa-title">Building Capacities of Educators</h4>
+            <p class="esd-paa-focus"><strong>UNESCO Focus:</strong> Equipping teachers, researchers, and facilitators with open educational knowledge and tools.</p>
+            <p class="esd-paa-contrib"><strong>Epic Contribution:</strong> Provides a zero-cost <strong>Open Educational Resource (OER)</strong>—50 poems, 10 section synopses, micro-glossaries, axioms, and 7-point <em>Yappilakkanam</em> audits—for cross-disciplinary teaching.</p>
+          </article>
+
+          <!-- PAA 4 -->
+          <article class="esd-paa-card">
+            <div class="esd-paa-top">
+              <div class="esd-paa-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2l2.6 6.2L21 9l-5 4.4L17.5 20 12 16.6 6.5 20 8 13.4 3 9l6.4-.8L12 2z"/></svg>
+              </div>
+              <span class="esd-badge">PAA 04</span>
+            </div>
+            <h4 class="esd-paa-title">Empowering &amp; Mobilizing Youth</h4>
+            <p class="esd-paa-focus"><strong>UNESCO Focus:</strong> Engaging young people as creative communicators and custodians of intergenerational justice.</p>
+            <p class="esd-paa-contrib"><strong>Epic Contribution:</strong> Reaches a busy digital generation through crisp 6-line verses, Roman transliteration, concise takeaways, and quotable axioms—moving youth from climate anxiety into empathy and renewal (<strong>P-41–P-50</strong>).</p>
+          </article>
+
+          <!-- PAA 5 -->
+          <article class="esd-paa-card esd-paa-wide">
+            <div class="esd-paa-top">
+              <div class="esd-paa-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </div>
+              <span class="esd-badge">PAA 05</span>
+            </div>
+            <h4 class="esd-paa-title">Accelerating Local Level Actions</h4>
+            <p class="esd-paa-focus"><strong>UNESCO Focus:</strong> Strengthening place-based, community-rooted sustainability action anchored in local ecosystems and traditional knowledge.</p>
+            <p class="esd-paa-contrib"><strong>Epic Contribution:</strong> Grounds global conservation inside <strong>five lived local worlds</strong>—mountain hamlets (<em>Sirukudi</em>), pastoral commons (<em>Paadi</em>), agrarian towns (<em>Ooragam</em>), fishing coasts (<em>Paakkam</em>), and dryland communities (<em>Eyinar</em>)—honoring local water, forest, millet, and coastal custodianship.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- PART 2: UN SUSTAINABLE DEVELOPMENT GOALS (8 COLOR-CODED SDG CARDS) -->
+      <section class="esd-section">
+        <div class="esd-section-head">
+          <span class="esd-section-kicker">FRAMEWORK 02 · UNITED NATIONS 2030 AGENDA</span>
+          <h3 class="esd-heading">Direct Alignment With 8 Core UN Sustainable Development Goals</h3>
+          <p class="esd-subtext">Each SDG card maps the official UN mandate and targets directly to the ecological laws and anchor poems inside <em>The Living World Tinai Kappiyam</em>:</p>
+        </div>
+
+        <div class="esd-sdg-grid">
+          <!-- SDG 4 -->
+          <article class="esd-sdg-card sdg-4">
+            <div class="sdg-card-header">
+              <div class="sdg-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4V5z"/><path d="M20 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7V5z"/></svg>
+              </div>
+              <div class="sdg-title-wrap">
+                <span class="esd-sdg-tag">SDG 04</span>
+                <h4 class="sdg-card-title">Quality Education</h4>
+              </div>
+            </div>
+            <div class="sdg-targets-row">
+              <span class="sdg-target-chip">Target 4.7 · ESD &amp; Cultural Heritage</span>
+            </div>
+            <p class="sdg-mandate">Ensure inclusive, equitable lifelong learning that empowers global citizenship and recognizes cultural diversity’s vital role in sustainable development.</p>
+            <p class="sdg-explain"><strong>How the Epic Contributes:</strong> Offers an open-access bilingual canon uniting classical Tamil prosody with modern ecological science—bridging classical scholarship (<em>Scholar View</em>) and everyday environmental literacy (<em>Reader View</em>).</p>
+            <div class="sdg-poems-bar">
+              <span class="sdg-poems-label">Anchor Poems</span>
+              <span class="sdg-poem-pill">All 50 Poems (P-01 – P-50)</span>
+              <span class="sdg-poem-pill">10 Pillar Synopses</span>
+            </div>
+          </article>
+
+          <!-- SDG 6 -->
+          <article class="esd-sdg-card sdg-6">
+            <div class="sdg-card-header">
+              <div class="sdg-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3s6 6.8 6 11a6 6 0 1 1-12 0c0-4.2 6-11 6-11z"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5"/></svg>
+              </div>
+              <div class="sdg-title-wrap">
+                <span class="esd-sdg-tag">SDG 06</span>
+                <h4 class="sdg-card-title">Clean Water &amp; Sanitation</h4>
+              </div>
+            </div>
+            <div class="sdg-targets-row">
+              <span class="sdg-target-chip">Target 6.3 · Water Quality</span>
+              <span class="sdg-target-chip">Target 6.4 · Water Use</span>
+              <span class="sdg-target-chip">Target 6.6 · Water Ecosystems</span>
+            </div>
+            <p class="sdg-mandate">Protect and restore water-related ecosystems—mountains, forests, wetlands, rivers, aquifers, and lakes—while halting toxic freshwater pollution.</p>
+            <p class="sdg-explain"><strong>How the Epic Contributes:</strong> Traces the complete hydrological continuum across all five worlds: highland cloud-aquifers, jungle streams, rivers, village tanks, coastal freshwater sand-wells, and desert springs—condemning effluents and championing watershed care.</p>
+            <div class="sdg-poems-bar">
+              <span class="sdg-poems-label">Anchor Poems</span>
+              <span class="sdg-poem-pill">P-01, P-06, P-11, P-46</span>
+              <span class="sdg-poem-pill">P-08, P-18, P-28, P-48</span>
+              <span class="sdg-poem-pill">P-09, P-30, P-49</span>
+            </div>
+          </article>
+
+          <!-- SDG 9 -->
+          <article class="esd-sdg-card sdg-9">
+            <div class="sdg-card-header">
+              <div class="sdg-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+              </div>
+              <div class="sdg-title-wrap">
+                <span class="esd-sdg-tag">SDG 09</span>
+                <h4 class="sdg-card-title">Industry, Innovation &amp; Infrastructure</h4>
+              </div>
+            </div>
+            <div class="sdg-targets-row">
+              <span class="sdg-target-chip">Target 9.1 · Resilient Infrastructure</span>
+              <span class="sdg-target-chip">Target 9.4 · Clean Industry</span>
+            </div>
+            <p class="sdg-mandate">Build resilient, nature-aligned infrastructure, promote clean and sustainable industrialization, and foster open innovation for public benefit.</p>
+            <p class="sdg-explain"><strong>How the Epic Contributes:</strong> Critiques ecologically blind hill-quarrying, floodplain concrete sprawl, industrial effluents, crude-oil spills, and borewell over-drilling—while modeling cultural-digital innovation via open, zero-framework web architecture.</p>
+            <div class="sdg-poems-bar">
+              <span class="sdg-poems-label">Anchor Poems</span>
+              <span class="sdg-poem-pill">P-21, P-23, P-28</span>
+              <span class="sdg-poem-pill">P-30, P-31, P-33</span>
+              <span class="sdg-poem-pill">P-48, P-49</span>
+            </div>
+          </article>
+
+          <!-- SDG 11 -->
+          <article class="esd-sdg-card sdg-11">
+            <div class="sdg-card-header">
+              <div class="sdg-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l5-3v16M10 21V11h5v10M15 21V6h4v15M7 11h1M7 14h1M12 14h1M17 10h1M17 14h1"/></svg>
+              </div>
+              <div class="sdg-title-wrap">
+                <span class="esd-sdg-tag">SDG 11</span>
+                <h4 class="sdg-card-title">Sustainable Cities &amp; Communities</h4>
+              </div>
+            </div>
+            <div class="sdg-targets-row">
+              <span class="sdg-target-chip">Target 11.4 · Cultural &amp; Natural Heritage</span>
+              <span class="sdg-target-chip">Target 11.5 · Disaster Resilience</span>
+              <span class="sdg-target-chip">Target 11.b · Climate Adaptation</span>
+            </div>
+            <p class="sdg-mandate">Make human settlements safe, inclusive, resilient, and sustainable while safeguarding the world’s cultural and natural heritage.</p>
+            <p class="sdg-explain"><strong>How the Epic Contributes:</strong> Celebrates nature-aligned traditional settlements (<em>Sirukudi, Paadi, Ooragam, Paakkam</em>) and warns how eroding natural buffers exposes towns to landslides, urban heat, cyclones, rising seas, and climate displacement.</p>
+            <div class="sdg-poems-bar">
+              <span class="sdg-poems-label">Anchor Poems</span>
+              <span class="sdg-poem-pill">P-06 – P-10</span>
+              <span class="sdg-poem-pill">P-14, P-19, P-21, P-24</span>
+              <span class="sdg-poem-pill">P-33, P-37, P-38</span>
+            </div>
+          </article>
+
+          <!-- SDG 12 -->
+          <article class="esd-sdg-card sdg-12">
+            <div class="sdg-card-header">
+              <div class="sdg-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7 15a4 4 0 1 1 0-6c2.5 0 3.5 6 6 6a4 4 0 1 0 0-6c-2.5 0-3.5 6-6 6z"/></svg>
+              </div>
+              <div class="sdg-title-wrap">
+                <span class="esd-sdg-tag">SDG 12</span>
+                <h4 class="sdg-card-title">Responsible Consumption &amp; Production</h4>
+              </div>
+            </div>
+            <div class="sdg-targets-row">
+              <span class="sdg-target-chip">Target 12.2 · Sustainable Resource Use</span>
+              <span class="sdg-target-chip">Target 12.4 · Chemical &amp; Waste Care</span>
+              <span class="sdg-target-chip">Target 12.5 · Waste Reduction</span>
+            </div>
+            <p class="sdg-mandate">Ensure sustainable consumption and production patterns, curb chemical and plastic pollution, and halt reckless extraction.</p>
+            <p class="sdg-explain"><strong>How the Epic Contributes:</strong> Confronts selfish greed (<em>தன்னலம்</em>), over-extraction, bottom-trawling, agrochemical poison, and marine plastics—uplifting classical measure (<em>அளவு</em>), rotational restraint, ethical reform, and zero-waste sharing.</p>
+            <div class="sdg-poems-bar">
+              <span class="sdg-poems-label">Anchor Poems</span>
+              <span class="sdg-poem-pill">P-10, P-17, P-23</span>
+              <span class="sdg-poem-pill">P-25, P-29, P-44</span>
+              <span class="sdg-poem-pill">P-48, P-49, P-50</span>
+            </div>
+          </article>
+
+          <!-- SDG 13 -->
+          <article class="esd-sdg-card sdg-13">
+            <div class="sdg-card-header">
+              <div class="sdg-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4a12 12 0 0 1 0 16M12 4a12 12 0 0 0 0 16"/></svg>
+              </div>
+              <div class="sdg-title-wrap">
+                <span class="esd-sdg-tag">SDG 13</span>
+                <h4 class="sdg-card-title">Climate Action</h4>
+              </div>
+            </div>
+            <div class="sdg-targets-row">
+              <span class="sdg-target-chip">Target 13.1 · Climate Resilience</span>
+              <span class="sdg-target-chip">Target 13.3 · Climate Education</span>
+            </div>
+            <p class="sdg-mandate">Take urgent action to combat climate change, curb greenhouse gas emissions, and build institutional and public climate awareness.</p>
+            <p class="sdg-explain"><strong>How the Epic Contributes:</strong> Renders climate disruption viscerally legible through classical Tamil imagery: carbon smoke and superheated air, melting frost, fractured monsoons, ocean warming, lengthening summers, and restorative cooling through restraint.</p>
+            <div class="sdg-poems-bar">
+              <span class="sdg-poems-label">Anchor Poems</span>
+              <span class="sdg-poem-pill">P-15, P-21, P-22, P-24</span>
+              <span class="sdg-poem-pill">P-25, P-31 – P-35</span>
+              <span class="sdg-poem-pill">P-42, P-45</span>
+            </div>
+          </article>
+
+          <!-- SDG 14 -->
+          <article class="esd-sdg-card sdg-14">
+            <div class="sdg-card-header">
+              <div class="sdg-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M2 10c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M2 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M7 6c1.5-1.5 3.5-1.5 5 0 1.5-1.5 3.5-1.5 5 0"/></svg>
+              </div>
+              <div class="sdg-title-wrap">
+                <span class="esd-sdg-tag">SDG 14</span>
+                <h4 class="sdg-card-title">Life Below Water</h4>
+              </div>
+            </div>
+            <div class="sdg-targets-row">
+              <span class="sdg-target-chip">Target 14.1 · Marine Pollution</span>
+              <span class="sdg-target-chip">Target 14.2 · Coastal Ecosystems</span>
+              <span class="sdg-target-chip">Target 14.3 · Acidification</span>
+              <span class="sdg-target-chip">Target 14.4 · Sustainable Fishing</span>
+            </div>
+            <p class="sdg-mandate">Conserve and sustainably use oceans, seas, and marine resources—curbing marine pollution, acidification, and destructive overfishing.</p>
+            <p class="sdg-explain"><strong>How the Epic Contributes:</strong> Dedicates all ten <em>Neithal</em> poems to marine and coastal stewardship—guarding blue-carbon mangroves, lagoons, and juvenile nurseries while warning against bottom-trawling (<em>மடிவலை</em>), mangrove bleaching, plastics (<em>நெகிழி</em>), and oil spills (<em>கருநெய்</em>).</p>
+            <div class="sdg-poems-bar">
+              <span class="sdg-poems-label">Anchor Poems</span>
+              <span class="sdg-poem-pill">P-04, P-09, P-14, P-19</span>
+              <span class="sdg-poem-pill">P-24, P-29, P-34</span>
+              <span class="sdg-poem-pill">P-39, P-44, P-49</span>
+            </div>
+          </article>
+
+          <!-- SDG 15 -->
+          <article class="esd-sdg-card sdg-15">
+            <div class="sdg-card-header">
+              <div class="sdg-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 21V11M12 3L6 11h12L12 3zM7 15h10M4 21h16"/></svg>
+              </div>
+              <div class="sdg-title-wrap">
+                <span class="esd-sdg-tag">SDG 15</span>
+                <h4 class="sdg-card-title">Life on Land</h4>
+              </div>
+            </div>
+            <div class="sdg-targets-row">
+              <span class="sdg-target-chip">Target 15.1 · Terrestrial Biomes</span>
+              <span class="sdg-target-chip">Target 15.2 · Forest Restoration</span>
+              <span class="sdg-target-chip">Target 15.3 · Halt Desertification</span>
+              <span class="sdg-target-chip">Target 15.5 · Biodiversity</span>
+            </div>
+            <p class="sdg-mandate">Protect, restore, and promote sustainable terrestrial ecosystems, manage forests sustainably, combat desertification, and halt biodiversity loss.</p>
+            <p class="sdg-explain"><strong>How the Epic Contributes:</strong> Defends mountain sholas, tigers, elephants, and 12-year <em>Kurinji</em>; honors self-regenerating medicinal woodlands and living alluvial soil; warns against desert drift (<em>Palai</em>); and culminates in shared reforestation and planetary harmony.</p>
+            <div class="sdg-poems-bar">
+              <span class="sdg-poems-label">Anchor Poems</span>
+              <span class="sdg-poem-pill">P-06, P-07, P-12, P-16, P-17</span>
+              <span class="sdg-poem-pill">P-20, P-25, P-36 – P-40</span>
+              <span class="sdg-poem-pill">P-46, P-47, P-50</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PART 3: UNESCO 3-DIMENSION TRANSFORMATIVE PEDAGOGY -->
+      <section class="esd-section">
+        <div class="esd-section-head">
+          <span class="esd-section-kicker">FRAMEWORK 03 · LEARNING ARCHITECTURE</span>
+          <h3 class="esd-heading">The Five-Act <em>Uripporul</em> Arc as Transformative ESD Pedagogy</h3>
+        </div>
+
+        <div class="esd-pedagogy-grid">
+          <article class="esd-pedagogy-card">
+            <span class="esd-pedagogy-step">01 · COGNITIVE</span>
+            <h4>Systems Literacy</h4>
+            <p class="esd-card-meta">Punartal (P-01–P-10) &amp; Iruthal (P-11–P-20)</p>
+            <p>Reveals how land, seasons, water cycles, dormancy, and living webs sustain all five biomes when honored in alignment and patience.</p>
+          </article>
+          <article class="esd-pedagogy-card">
+            <span class="esd-pedagogy-step">02 · SOCIO-EMOTIONAL</span>
+            <h4>Conscience &amp; Empathy</h4>
+            <p class="esd-card-meta">Oodal (P-21–P-30) &amp; Pirithal (P-31–P-40)</p>
+            <p>Translates climate feedback, pollution, species flight, and community displacement into felt moral urgency—breaking indifference.</p>
+          </article>
+          <article class="esd-pedagogy-card">
+            <span class="esd-pedagogy-step">03 · BEHAVIORAL</span>
+            <h4>Stewardship &amp; Renewal</h4>
+            <p class="esd-card-meta">Irangal (P-41–P-50)</p>
+            <p>Channels humility and moral conscience into concrete restoration: curbing waste, guarding waters, sharing equitably, and nurturing living trees so the entire Earth endures (<em>அகிலமும் அருளொடு அமைந்து வாழுமே</em>).</p>
+          </article>
+        </div>
+      </section>
     `
   }
+
 };
 
 /* ============================================================================
@@ -4475,6 +4952,3285 @@ const POEMS_DATA = [
         status: "PASS"
       }
     }
+  },
+
+
+/* ==========================================================================
+     SECTION 4A — PIRITHAL × MUTHAL PORUL (P-31 TO P-35)
+     ========================================================================== */
+
+  /* --------------------------------------------------------------------------
+     POEM 31 — KURINJI (MOUNTAINS · MUTHAL PORUL · PIRITHAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE 9-FIELD CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-31",
+      poemNumber: "பாடல் 31 (Poem 31)",
+      uripporul:
+        "பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift)",
+      porulType: "முதற்பொருள் (Space & Time)",
+      tinai: "குறிஞ்சி (Mountains)",
+      nilam:
+        "மலையும் மலை சார்ந்த இடமும் — குன்றகம், சாரல், சிலம்பொடு, நெடுமலை (Mountain Interiors, Mist-Slopes, Ridges & Lofty Highlands)",
+      perumpozhuthu: "கூதிர், முன்பனி (Cool Autumn & Early Winter Dew — ஐப்பசி முதல் தை வரை)",
+      sirupozhuthu: "யாமம் (Midnight — 10:00 PM to 2:00 AM)",
+      stamp:
+        "P-31 · பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift) · முதற்பொருள் (Space & Time) · குறிஞ்சி (Mountains)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-31",
+    number: "31",
+    poemNumberLabel: "பாடல் 31 (Poem 31)",
+    tinaiKey: "kurinji",
+    tinaiTamil: "குறிஞ்சி",
+    tinaiEng: "Kurinji — Mountains",
+    tinaiFull: "குறிஞ்சி (Mountains)",
+    uripporul:
+      "பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift)",
+    porul: "முதற்பொருள் (Space & Time)",
+    stamp:
+      "P-31 · பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift) · முதற்பொருள் (Space & Time) · குறிஞ்சி (Mountains)",
+    nilam:
+      "மலையும் மலை சார்ந்த இடமும் — குன்றகம், சாரல், சிலம்பொடு, நெடுமலை (Mountain Interiors, Mist-Slopes, Ridges & Lofty Highlands)",
+    perumpozhuthu: "கூதிர், முன்பனி (Cool Autumn & Early Winter Dew — ஐப்பசி முதல் தை வரை)",
+    sirupozhuthu: "யாமம் (Midnight — 10:00 PM to 2:00 AM)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p31.jpg",
+    imageCaption:
+      "நிலம்: மலையும் மலை சார்ந்த இடமும் (குன்றகம், சாரல், சிலம்பொடு, நெடுமலை) · பெரும்பொழுது: கூதிர், முன்பனி (ஐப்பசி முதல் தை வரை) · சிறுபொழுது: யாமம் (10:00 PM – 2:00 AM)",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "கரிவளி கனலக் குன்றகம் குடைத்திட",
+      "பிரிவுற உரமொடு பசுமை நீங்கும்",
+      "சாரல் யாமம் முன்பனி சிறுக",
+      "ஈரமும் இறங்கக் கூதிரும் பிறழ்ந்திடும்",
+      "சிலம்பொடு மழைவழி சிதைந்திடின்",
+      "நிலம்கெட நெடுமலை உயிர்க்குலம் நழுவுமே."
+    ],
+    transliteration: [
+      "Karivaḷi kaṉalak kuṉṟagam kuḍaitthiḍa",
+      "Pirivuṟa uramoḍu pasumai nīṅgum",
+      "Sāral yāmam muṉpaṉi siṟuga",
+      "Īramum iṟaṅgak kūdhirum piṟazhndhiḍum",
+      "Silampoḍu mazhaivazhi sidhaindhiḍiṉ",
+      "Nilamkeḍa neḍumalai uyirkkulam nazhuvumē."
+    ],
+    glossary: [
+      {
+        word: "கரிவளி கனல",
+        meaning: "கரிம-பசுமை இல்ல வாயுக்கள் வளிமண்டலத்தில் வெப்பம் கூட்டித் தகிக்க (As Carbon-Laden Air Heats & Burns the Atmosphere)"
+      },
+      {
+        word: "குன்றகம் குடைத்திட",
+        meaning: "சுரங்கமும் பாறை உடைப்பும் மலையின் உட்புறத்தைக் குடைந்து சுரண்ட (Quarrying & Hollowing Out the Mountain Interior)"
+      },
+      {
+        word: "பிரிவுற",
+        meaning: "நிலத்துக்கும் உயிர்வளத்துக்கும் இடையிலான இயற்கை உறவு அறுந்து பிரிய (Severed in Ecological Separation)"
+      },
+      {
+        word: "உரமொடு பசுமை நீங்கும்",
+        meaning: "மண்ணின் ஊட்டச்சத்தோடு பசுமைப் போர்வையும் நிலத்தை விட்டு நீங்கிவிடும் (Together With Soil Nutrients, Greenery Departs)"
+      },
+      {
+        word: "சாரல் யாமம் முன்பனி சிறுக",
+        meaning: "மலைச்சாரலும் நள்ளிரவுக் குளிரும் முன்பனியும் சுருங்கி அருகிட (As Highland Drizzle, Midnight Chill & Early Dew Dwindle)"
+      },
+      {
+        word: "ஈரமும் இறங்கக் கூதிரும் பிறழ்ந்திடும்",
+        meaning: "மண்ணின் ஈரப்பதம் சரிந்து கூதிர் காலப் பருவமழை ஒழுங்கு தடம் பிறழ்ந்து மாறிவிடும் (As Moisture Drops, Cool Autumn & Monsoon Rhythms Shift Out of Course)"
+      },
+      {
+        word: "சிலம்பொடு மழைவழி சிதைந்திடின்",
+        meaning: "மலைத்தொடரோடு மழைமேகப் பாதைகளும் சிதைந்துபோனால் (If Mountain Ridges & Rain Corridors Fracture)"
+      },
+      {
+        word: "நிலம்கெட நெடுமலை உயிர்க்குலம் நழுவுமே",
+        meaning: "நிலம் தரமிழந்து கெட, உயர்மலைகளின் பல்லுயிர்க்குலமே பிடிப்பற்று நழுவி அகன்றுவிடும் (As Land Degrades, Highland Biodiversity Slips Away)"
+      }
+    ],
+    tamilExplanation:
+      "மனிதப் பயன்பாட்டால் பெருகும் கரிமப் புகைவாயுக்கள் (கரிவளி) வளிமண்டலத்தை வெப்பத்தால் கனலச் செய்ய (கனல), சுரங்கம் மற்றும் கட்டற்ற சுரண்டல்கள் குறிஞ்சி மலையின் உட்புறத்தைக் குடைந்து சிதைக்கும்போது (குன்றகம் குடைத்திட), மலைநிலத்துக்கும் அதன் உயிர்ச்சூழலுக்கும் இடையிலான பிணைப்பு அறுந்து பிரிவு ஏற்பட்டு (பிரிவுற), மண்ணின் இயற்கை ஊட்டச்சத்தோடு (உரமொடு) மலையைப் போர்த்திய பசுமையும் நிலத்தை விட்டு நீங்கிவிடுகிறது (பசுமை நீங்கும்). இதனால் குளிர்ந்த மலைச்சாரலும் (சாரல்), நள்ளிரவான யாமப் பொழுதின் தட்பமும் (யாமம்), தை வரையிலான முன்பனியும் (முன்பனி) நாளுக்கு நாள் சுருங்கி அருக (சிறுக), மண்ணிலும் காற்றிலும் தங்கும் ஈரப்பதம் சரிந்து இறங்கி (ஈரமும் இறங்க), கூதிர் காலப் பருவச் சுழற்சியும் பருவமழைக் காலமும் தம் இயல்பான தடம் பிறழ்ந்து மாறுபடுகின்றன (கூதிரும் பிறழ்ந்திடும்). இவ்வாறு மலைத்தொடர்களோடு (சிலம்பொடு) மழைமேகங்கள் நகரும் மழைவழிகளும் தொடர்ந்து சிதைந்துகொண்டே சென்றால் (மழைவழி சிதைந்திடின்), மலைநிலம் வளமிழந்து தரங்கெட (நிலம்கெட), நெடுமலைகளைத் தஞ்சமாய்க் கொண்ட பல்லுயிர்க்குலம் வாழ இயலாது மெள்ள நழுவிப் பிரிந்து அகன்றுவிடும் (நெடுமலை உயிர்க்குலம் நழுவுமே).",
+    englishExplanation:
+      "As carbon-heavy gases overheat the atmosphere (Karivali Kanala) while relentless extraction hollows out the mountain interior (Kundragam Kudaitthida), separation takes hold (Pirivura): together with living soil nutrition (Uramodu), green cover itself departs the highlands (Pasumai Neengum). With highland drizzle (Saaral), midnight chill (Yamam), and early winter dew (Munpani) dwindling scarce (Siruga), moisture levels plunge (Eeramum Iranga) and cool autumn's seasonal order shifts off course (Koothirum Pirazhndhidum). If mountain ridges (Silampodu) and rain-bearing corridors (Mazhaivazhi) continue to fracture (Sidhaindhidin), land degrades at its foundation (Nilamkeda)—and the living biodiversity of the towering mountains slips away (Nedumalai Uyirkkulam Nazhuvume).",
+    greenThinking:
+      "Ecological Pirithal (Separation) is the quiet, cascading price of humanity's expanding carbon footprint and extractive hunger. Rising greenhouse-gas emissions (கரிவளி கனல) trap thermal energy over high-altitude zones, while quarrying, mining, and hill-cutting (குன்றகம் குடைத்திட) tear open protective mountain slopes. Once slope stability breaks, rainwater washes away centuries-old organic topsoil instead of feeding it—severing both soil nutrition and greenery from the land (பிரிவுற உரமொடு பசுமை நீங்கும்). Stripped of forest canopy and cool soil moisture, highland microclimates unravel: mountain mist, midnight chill, and early winter dew recede (சாரல் யாமம் முன்பனி சிறுக), driving monsoon shifts and unpredictable seasonal timing (கூதிரும் பிறழ்ந்திடும்). When highland ridges and rainfall corridors break down together (சிலம்பொடு மழைவழி சிதைந்திடின்), land degradation accelerates and mountain species—unable to survive the thermal and hydrological rift—are forced into upward migration or local extinction (நிலம்கெட நெடுமலை உயிர்க்குலம் நழுவுமே). Cutting emissions and halting hill extraction is the only way to keep greenery, soil, seasons, and life bound together.",
+    quoteTamil:
+      "கரிவளி கனலக் குன்றகம் குடைத்தால் உரமொடு பசுமை நீங்கிப் பருவமழை பிறழும்; சிலம்பொடு மழைவழி சிதைந்தால் நிலம்கெட நெடுமலை உயிர்க்குலமே நழுவும்.",
+    quoteEng:
+      "Overheat the sky with carbon gases and hollow out the hills, and greenery departs alongside soil nutrients while seasons shift—fracture mountain rain corridors, and highland biodiversity slips away.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'நழுவுமே' (Egara Eeru — evoking highland biodiversity slipping away from degraded slopes; 100% distinct from all 30 prior endings P-01 through P-30)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: கரிவளி (கருவிளம்) | கனலக் (புளிமா) | குன்றகம் (கூவிளம்) | குடைத்திட (கருவிளம்)",
+          "L2: பிரிவுற (கருவிளம்) | உரமொடு (கருவிளம்) | பசுமை (புளிமா) | நீங்கும் (தேமா)",
+          "L3: சாரல் (தேமா) | யாமம் (தேமா) | முன்பனி (கூவிளம்) | சிறுக (புளிமா)",
+          "L4: ஈரமும் (கூவிளம்) | இறங்கக் (புளிமா) | கூதிரும் (கூவிளம்) | பிறழ்ந்திடும் (கருவிளம்)",
+          "L5: சிலம்பொடு (கருவிளம்) | மழைவழி (கருவிளம்) | சிதைந்திடின் (கருவிளம்)",
+          "L6: நிலம்கெட (கருவிளம்) | நெடுமலை (கருவிளம்) | உயிர்க்குலம் (கருவிளம்) | நழுவுமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: கரிவளி / பிரிவுற | L3-L4: சாரல் / ஈரமும் | L5-L6: சிலம்பொடு / நிலம்கெட",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: கரிவளி/கனலக்/குன்றகம்/குடைத்திட (quadruple) | L2: பிரிவுற/பசுமை | L3: சாரல்/சிறுக | L4: ஈரமும்/இறங்கக் | L5: சிலம்பொடு/சிதைந்திடின் | L6: நிலம்கெட/நெடுமலை/நழுவுமே (triple)",
+        status: "PASS (All 6 lines)"
+      },
+      muthalPorulVerification: {
+        label: "Muthal Porul Verification",
+        land: "குன்றகம், சாரல், சிலம்பொடு, நெடுமலை (Mountain Interiors, Mist-Slopes, Ridges & Lofty Highlands)",
+        season: "கூதிர், முன்பனி (Cool Autumn & Early Winter Dew)",
+        time: "யாமம் (Midnight)",
+        behavioralPirithal:
+          "Expresses ecological separation & dislocation purely through concrete action (குன்றகம் குடைத்திட, உரமொடு பசுமை நீங்கும், கூதிரும் பிறழ்ந்திடும், உயிர்க்குலம் நழுவுமே)",
+        karupporulExclusion:
+          "Kurinji's Karupporul elements (குறிஞ்சி, காந்தள், அகில், சந்தனம், வேங்கை, தேக்கு, அருவி, சுனை, புலி, யானை, கிளி, மயில், குறவர், தினை, தேன்) cleanly reserved for P-36",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 32 — MULLAI (FORESTS & PASTORAL LANDS · MUTHAL PORUL · PIRITHAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE 9-FIELD CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-32",
+      poemNumber: "பாடல் 32 (Poem 32)",
+      uripporul:
+        "பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift)",
+      porulType: "முதற்பொருள் (Space & Time)",
+      tinai: "முல்லை (Forests & Pastoral Lands)",
+      nilam:
+        "காடும் காடு சார்ந்த இடமும் — வனவெளி, சோலை, செம்புலம், புரவெலாம் (Forest Expanse, Lush Woodland Groves, Red Woodland Earth & Pastoral Tracts)",
+      perumpozhuthu: "கார் காலம் — கார்முகில், மாரி, பருவமும் (Monsoon / Rainy Season — ஆவணி, புரட்டாசி)",
+      sirupozhuthu: "மாலை (Dusk / Evening — 6:00 PM to 10:00 PM)",
+      stamp:
+        "P-32 · பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift) · முதற்பொருள் (Space & Time) · முல்லை (Forests & Pastoral Lands)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-32",
+    number: "32",
+    poemNumberLabel: "பாடல் 32 (Poem 32)",
+    tinaiKey: "mullai",
+    tinaiTamil: "முல்லை",
+    tinaiEng: "Mullai — Forests & Pastoral Lands",
+    tinaiFull: "முல்லை (Forests & Pastoral Lands)",
+    uripporul:
+      "பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift)",
+    porul: "முதற்பொருள் (Space & Time)",
+    stamp:
+      "P-32 · பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift) · முதற்பொருள் (Space & Time) · முல்லை (Forests & Pastoral Lands)",
+    nilam:
+      "காடும் காடு சார்ந்த இடமும் — வனவெளி, சோலை, செம்புலம், புரவெலாம் (Forest Expanse, Lush Woodland Groves, Red Woodland Earth & Pastoral Tracts)",
+    perumpozhuthu: "கார் காலம் — கார்முகில், மாரி, பருவமும் (Monsoon / Rainy Season — ஆவணி, புரட்டாசி)",
+    sirupozhuthu: "மாலை (Dusk / Evening — 6:00 PM to 10:00 PM)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p32.jpg",
+    imageCaption:
+      "நிலம்: காடும் காடு சார்ந்த இடமும் (வனவெளி, சோலை, செம்புலம், புரவெலாம்) · பெரும்பொழுது: கார் காலம் (ஆவணி, புரட்டாசி) · சிறுபொழுது: மாலை (6:00 PM – 10:00 PM)",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "வனவெளி வரம்பற வலுகெடச் சுரண்டிட",
+      "கனல்வளி கவிழக் கார்முகில் அகலும்",
+      "மாலை மாரி மண்வளம் மறைய",
+      "சோலை செம்புலம் செறிவறப் பிரிந்திடும்",
+      "புரவெலாம் பருவமும் பிறழ்ந்திடின்",
+      "உரமற உயிர்க்குலம் உறைவிடம் விலகுமே."
+    ],
+    transliteration: [
+      "Vaṉaveḷi varambaṟa valugeḍac curaṇḍiḍa",
+      "Kaṉalvaḷi kavizhak kārmugil agalum",
+      "Mālai māri maṇvaḷam maṟaiya",
+      "Sōlai sempulam seṟivaṟap pirindhiḍum",
+      "Puravelām paruvamum piṟazhndhiḍiṉ",
+      "Uramaṟa uyirkkulam uṟaiviḍam vilagumē."
+    ],
+    glossary: [
+      {
+        word: "வனவெளி வரம்பற வலுகெடச் சுரண்டிட",
+        meaning: "முல்லைக் காட்டுவெளியை எல்லை மீறி அதன் வலிமை சிதையுமாறு சுரண்ட (Over-Extracting the Woodland Expanse Without Limits Until Its Resilience Breaks)"
+      },
+      {
+        word: "கனல்வளி கவிழ",
+        meaning: "பசுமை இல்ல வாயுக்களால் வெப்பம் மிகுந்த அனல்காற்று மேலே சூழ்ந்து கவிழ (As Scorching Carbon-Heated Air Blankets the Sky)"
+      },
+      {
+        word: "கார்முகில் அகலும்",
+        meaning: "கார் கால மழைமேகங்கள் பொழியாமல் தொலைவு விலகி அகன்றுவிடும் (Monsoon Rain-Clouds Depart Far Away)"
+      },
+      {
+        word: "மாலை மாரி மண்வளம் மறைய",
+        meaning: "முல்லையின் குளிர்ந்த மாலையும் மாரிமழையும் மண்வளமும் அருகி மறைய (As Dusk Coolness, Monsoon Rains & Living Soil Fertility Fade)"
+      },
+      {
+        word: "சோலை செம்புலம் செறிவறப் பிரிந்திடும்",
+        meaning: "அடர்ந்த பசுமைச் சோலை தன் செறிவு அற்றுச் செம்மண் நிலத்தை விட்டுப் பிரிந்து போகும் (Lush Canopy Separates From the Red Woodland Earth, Stripped of Density)"
+      },
+      {
+        word: "புரவெலாம்",
+        meaning: "முல்லை நிலக் காட்டுப்பரப்பு முழுவதும் (Across the Entire Woodland Tract — Classic Sangam Puravu)"
+      },
+      {
+        word: "உரமற",
+        meaning: "மண்ணின் இயற்கை ஊட்டச்சத்தும் உயிர்உரமும் அற்றுப்போக (Stripped of Living Soil Nutrition)"
+      },
+      {
+        word: "உறைவிடம் விலகுமே",
+        meaning: "பல்லுயிர்க்குலம் தன் இயற்கை வாழ்விடத்தை விட்டு விலகிப் பிரிந்துவிடும் (Biodiversity Separates and Departs From Its Natural Habitat)"
+      }
+    ],
+    tamilExplanation:
+      "முல்லை நிலத்து விரிந்த வனவெளியை (வனவெளி) எவ்வித வரம்பும் இன்றி அதன் இயற்கை வலிமை கெடுமாறு மனிதர்கள் தொடர்ந்து சுரண்டிக்கொண்டே செல்லும்போது (வரம்பற வலுகெடச் சுரண்டிட), கரிமப் புகைவாயுக்களால் சூடேறிய கனல்வளி வானெங்கும் கவிழ்ந்து சூழ (கனல்வளி கவிழ), காட்டுக்கு மழை தரும் கார் கால முகில்கள் தடம் மாறித் தொலைவு அகன்று செல்கின்றன (கார்முகில் அகலும்). இதனால் குளிர் தரும் முல்லை மாலைப் பொழுதும் (மாலை), பருவமழையான மாரியும் (மாரி), உயிர்களைத் தாங்கும் மண்ணின் வளமும் (மண்வளம்) நாளுக்கு நாள் குன்றி மறைய (மறைய), செம்மண் நிலமான செம்புலத்தைப் போர்த்தியிருந்த பசுமைச் சோலை தன் அடர்த்தியும் செறிவும் அற்று நிலத்தை விட்டுப் பிரிந்து தனித்துப் போகிறது (சோலை செம்புலம் செறிவறப் பிரிந்திடும்). இவ்வாறு முல்லைப் புரவு முழுவதும் (புரவெலாம்) கார் காலப் பருவ ஒழுங்கு தொடர்ந்து தடம் பிறழ்ந்துகொண்டே சென்றால் (பருவமும் பிறழ்ந்திடின்), மண்ணின் இயற்கை ஊட்டச்சத்து முற்றிலும் அற்றுப்போய் (உரமற), அக்காட்டை நம்பி வாழும் பல்லுயிர்க்குலம் தன் இயற்கை உறைவிடத்தை விட்டு முற்றிலும் விலகி அகன்றுவிடும் (உயிர்க்குலம் உறைவிடம் விலகுமே).",
+    englishExplanation:
+      "When relentless human extraction strips the woodland expanse without limits (Vanaveli Varambara) until its ecological strength breaks (Valugedac Surandida), scorching carbon-heated air blankets the skies (Kanalvali Kavizha), and monsoon rain-clouds drift far away (Kaarmugil Agalum). As Mullai's cool dusk (Maalai), seasonal rains (Maari), and living soil fertility (Manvalam) fade (Maraiya), lush forest canopy (Solai) loses its density and separates from the red woodland earth (Sempulam Serivarap Pirindhidum). If monsoon rhythms keep shifting off course across the entire woodland tract (Puravelaam Paruvamum Pirazhndhidin), stripped of soil nutrition (Uramara), living biodiversity detaches and departs from its natural habitat (Uyirkkulam Uraividam Vilagume).",
+    greenThinking:
+      "Intact forests and monsoon skies exist in a tightly coupled circuit: woodland evapotranspiration pulls rain clouds inland, cools evening air, and locks organic nutrients into red forest soil. When unrestrained clearing, logging, land conversion, and resource extraction break forest resilience (வனவெளி வரம்பற வலுகெடச் சுரண்டிட) while greenhouse-gas emissions trap heat overhead (கனல்வளி கவிழ), that ancient sky-to-earth partnership splits into ecological Pirithal (Separation). Rain-bearing monsoon clouds bypass thinned woodlands (கார்முகில் அகலும்), dusk loses its restorative moisture, topsoil nutrition leaches away (மாலை மாரி மண்வளம் மறைய), and dense green canopy detaches from exposed red earth (சோலை செம்புலம் செறிவறப் பிரிந்திடும்). Once seasonal rainfall shifts become chronic across woodland belts (புரவெலாம் பருவமும் பிறழ்ந்திடின்), nutrient-starved soils can no longer anchor forest ecosystems—driving waves of wildlife displacement and biodiversity loss (உரமற உயிர்க்குலம் உறைவிடம் விலகுமே). Keeping forests intact and cutting carbon footprints is how we prevent greenery, rain, and living species from pulling apart.",
+    quoteTamil:
+      "வனவெளியை வரம்பறச் சுரண்டிக் கனல்வளி கவிழ்ந்தால் கார்முகில் அகன்று சோலையும் செம்புலமும் பிரியும்; பருவமும் பிறழ்ந்தால் உரமற உயிர்க்குலமே உறைவிடம் விலகும்.",
+    quoteEng:
+      "Strip the woodlands without limit beneath scorching air, and monsoon clouds drift away as greenery separates from red earth—once seasons shift and soil nutrients vanish, biodiversity departs its home.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'விலகுமே' (Egara Eeru — directly embodying Pirithal as biodiversity pulls away from its habitat; 100% distinct from all 31 prior endings P-01 through P-31)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: வனவெளி (கருவிளம்) | வரம்பற (கருவிளம்) | வலுகெடச் (கருவிளம்) | சுரண்டிட (கருவிளம்)",
+          "L2: கனல்வளி (கருவிளம்) | கவிழக் (புளிமா) | கார்முகில் (கூவிளம்) | அகலும் (புளிமா)",
+          "L3: மாலை (தேமா) | மாரி (தேமா) | மண்வளம் (கூவிளம்) | மறைய (புளிமா)",
+          "L4: சோலை (தேமா) | செம்புலம் (கூவிளம்) | செறிவறப் (கருவிளம்) | பிரிந்திடும் (கருவிளம்)",
+          "L5: புரவெலாம் (கருவிளம்) | பருவமும் (கருவிளம்) | பிறழ்ந்திடின் (கருவிளம்)",
+          "L6: உரமற (கருவிளம்) | உயிர்க்குலம் (கருவிளம்) | உறைவிடம் (கருவிளம்) | விலகுமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: வனவெளி / கனல்வளி | L3-L4: மாலை / சோலை | L5-L6: புரவெலாம் / உரமற",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: வனவெளி/வரம்பற/வலுகெடச் (triple) | L2: கனல்வளி/கவிழக்/கார்முகில் (triple) | L3: மாலை/மாரி/மண்வளம்/மறைய (quadruple) | L4: சோலை/செம்புலம்/செறிவறப் (triple) | L5: புரவெலாம்/பருவமும்/பிறழ்ந்திடின் (triple) | L6: உரமற/உயிர்க்குலம்/உறைவிடம் (triple)",
+        status: "PASS (All 6 lines)"
+      },
+      muthalPorulVerification: {
+        label: "Muthal Porul Verification",
+        land: "வனவெளி, சோலை, செம்புலம், புரவெலாம் (Forest Expanse, Lush Woodland Groves, Red Woodland Earth & Pastoral Tracts)",
+        season: "கார்முகில், மாரி, பருவமும் (Monsoon / Rainy Season)",
+        time: "மாலை (Dusk / Evening)",
+        behavioralPirithal:
+          "Expresses ecological separation & dislocation purely through concrete action (வலுகெடச் சுரண்டிட, கார்முகில் அகலும், செறிவறப் பிரிந்திடும், உறைவிடம் விலகுமே)",
+        karupporulExclusion:
+          "Mullai's Karupporul elements (கொன்றை, காயா, குருந்தம், முல்லை, பிடவம், தோன்றி, மான், முயல், மயில், ஆனிரை, இடையர், ஆயர், வரகு, சாமை, பால், வனப்புனல்) cleanly reserved for P-37",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 33 — MARUTHAM (FERTILE AGRICULTURAL PLAINS · MUTHAL PORUL · PIRITHAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE 9-FIELD CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-33",
+      poemNumber: "பாடல் 33 (Poem 33)",
+      uripporul:
+        "பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift)",
+      porulType: "முதற்பொருள் (Space & Time)",
+      tinai: "மருதம் (Fertile Agricultural Plains)",
+      nilam:
+        "வயலும் வயல் சார்ந்த இடமும் — சமவெளி, வண்டல், விளைபுலம் (Alluvial River Plains, Rich Silt & Fertile Agricultural Tracts)",
+      perumpozhuthu: "ஆறு பெரும்பொழுதுகளும் — அறுவகைப் பருவமும் (All Six Seasons of the Year)",
+      sirupozhuthu: "வைகறை (Pre-Dawn / Early Dawn — 2:00 AM to 6:00 AM)",
+      stamp:
+        "P-33 · பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift) · முதற்பொருள் (Space & Time) · மருதம் (Fertile Agricultural Plains)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-33",
+    number: "33",
+    poemNumberLabel: "பாடல் 33 (Poem 33)",
+    tinaiKey: "marutham",
+    tinaiTamil: "மருதம்",
+    tinaiEng: "Marutham — Fertile Agricultural Plains",
+    tinaiFull: "மருதம் (Fertile Agricultural Plains)",
+    uripporul:
+      "பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift)",
+    porul: "முதற்பொருள் (Space & Time)",
+    stamp:
+      "P-33 · பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift) · முதற்பொருள் (Space & Time) · மருதம் (Fertile Agricultural Plains)",
+    nilam:
+      "வயலும் வயல் சார்ந்த இடமும் — சமவெளி, வண்டல், விளைபுலம் (Alluvial River Plains, Rich Silt & Fertile Agricultural Tracts)",
+    perumpozhuthu: "ஆறு பெரும்பொழுதுகளும் — அறுவகைப் பருவமும் (All Six Seasons of the Year)",
+    sirupozhuthu: "வைகறை (Pre-Dawn / Early Dawn — 2:00 AM to 6:00 AM)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p33.jpg",
+    imageCaption:
+      "நிலம்: வயலும் வயல் சார்ந்த இடமும் (சமவெளி, வண்டல், விளைபுலம்) · பெரும்பொழுது: ஆறு பெரும்பொழுதுகளும் · சிறுபொழுது: வைகறை (2:00 AM – 6:00 AM)",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "கற்சுவர் கழிவொடு சமவெளி நெருக்க",
+      "பற்றறப் பசுமை வண்டலும் பிரியும்",
+      "வைகறை குளிரற அனல்வளி விரிய",
+      "மேகமும் அறுவகைப் பருவமும் மயங்கிடும்",
+      "விளைபுலம் வளமற மலடுறின்",
+      "களையறக் குடியொடு உயிர்க்குலம் அகலுமே."
+    ],
+    transliteration: [
+      "Kaṟsuvar kazhivoḍu samaveḷi nerukka",
+      "Paṟṟaṟap pasumai vaṇḍalum piriyum",
+      "Vaigaṟai kuḷiraṟa aṉalvaḷi viriya",
+      "Mēgamum aṟuvagaip paruvamum mayaṅgiḍum",
+      "Viḷaipulam vaḷamaṟa malaḍuṟiṉ",
+      "Kaḷaiyaṟak kuḍiyoḍu uyirkkulam agalumē."
+    ],
+    glossary: [
+      {
+        word: "கற்சுவர் கழிவொடு சமவெளி நெருக்க",
+        meaning: "நகரக் கட்டிடச் சுவர்களும் நச்சுக்கழிவுகளும் வளமான மருதச் சமவெளியை ஆக்கிரமித்து நெருக்க (As Concrete Sprawl & Toxic Wastes Encroach Upon and Crowd Out the Fertile Plains)"
+      },
+      {
+        word: "பற்றற",
+        meaning: "மண்ணோடு கொண்டிருந்த இயற்கைப் பிடிப்பு அற்றுப்போக (Losing All Natural Grip and Attachment)"
+      },
+      {
+        word: "பசுமை வண்டலும் பிரியும்",
+        meaning: "பசுமைப் போர்வையும் ஆற்றுவண்டல் மண்ணும் நிலத்தை விட்டுப் பிரிந்து விலகும் (Greenery and Rich Alluvial Silt Separate From the Plains)"
+      },
+      {
+        word: "வைகறை குளிரற அனல்வளி விரிய",
+        meaning: "மருதத்தின் விடியற்காலைக் குளிர்ச்சி அற்று வெப்ப வாயுக்காற்று எங்கும் விரிய (As Pre-Dawn Coolness Vanishes and Scorching Greenhouse Air Expands)"
+      },
+      {
+        word: "அறுவகைப் பருவமும் மயங்கிடும்",
+        meaning: "ஆறு பெரும்பொழுதுகளின் பருவ ஒழுங்கும் மழைமேகப் போக்கும் தடம் குழம்பி மாறுபடும் (Monsoon Clouds & All Six Seasonal Cycles Fall Into Disarray)"
+      },
+      {
+        word: "விளைபுலம் வளமற மலடுறின்",
+        meaning: "விளைநிலம் தன் மண்ணுரமும் வளமும் அற்று மலடாகிப் போனால் (If Fertile Croplands Lose Their Soil Nutrients and Turn Barren)"
+      },
+      {
+        word: "களையறக் குடியொடு உயிர்க்குலம் அகலுமே",
+        meaning: "செழிப்பும் பொலிவும் அற்று, மனிதக் குடிகளோடு பல்லுயிர்க்குலமும் அந்நிலத்தை விட்டுத் தொலைவு அகன்றுவிடும் (Stripped of Radiance, Both Human Settlements and Biodiversity Depart Far Away)"
+      }
+    ],
+    tamilExplanation:
+      "நகரமயமாக்கலின் கற்சுவர்களும் கான்கிரீட் ஆக்கிரமிப்புகளும், தொழிற்சாலை மற்றும் நகரக் கழிவுகளும் (கற்சுவர் கழிவொடு) வளமான மருதச் சமவெளியைச் சூழ்ந்து நெருக்கும்போது (சமவெளி நெருக்க), மண்ணுக்கும் உயிர்ப்பசுமைக்கும் இடையிலான இயற்கைப் பிடிப்பு அற்றுப்போய் (பற்றற), நிலத்தைப் போர்த்திய பசுமையோடு வளம் தரும் ஆற்றுவண்டல் மண்ணும் சமவெளியை விட்டுப் பிரிந்துவிடுகிறது (பசுமை வண்டலும் பிரியும்). மனித மாசாலும் கரிம உமிழ்வாலும் மருதத்துக்குரிய வைகறைப் பொழுதின் இயற்கைக் குளிர்ச்சி அற்று (வைகறை குளிரற) வெப்பம் மிகுந்த அனல்வளி பரவி விரிய (அனல்வளி விரிய), மழை தரும் மேகங்களும் ஆறு பெரும்பொழுதுகளின் சீரான சுழற்சியும் தம் இயல்பான தடம் தவறி மயங்கிக் குழம்பிவிடுகின்றன (மேகமும் அறுவகைப் பருவமும் மயங்கிடும்). இவ்வாறு உணவு விளைவிக்கும் விளைபுலம் (விளைபுலம்) மண்ணின் இயற்கை ஊட்டச்சத்தும் வளமும் முற்றிலும் அற்று (வளமற) மலடுற்றுப் போனால் (மலடுறின்), பொலிவும் பசுமைக் களையும் இழந்த அந்நிலத்தை விட்டு (களையற), வாழ்வாதாரம் தேடும் மனிதக் குடிகளோடு மருதத்தின் பல்லுயிர்க்குலமும் தொலைவு விலகி அகன்றுவிடும் (குடியொடு உயிர்க்குலம் அகலுமே).",
+    englishExplanation:
+      "When concrete sprawl (Karsuvar) alongside toxic wastes (Kazhivodu) encroaches upon and squeezes the fertile river plains (Samaveli Nerukka), natural soil anchorage breaks (Parrara), and both green cover (Pasumai) and rich alluvial silt (Vandalum) separate from the land (Piriyum). As Marutham's cool pre-dawn (Vaigarai) loses its restorative chill (Kulirara) while scorching greenhouse-heated air expands (Analvali Viriya), rain-bearing clouds (Megamum) and all six dependable seasons (Aruvagai Paruvamum) fall into unpredictable disarray (Mayangidum). If fertile croplands (Vilaipulam) lose their living soil fertility (Valamara) and turn barren (Maladurin), stripped of all lush radiance (Kalaiyara), agrarian communities (Kudiyodu) and living biodiversity alike depart far away (Uyirkkulam Agalume).",
+    greenThinking:
+      "Alluvial agricultural plains (Marutham) were built over millennia by rivers laying down nutrient-rich silt beneath cool dawns and predictable six-season cycles. Today, rapid land conversion, industrial dumping, over-extraction, and rising carbon footprints are severing that foundation into ecological Pirithal (Separation). Unplanned concrete sprawl and untreated effluents squeeze open plains (கற்சுவர் கழிவொடு சமவெளி நெருக்க), stripping away green cover and severing fertile alluvial silt from the landscape (பற்றறப் பசுமை வண்டலும் பிரியும்). Urban heat islands and greenhouse-gas emissions erase even pre-dawn cooling (வைகறை குளிரற அனல்வளி விரிய), throwing clouds and all six seasonal windows off rhythm (மேகமும் அறுவகைப் பருவமும் மயங்கிடும்) so rain arrives as destructive deluges or disappears during sowing. Once intensive extraction and pollution strip soil nutrients until croplands turn sterile (விளைபுலம் வளமற மலடுறின்), the final separation follows: rural displacement and biodiversity flight (களையறக் குடியொடு உயிர்க்குலம் அகலுமே). Safeguarding farmland from concrete sprawl, curbing emissions, and restoring organic soil health keeps people, silt, and life rooted together.",
+    quoteTamil:
+      "கற்சுவரும் கழிவும் சமவெளியை நெருக்கினால் பசுமையும் வண்டலும் பிரிந்து அறுவகைப் பருவமும் மயங்கும்; விளைபுலம் வளமற மலடானால் குடியொடு உயிர்க்குலமும் அகலும்.",
+    quoteEng:
+      "Let concrete walls and waste squeeze fertile plains, and greenery separates from alluvial silt while all six seasons lose rhythm—once croplands turn barren, both human communities and biodiversity depart.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'அகலுமே' (Egara Eeru — directly embodying Pirithal as human communities & biodiversity depart far away from barren plains; 100% distinct from all 32 prior endings P-01 through P-32)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: கற்சுவர் (கூவிளம்) | கழிவொடு (கருவிளம்) | சமவெளி (கருவிளம்) | நெருக்க (புளிமா)",
+          "L2: பற்றறப் (கூவிளம்) | பசுமை (புளிமா) | வண்டலும் (கூவிளம்) | பிரியும் (புளிமா)",
+          "L3: வைகறை (கூவிளம்) | குளிரற (கருவிளம்) | அனல்வளி (கருவிளம்) | விரிய (புளிமா)",
+          "L4: மேகமும் (கூவிளம்) | அறுவகைப் (கருவிளம்) | பருவமும் (கருவிளம்) | மயங்கிடும் (கருவிளம்)",
+          "L5: விளைபுலம் (கருவிளம்) | வளமற (கருவிளம்) | மலடுறின் (கருவிளம்)",
+          "L6: களையறக் (கருவிளம்) | குடியொடு (கருவிளம்) | உயிர்க்குலம் (கருவிளம்) | அகலுமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: கற்சுவர் / பற்றறப் | L3-L4: வைகறை / மேகமும் | L5-L6: விளைபுலம் / களையறக்",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: கற்சுவர்/கழிவொடு | L2: பற்றறப்/பசுமை/பிரியும் (triple) | L3: வைகறை/விரிய | L4: மேகமும்/மயங்கிடும் | L5: விளைபுலம்/வளமற | L6: களையறக்/குடியொடு",
+        status: "PASS (All 6 lines)"
+      },
+      muthalPorulVerification: {
+        label: "Muthal Porul Verification",
+        land: "சமவெளி, வண்டல், விளைபுலம் (Alluvial River Plains, Rich Silt & Fertile Agricultural Tracts)",
+        season: "அறுவகைப் பருவமும் (All Six Seasons)",
+        time: "வைகறை (Pre-Dawn / Early Dawn)",
+        behavioralPirithal:
+          "Expresses ecological separation & dislocation purely through concrete action (சமவெளி நெருக்க, பசுமை வண்டலும் பிரியும், பருவமும் மயங்கிடும், குடியொடு உயிர்க்குலம் அகலுமே)",
+        karupporulExclusion:
+          "Marutham's Karupporul elements (மருதம், காஞ்சி, வஞ்சி, தாமரை, குவளை, நாரை, நீர்நாய், அன்னம், எருமை, உழவர், செந்நெல், வெண்ணெல், கரும்பு, ஆறு, கிணறு, பொய்கை) cleanly reserved for P-38",
+        status: "PASS"
+      }
+    }
+  },
+
+
+/* --------------------------------------------------------------------------
+     POEM 34 — NEITHAL (SEASHORE & COASTAL REGION · MUTHAL PORUL · PIRITHAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE 9-FIELD CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-34",
+      poemNumber: "பாடல் 34 (Poem 34)",
+      uripporul:
+        "பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift)",
+      porulType: "முதற்பொருள் (Space & Time)",
+      tinai: "நெய்தல் (Seashore & Coastal Region)",
+      nilam:
+        "கடலும் கடல் சார்ந்த இடமும் — ஆழ்கடல், அலைவழி, பெருமணல், கடற்கரை (Deep Ocean, Shifting Wave-Tracks, Vast Sandy Shore & Coastal Belt)",
+      perumpozhuthu: "ஆறு பெரும்பொழுதுகளும் — அறுவகைப் பருவமும் (All Six Seasons of the Year)",
+      sirupozhuthu: "எற்பாடு — எற்படு பொழுது (Late Afternoon / Sunset — 2:00 PM to 6:00 PM)",
+      stamp:
+        "P-34 · பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift) · முதற்பொருள் (Space & Time) · நெய்தல் (Seashore & Coastal Region)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-34",
+    number: "34",
+    poemNumberLabel: "பாடல் 34 (Poem 34)",
+    tinaiKey: "neithal",
+    tinaiTamil: "நெய்தல்",
+    tinaiEng: "Neithal — Seashore & Coastal Region",
+    tinaiFull: "நெய்தல் (Seashore & Coastal Region)",
+    uripporul:
+      "பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift)",
+    porul: "முதற்பொருள் (Space & Time)",
+    stamp:
+      "P-34 · பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Biodiversity Drift) · முதற்பொருள் (Space & Time) · நெய்தல் (Seashore & Coastal Region)",
+    nilam:
+      "கடலும் கடல் சார்ந்த இடமும் — ஆழ்கடல், அலைவழி, பெருமணல், கடற்கரை (Deep Ocean, Shifting Wave-Tracks, Vast Sandy Shore & Coastal Belt)",
+    perumpozhuthu: "ஆறு பெரும்பொழுதுகளும் — அறுவகைப் பருவமும் (All Six Seasons of the Year)",
+    sirupozhuthu: "எற்பாடு — எற்படு பொழுது (Late Afternoon / Sunset — 2:00 PM to 6:00 PM)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p34.jpg",
+    imageCaption:
+      "நிலம்: கடலும் கடல் சார்ந்த இடமும் (ஆழ்கடல், அலைவழி, பெருமணல், கடற்கரை) · பெரும்பொழுது: ஆறு பெரும்பொழுதுகளும் · சிறுபொழுது: எற்பாடு (2:00 PM – 6:00 PM)",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "சூழ்வளி கரிமமும் சுடர்மிகச் செறிய",
+      "ஆழ்கடல் அலைவழி பெருமணல் அரிக்கும்",
+      "வெப்பம் எற்படு பொழுதொடு வளர",
+      "தப்பியே அறுவகைப் பருவமும் திரிந்திடும்",
+      "கடற்கரை உவர்புகக் கழன்றிடின்",
+      "தடமறத் தளிரற உயிரினம் பெயருமே."
+    ],
+    transliteration: [
+      "Sūzhvaḷi karimamum suḍarmigac ceṟiya",
+      "Āzhkaḍal alaivazhi perumaṇal arikkum",
+      "Veppam eṟpaḍu pozhudhoḍu vaḷara",
+      "Thappiyē aṟuvagaip paruvamum thirindhiḍum",
+      "Kaḍaṟkarai uvarpugak kazhaṉṟiḍiṉ",
+      "Thaḍamaṟat thaḷiraṟa uyiriṉam peyarumē."
+    ],
+    glossary: [
+      {
+        word: "சூழ்வளி கரிமமும் சுடர்மிகச் செறிய",
+        meaning: "புவியைச் சூழ்ந்துள்ள வளிமண்டலத்தில் கரிமப் பசுமை இல்ல வாயுக்கள் வெப்பம் கூட்டி அடர்ந்து செறிய (As Atmospheric Carbon Emissions Thicken With Rising Heat)"
+      },
+      {
+        word: "ஆழ்கடல் அலைவழி பெருமணல் அரிக்கும்",
+        meaning: "சூடேறிய ஆழ்கடலின் நீரோட்டமும் அலைப்பாதையும் பரந்த கடற்கரை மணல்வெளியைக் கரைத்து அரிக்கும் (Deep-Ocean Currents & Wave-Tracks Erode Away the Vast Sandy Shore)"
+      },
+      {
+        word: "வெப்பம் எற்படு பொழுதொடு வளர",
+        meaning: "கதிரவன் சாயும் நெய்தலின் எற்பாடுப் பொழுதிலும் குளிர்ச்சி இன்றி வெப்பம் தொடர்ந்து வளர (As Heat Intensifies Across Neithal's Afternoon Sunset Hour)"
+      },
+      {
+        word: "தப்பியே அறுவகைப் பருவமும் திரிந்திடும்",
+        meaning: "இயற்கைக் கால அட்டவணையிலிருந்து தப்பி ஆறு பெரும்பொழுதுகளும் தடம் மாறித் திரிந்து போகும் (Slipping Off Schedule, All Six Seasonal Cycles Warp and Shift)"
+      },
+      {
+        word: "கடற்கரை உவர்புகக் கழன்றிடின்",
+        meaning: "கடலின் உப்புநீர் நிலத்துள் ஊடுருவிக் கடற்கரை தன் நிலப்பிடிப்பிலிருந்து கழன்று பிரிந்தால் (If the Coastline Peels Away as Saltwater Intrudes Inland)"
+      },
+      {
+        word: "தடமறத் தளிரற உயிரினம் பெயருமே",
+        meaning: "கரையின் சுவடும் பசுந்தளிரும் முற்றிலும் அற்று, கடல்சார் உயிரினங்கள் வாழ்விடம் விட்டு இடம்பெயர்ந்து அகலும் (With Shore-Trace and Coastal Greenery Erased, Living Species Are Displaced and Migrate Away)"
+      }
+    ],
+    tamilExplanation:
+      "மனிதச் செயல்களால் வெளியேறும் கரிமப் புகைவாயுக்கள் புவியைச் சூழ்ந்திருக்கும் வளிமண்டலத்தில் வெப்பத் தணல் மிகுமாறு அடர்ந்து செறியும்போது (சூழ்வளி கரிமமும் சுடர்மிகச் செறிய), வெப்பமேறிய ஆழ்கடலின் நீரோட்டங்களும் அலைவழிகளும் தம் இயல்பான சமநிலை மாறி, நெய்தல் நிலத்தின் பரந்த பெருமணல் கரையைத் தொடர்ந்து அரித்து எடுத்துச் செல்கின்றன (ஆழ்கடல் அலைவழி பெருமணல் அரிக்கும்). குளிர்ந்த கடற்காற்று வீச வேண்டிய எற்படு பொழுதிலும் வெப்பம் தணியாமல் தொடர்ந்து வளர்ந்துகொண்டே செல்ல (வெப்பம் எற்படு பொழுதொடு வளர), கடற்கரைக்கும் வானுக்கும் இடையிலான தட்பவெப்ப ஒழுங்கு தப்பி, ஆறு பெரும்பொழுதுகளின் பருவமழை மற்றும் காற்றுச் சுழற்சிகள் தம் இயல்பிலிருந்து மாறித் திரிந்து போகின்றன (தப்பியே அறுவகைப் பருவமும் திரிந்திடும்). இவ்வாறு கடற்கரைப் பரப்புக்குள் கடல் உப்புநீர் ஆழமாகப் புகுந்து (உவர்புக), கரையின் மண்வளமும் எல்லைப் பிடிப்பும் கழன்று பிரிந்துபோனால் (கடற்கரை கழன்றிடின்), பழைய கடற்கரையின் சுவடும் அற்று (தடமற), கரையோரப் பசுந்தளிர்களும் அற்றுப்போய் (தளிரற), கடலும் கரையும் சார்ந்து வாழும் உயிரினங்கள் அனைத்தும் தம் வாழிடத்தை விட்டுப் பெயர்ந்து இடம்பெயர நேரிடும் (உயிரினம் பெயருமே).",
+    englishExplanation:
+      "As human carbon emissions thicken across the surrounding atmosphere with intensifying heat (Soozhvali Karimamum Sudarmigac Seriya), warming deep-ocean currents and wave-tracks steadily erode and strip away Neithal's vast sandy shoreline (Aazhkadal Alaivazhi Perumanal Arikkum). With heat climbing right through the sunset hour (Veppam Erpadu Pozhudhodu Valara) instead of yielding to cool sea breezes, all six dependable seasonal cycles slip off schedule and warp into erratic extremes (Thappiye Aruvagai Paruvamum Thirindhidum). If saltwater intrudes deep inland while the shoreline itself peels away from the land (Kadarkarai Uvarpugak Kazhanridin), erasing both coastal trace (Thadamara) and green coastal shoots (Thalirara), living species across sea and shore are uprooted and forced to migrate away (Uyirinam Peyarume).",
+    greenThinking:
+      "Along Earth's coastlines, ecological Pirithal (Separation) unfolds as a double detachment: the sea pulling land away, and warming currents driving living species away from historic waters. Trapped greenhouse gases (சூழ்வளி கரிமமும் சுடர்மிகச் செறிய) heat ocean surfaces and alter deep-ocean currents, accelerating shoreline erosion across sandy coastal belts (ஆழ்கடல் அலைவழி பெருமணல் அரிக்கும்). As thermal imbalance lingers even through late afternoon (வெப்பம் எற்படு பொழுதொடு வளர), ocean-driven wind belts and all six monsoon and coastal seasons shift out of their historical rhythm (தப்பியே அறுவகைப் பருவமும் திரிந்திடும்). Simultaneously, rising saline waters seep inland into coastal soils and aquifers (கடற்கரை உவர்புகக் கழன்றிடின்), stripping soil nutrition and severing coastal greenery (தளிரற) while forcing both marine stocks and coastal populations into climate displacement and poleward migration (உயிரினம் பெயருமே). Cutting carbon footprints and halting destructive coastal sand extraction are essential to keep shorelines, greenery, and coastal life anchored in place.",
+    quoteTamil:
+      "சூழ்வளி கரிமம் செறிந்தால் ஆழ்கடல் பெருமணலை அரித்து அறுவகைப் பருவமும் திரியும்; கடற்கரை உவர்புகக் கழன்றால் தடமறத் தளிரற உயிரினமே பெயரும்.",
+    quoteEng:
+      "Let atmospheric carbon thicken, and warming seas erode sandy shores while all six seasons warp—once saltwater peels the coastline away, greenery vanishes and living species are displaced.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'பெயருமே' (Egara Eeru — literally capturing ecological & climate displacement/migration; 100% distinct from all 33 prior endings P-01 through P-33)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: சூழ்வளி (கூவிளம்) | கரிமமும் (கருவிளம்) | சுடர்மிகச் (கருவிளம்) | செறிய (புளிமா)",
+          "L2: ஆழ்கடல் (கூவிளம்) | அலைவழி (கருவிளம்) | பெருமணல் (கருவிளம்) | அரிக்கும் (புளிமா)",
+          "L3: வெப்பம் (தேமா) | எற்படு (கூவிளம்) | பொழுதொடு (கருவிளம்) | வளர (புளிமா)",
+          "L4: தப்பியே (கூவிளம்) | அறுவகைப் (கருவிளம்) | பருவமும் (கருவிளம்) | திரிந்திடும் (கருவிளம்)",
+          "L5: கடற்கரை (கருவிளம்) | உவர்புகக் (கருவிளம்) | கழன்றிடின் (கருவிளம்)",
+          "L6: தடமறத் (கருவிளம்) | தளிரற (கருவிளம்) | உயிரினம் (கருவிளம்) | பெயருமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: சூழ்வளி / ஆழ்கடல் | L3-L4: வெப்பம் / தப்பியே | L5-L6: கடற்கரை / தடமறத்",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: சூழ்வளி/சுடர்மிகச்/செறிய (triple) | L2: ஆழ்கடல்/அலைவழி/அரிக்கும் (triple) | L3: வெப்பம்/வளர | L4: தப்பியே/திரிந்திடும் | L5: கடற்கரை/கழன்றிடின் | L6: தடமறத்/தளிரற",
+        status: "PASS (All 6 lines)"
+      },
+      muthalPorulVerification: {
+        label: "Muthal Porul Verification",
+        land: "ஆழ்கடல், அலைவழி, பெருமணல், கடற்கரை (Deep Ocean, Shifting Wave-Tracks, Vast Sandy Shore & Coastal Belt)",
+        season: "அறுவகைப் பருவமும் (All Six Seasons)",
+        time: "எற்படு பொழுது (Late Afternoon / Sunset)",
+        behavioralPirithal:
+          "Expresses ecological separation & displacement purely through concrete action (பெருமணல் அரிக்கும், அறுவகைப் பருவமும் திரிந்திடும், கடற்கரை உவர்புகக் கழன்றிடின், உயிரினம் பெயருமே)",
+        karupporulExclusion:
+          "Neithal's Karupporul elements (கண்டல், புன்னை, ஞாழல், தாழை, நெய்தல், சுறா, முதலை, நண்டு, அன்றில், குருகு, பரதவர், படகு, வலை, மீன், அளம், கேணி) cleanly reserved for P-39",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 35 — PALAI (ARID DRYLANDS & EXPANDING DESERT · MUTHAL PORUL · PIRITHAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE 9-FIELD CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-35",
+      poemNumber: "பாடல் 35 (Poem 35)",
+      uripporul:
+        "பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Extreme Climate Heating)",
+      porulType: "முதற்பொருள் (Space & Time)",
+      tinai: "பாலை (Arid Drylands & Expanding Desert)",
+      nilam:
+        "சுரமும் சுரம் சார்ந்த இடமும் — வன்சுரம், சுடுமணல் (Harsh Expanding Desert & Scorching Sands Born When Hills, Forests & Fertile Plains Lose Their Living Balance)",
+      perumpozhuthu:
+        "இளவேனில், முதுவேனில், பின்பனி — வேனில், பருவப் பின்பனி (Early & Peak Summer and Late-Winter Dew)",
+      sirupozhuthu: "நண்பகல் (Midday / High Noon — 10:00 AM to 2:00 PM)",
+      stamp:
+        "P-35 · பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Extreme Climate Heating) · முதற்பொருள் (Space & Time) · பாலை (Arid Drylands & Expanding Desert)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-35",
+    number: "35",
+    poemNumberLabel: "பாடல் 35 (Poem 35)",
+    tinaiKey: "palai",
+    tinaiTamil: "பாலை",
+    tinaiEng: "Palai — Arid Drylands & Expanding Desert",
+    tinaiFull: "பாலை (Arid Drylands & Expanding Desert)",
+    uripporul:
+      "பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Extreme Climate Heating)",
+    porul: "முதற்பொருள் (Space & Time)",
+    stamp:
+      "P-35 · பிரிதல் (Separation: Loss of Greenery, Soil Degradation, Monsoon Shifts & Extreme Climate Heating) · முதற்பொருள் (Space & Time) · பாலை (Arid Drylands & Expanding Desert)",
+    nilam:
+      "சுரமும் சுரம் சார்ந்த இடமும் — வன்சுரம், சுடுமணல் (Harsh Expanding Desert & Scorching Sands Born When Hills, Forests & Fertile Plains Lose Their Living Balance)",
+    perumpozhuthu:
+      "இளவேனில், முதுவேனில், பின்பனி — வேனில், பருவப் பின்பனி (Early & Peak Summer and Late-Winter Dew)",
+    sirupozhuthu: "நண்பகல் (Midday / High Noon — 10:00 AM to 2:00 PM)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p35.jpg",
+    imageCaption:
+      "நிலம்: சுரமும் சுரம் சார்ந்த இடமும் (வன்சுரம், சுடுமணல்) · பெரும்பொழுது: இளவேனில், முதுவேனில், பின்பனி · சிறுபொழுது: நண்பகல் (10:00 AM – 2:00 PM)",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "குன்றும் காடும் நன்செயும் திரிய",
+      "வன்சுரம் வளமற விரைவுற விரிந்திடும்",
+      "கனல்மேல் வேனில் நண்பகல் கொதித்திட",
+      "புனலறப் பருவப் பின்பனி பிரிந்திடும்",
+      "மழையொடு குளிர்நிலை மறைந்திடின்",
+      "தழலெழத் தணிவறச் சுடுமணல் தகிக்குமே."
+    ],
+    transliteration: [
+      "Kuṉṟum kāḍum naṉseyum thiriya",
+      "Vaṉsuram vaḷamaṟa viraivuṟa virindhiḍum",
+      "Kaṉalmēl vēṉil naṇpagal kodhitthiḍa",
+      "Puṉalaṟap paruvap piṉpaṉi pirindhiḍum",
+      "Mazhaiyoḍu kuḷirnilai maṟaindhiḍiṉ",
+      "Thazhalezhat thaṇivaṟac cuḍumaṇal thagikkumē."
+    ],
+    glossary: [
+      {
+        word: "குன்றும் காடும் நன்செயும் திரிய",
+        meaning: "குறிஞ்சி மலைகளும் முல்லைக் காடுகளும் மருத நன்செய் வயல்களும் தம் இயல்பு மாறித் திரிந்து போக (As Hills [Kurinji], Forests [Mullai] & Fertile Wet Plains [Marutham] Warp Out of Their Living Nature)"
+      },
+      {
+        word: "வன்சுரம் விரைவுற விரிந்திடும்",
+        meaning: "கடுமையான பாலைவனப் பரப்பு மண்வளம் அற்று மிக விரைவாக விரிந்து பரவும் (Harsh Desert Expands Rapidly, Stripped of Fertility)"
+      },
+      {
+        word: "கனல்மேல்",
+        meaning: "ஏற்கெனவே இருந்த வெப்பத்தின் மேல் மேலும் மேலும் அனல் அடுக்கி ஏற (Heat Piling Upon Scorching Heat — Hotter Than Hotter)"
+      },
+      {
+        word: "வேனில் நண்பகல் கொதித்திட",
+        meaning: "இளவேனில்-முதுவேனில் கோடையின் உச்சி நண்பகல் தாங்க இயலாத வெம்மையாய்க் கொதிக்க (As Summer's High Noon Boils Mercilessly)"
+      },
+      {
+        word: "புனலறப் பருவப் பின்பனி பிரிந்திடும்",
+        meaning: "நீரூற்றுகளும் ஈரமும் அற்று, பாலைக்குச் சிறு ஆறுதல் தந்த பருவப் பின்பனியும் நிலத்தை விட்டுப் பிரிந்துவிடும் (Stripped of Water, Seasonal Late-Winter Dew Separates and Vanishes)"
+      },
+      {
+        word: "மழையொடு குளிர்நிலை மறைந்திடின்",
+        meaning: "பருவமழையோடு பூமியின் இயற்கைக் குளிர்-தட்பவெப்பச் சமநிலையும் மறைந்துபோனால் (If Cooling Climate Balance Disappears Alongside Rainfall)"
+      },
+      {
+        word: "தழலெழத் தணிவறச் சுடுமணல் தகிக்குமே",
+        meaning: "நெருப்புத் தழல்போல் வெப்பம் மேலெழ, எவ்விதத் தணிவும் இன்றிச் சுடுமணல் பாலைவனம் மேலும் மேலும் கொடியதாய்த் தகிக்கும் (With Blaze-Like Heat Rising and Zero Relief, Scorching Desert Sand Burns Hotter Still)"
+      }
+    ],
+    tamilExplanation:
+      "மனிதனின் கட்டற்ற சுரண்டலும் காடழிப்பும் கரிம உமிழ்வும் இயற்கைச் சமநிலையை உடைப்பதால், குறிஞ்சிக் குன்றுகளும் முல்லைக் காடுகளும் மருத நன்செய் வயல்களும் தம் பசுமையையும் ஈரத்தையும் இழந்து இயல்பு திரிந்து போகின்றன (குன்றும் காடும் நன்செயும் திரிய). அதன் விளைவாக, மண்வளம் முற்றிலும் அற்றுப்போன கொடிய வன்சுரப் பாலைவனம் முன்னெப்போதும் இல்லாத வேகத்தில் நாற்றிசையும் விரிந்து பரவுகிறது (வன்சுரம் வளமற விரைவுற விரிந்திடும்). அந்தப் பாலைவனமும் பழைய இயல்பில் நிற்காமல், வெப்பத்தின் மேல் வெப்பம் அடுக்கி ஏற (கனல்மேல்), கோடை வேனிலின் உச்சி நண்பகல் கொதிக்கும் உலைபோல் தகிக்கிறது (வேனில் நண்பகல் கொதித்திட). நிலத்திலும் காற்றிலும் நீர்மை முற்றிலும் வற்றியதால் (புனலற), வறண்ட காலத்திலும் இரவில் சிறிதேனும் குளிர் தந்து காத்துவந்த பருவப் பின்பனியும் காலநிலையிலிருந்து பிரிந்து விலகிவிடுகிறது (பருவப் பின்பனி பிரிந்திடும்). இவ்வாறு பருவமழையோடு புவியின் இயற்கையான குளிர்நிலையும் தட்பவெப்பச் சமநிலையும் முற்றிலும் மறைந்துபோனால் (மழையொடு குளிர்நிலை மறைந்திடின்), எரியும் நெருப்புத் தழல்போல் வெப்பம் மேலெழ (தழலெழ), இரவும் பகலும் எவ்விதத் தணிவும் இன்றி (தணிவற), சுடுமணல் பாலைவனம் மேலும் மேலும் வெப்பமடைந்து வாழ்வியலையே தகித்துவிடும் (சுடுமணல் தகிக்குமே).",
+    englishExplanation:
+      "As human extraction, deforestation, and atmospheric carbon break nature's holding web, Kurinji's hills (Kundrum), Mullai's forests (Kaadum), and Marutham's fertile wet plains (Nanseyum) lose their moisture and warp out of their living form (Thiriya). Stripped of soil fertility (Valamara), harsh desert spreads at accelerating speed across once-living landscapes (Vansuram Viraivura Virindhidum). Even the desert itself no longer stays within ancient bounds: heat piles upon scorching heat (Kanalmel) as summer's high noon boils mercilessly (Venil Nanpagal Kodhitthida), and drained of every trace of water (Punalara), the seasonal late-winter dew that once offered gentle night-relief detaches and departs (Paruvap Pinpani Pirindhidum). When cooling climate balance vanishes alongside rainfall (Mazhaiyodu Kulirnilai Maraindhidin), blaze-like heat surges (Thazhalezha) without pause or relief (Thanivara)—and the scorching desert sands burn hotter and hotter still (Sudumanal Thagikkume).",
+    greenThinking:
+      "Classical Tamil ecological insight warned that Palai is born when Kurinji and Mullai lose their natural order—and today's climate crisis has dragged even fertile Marutham plains into that same transformation (குன்றும் காடும் நன்செயும் திரிய). Through ecological Pirithal (Separation)—separating hills from canopy, forests from monsoon clouds, and farmlands from living topsoil—humanity is accelerating desertification across once-productive regions (வன்சுரம் வளமற விரைவுற விரிந்திடும்). Worse still, global greenhouse-gas accumulation ensures that modern deserts do not merely expand; they superheat (கனல்மேல் வேனில் நண்பகல் கொதித்திட). As moisture and seasonal late-winter dew separate from arid regions (புனலறப் பருவப் பின்பனி பிரிந்திடும்), day-and-night thermal relief disappears (மழையொடு குளிர்நிலை மறைந்திடின்), turning drylands into lethal heat domes where temperatures climb past historical extremes (தழலெழத் தணிவறச் சுடுமணல் தகிக்குமே). Halting land degradation in hills, forests, and farms while slashing global emissions is the only way to keep climate separation from locking the planet into runaway heat.",
+    quoteTamil:
+      "குன்றும் காடும் நன்செயும் திரிய வன்சுரம் விரைந்து விரியும்; கனல்மேல் வேனில் கொதித்து மழையொடு குளிர்நிலை மறைந்தால், தணிவறச் சுடுமணல் மேலும் தகிக்கும்.",
+    quoteEng:
+      "When hills, forests, and fertile plains lose their living balance, desert spreads rapidly—and as heat piles upon heat until dew and cooling vanish, scorching sands blaze hotter than ever.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'தகிக்குமே' (Egara Eeru — evoking superheated desert sands blazing hotter without relief; 100% distinct from all 34 prior endings P-01 through P-34)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: குன்றும் (தேமா) | காடும் (தேமா) | நன்செயும் (கூவிளம்) | திரிய (புளிமா)",
+          "L2: வன்சுரம் (கூவிளம்) | வளமற (கருவிளம்) | விரைவுற (கருவிளம்) | விரிந்திடும் (கருவிளம்)",
+          "L3: கனல்மேல் (புளிமா) | வேனில் (தேமா) | நண்பகல் (கூவிளம்) | கொதித்திட (கருவிளம்)",
+          "L4: புனலறப் (கருவிளம்) | பருவப் (புளிமா) | பின்பனி (கூவிளம்) | பிரிந்திடும் (கருவிளம்)",
+          "L5: மழையொடு (கருவிளம்) | குளிர்நிலை (கருவிளம்) | மறைந்திடின் (கருவிளம்)",
+          "L6: தழலெழத் (கருவிளம்) | தணிவறச் (கருவிளம்) | சுடுமணல் (கருவிளம்) | தகிக்குமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: குன்றும் / வன்சுரம் | L3-L4: கனல்மேல் / புனலறப் | L5-L6: மழையொடு / தழலெழத் (Varukka Edugai)",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: குன்றும்/காடும் | L2: வன்சுரம்/வளமற/விரைவுற/விரிந்திடும் (quadruple) | L3: கனல்மேல்/கொதித்திட | L4: புனலறப்/பருவப்/பின்பனி/பிரிந்திடும் (quadruple) | L5: மழையொடு/மறைந்திடின் | L6: தழலெழத்/தணிவறச்/தகிக்குமே (triple)",
+        status: "PASS (All 6 lines)"
+      },
+      muthalPorulVerification: {
+        label: "Muthal Porul Verification",
+        land: "வன்சுரம், சுடுமணல் born from குன்றும் காடும் நன்செயும் (Harsh Expanding Desert & Scorching Sands)",
+        season: "வேனில், பருவப் பின்பனி (Early & Peak Summer and Late-Winter Dew)",
+        time: "நண்பகல் (Midday / High Noon)",
+        behavioralPirithal:
+          "Expresses ecological separation & climate superheating purely through concrete action (குன்றும் காடும் நன்செயும் திரிய, வன்சுரம் விரைவுற விரிந்திடும், பருவப் பின்பனி பிரிந்திடும், சுடுமணல் தகிக்குமே)",
+        karupporulExclusion:
+          "Palai's Karupporul elements (இலுப்பை, ஓமை, பாலை tree, குரவம், பாதிரி, மராஅம், சுனை, கிணறு, செந்நாய், களிறு, கழுகு, பருந்து, புறா, எயினர், மறவர்) cleanly reserved for P-40",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* ==========================================================================
+     SECTION 4B — PIRITHAL × KARUPPORUL (P-36 TO P-40)
+     ========================================================================== */
+
+  /* --------------------------------------------------------------------------
+     POEM 36 — KURINJI (MOUNTAINS · KARUPPORUL · PIRITHAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE KARUPPORUL CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-36",
+      poemNumber: "பாடல் 36 (Poem 36)",
+      uripporul:
+        "பிரிதல் (Separation: Collapse of Living Elements, Climate Shifts & Fading Greenery)",
+      porulType: "கருப்பொருள் (Natural & Cultural Elements)",
+      tinai: "குறிஞ்சி (Mountains)",
+      deity: "சேயோன் / முருகன் (Seyon / Murugan — Guardian of highland vitality & living mountain canopy)",
+      water: "அருவி நீர், சுனை நீர் — மலைச்சுனை (Mountain springs & headwater streams)",
+      trees:
+        "அகில், வேங்கை, சந்தனம், தேக்கு — தேக்கு, சந்தனம், மலர்வனம் (Teak, Sandalwood, Eaglewood, Kino & Flowering Hill-Forest)",
+      flowers: "குறிஞ்சி, காந்தள் (12-Year Kurinji, Glory Lily)",
+      fauna:
+        "புலி, யானை, கரடி, சிங்கம் — மதகரி (Tusked Bull Elephant, Tiger, Bear, Lion)",
+      birds: "மயில், கிளி — மடமயில், இளங்கிளி (Graceful Peacock, Young Parrot)",
+      people: "குறவர், குறத்தியர், வெற்பன் — மாந்தர் (Humans & Hill Dwellers)",
+      food: "தினை, மலைநெல், தேன் — தினை (Foxtail Millet, Hill Paddy, Wild Honey)",
+      stamp:
+        "P-36 · பிரிதல் (Separation: Collapse of Living Elements, Climate Shifts & Fading Greenery) · கருப்பொருள் (Natural & Cultural Elements) · குறிஞ்சி (Mountains)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-36",
+    number: "36",
+    poemNumberLabel: "பாடல் 36 (Poem 36)",
+    tinaiKey: "kurinji",
+    tinaiTamil: "குறிஞ்சி",
+    tinaiEng: "Kurinji — Mountains",
+    tinaiFull: "குறிஞ்சி (Mountains)",
+    uripporul:
+      "பிரிதல் (Separation: Collapse of Living Elements, Climate Shifts & Fading Greenery)",
+    porul: "கருப்பொருள் (Natural & Cultural Elements)",
+    stamp:
+      "P-36 · பிரிதல் (Separation: Collapse of Living Elements, Climate Shifts & Fading Greenery) · கருப்பொருள் (Natural & Cultural Elements) · குறிஞ்சி (Mountains)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p36.jpg",
+    imageCaption:
+      "கருப்பொருள் · நீர்: மலைச்சுனை · மரம் & பூ: தேக்கு, சந்தனம், மலர்வனம், காந்தள், குறிஞ்சி · விலங்கு & பறவை: மதகரி, மடமயில், இளங்கிளி · மக்கள் & உணவு: மாந்தர், தினை",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "மாந்தர் தேக்கு சந்தனம் முறிக்க",
+      "காந்தளும் குறிஞ்சியும் கனலுறக் குலைந்திடும்",
+      "மடமயில் மதகரி மலர்வனம் பிரிந்திட",
+      "இடமற இளங்கிளி இனம்கெட விலகிடும்",
+      "மலைச்சுனை தினையொடு மடிந்திடின்",
+      "நிலைகெட நிறமறப் பசுமை மங்குமே."
+    ],
+    transliteration: [
+      "Māndhar thēkku sandhaṉam muṟikka",
+      "Kāndhaḷum kuṟiñjiyum kaṉaluṟak kulaindhiḍum",
+      "Maḍamayil madhagari malarvaṉam pirindhiḍa",
+      "Iḍamaṟa iḷaṅkiḷi iṉamkeḍa vilagiḍum",
+      "Malaiscuṉai thiṉaiyoḍu maḍindhiḍiṉ",
+      "Nilaikeḍa niṟamaṟap pasumai maṅgumē."
+    ],
+    glossary: [
+      {
+        word: "மாந்தர் தேக்கு சந்தனம் முறிக்க",
+        meaning: "மனிதர்கள் குறிஞ்சி மலையின் தேக்கு, சந்தனம், வேங்கை, அகில் முதலிய மரங்களை வெட்டி முறித்துச் சாய்க்க (As Humans Snap and Fell Highland Teak & Sandalwood Trees)"
+      },
+      {
+        word: "கனலுறக் குலைந்திடும்",
+        meaning: "காலநிலை வெப்பம் தகிக்கக் காந்தளும் குறிஞ்சிப் பூக்களும் சீர்குலைந்து அழியும் (Collapse Under Intensifying Climate Heat)"
+      },
+      {
+        word: "மடமயில் மதகரி",
+        meaning: "குறிஞ்சி மலைக்காட்டின் அழகிய மயில்களும் வலிமை மிக்க யானைகளும் (Graceful Mountain Peacocks & Mighty Tusked Elephants)"
+      },
+      {
+        word: "மலர்வனம் பிரிந்திட",
+        meaning: "தம் வாழ்விடமாகிய பூஞ்சோலை மலைக்காட்டை விட்டுப் பிரிந்து செல்ல (Separating From Their Flowering Mountain Forest)"
+      },
+      {
+        word: "இடமற இளங்கிளி இனம்கெட விலகிடும்",
+        meaning: "புகலிடம் அற்று இளங்கிளிகள் தம் கூட்டம் சிதைந்து மலைப்பகுதியை விட்டு விலகிப் போகும் (Stripped of Habitat, Young Parrots Pull Away as Their Flocks Dwindle)"
+      },
+      {
+        word: "மலைச்சுனை தினையொடு மடிந்திடின்",
+        meaning: "மலைச்சுனை நீரும் மலைச்சரிவுத் தினைப் பயிரும் ஒன்றாக வற்றி மடிந்துபோனால் (If Mountain Springs Perish Alongside Hillside Millet)"
+      },
+      {
+        word: "நிலைகெட நிறமறப் பசுமை மங்குமே",
+        meaning: "உயிர்ச்சூழல் சமநிலை சிதைந்து, பச்சை நிறம் முற்றிலும் அற்று, குறிஞ்சியின் பசுமை மங்கி அழியும் (Ecological Stability Collapsing, Stripped of Living Hue, Kurinji's Greenery Fades Away)"
+      }
+    ],
+    tamilExplanation:
+      "மனிதர்கள் தம் பேராசைக்காகக் குறிஞ்சி மலையின் அரணாக நிற்கும் தேக்கு, சந்தனம், வேங்கை, அகில் முதலிய பழமரங்களை வெட்டி முறித்துச் சாய்க்கும்போது (மாந்தர் தேக்கு சந்தனம் முறிக்க), நிழலும் நீர்ப்பிடிப்பும் சிதைந்து காலநிலை வெப்பம் கனலுமாறு மாறி (கனலுற), குறிஞ்சியின் அடையாளங்களான காந்தள் மலர்களும் பன்னீராண்டுக் குறிஞ்சிப் பூக்களும் நிலைகுலைந்து அழிகின்றன (காந்தளும் குறிஞ்சியும் குலைந்திடும்). மரமலர்ச் சூழல் சிதைந்ததால், மலைக்காட்டில் உலவிய மடமயில்களும் வலிமை மிக்க மதகரி யானைகளும், புலி, கரடி முதலிய விலங்குகளும் தம் மலர்வனத்தை விட்டுப் பிரிந்து செல்கின்றன (மடமயில் மதகரி மலர்வனம் பிரிந்திட). வாழ்வதற்குரிய இடமும் உணவும் அற்றுப்போனதால் (இடமற), குறிஞ்சியின் இளங்கிளிகளும் வண்டினங்களும் தம் இனம் சிதைந்து குறைய மலைப்பகுதியை விட்டுத் தொலைவு விலகிப் போகின்றன (இளங்கிளி இனம்கெட விலகிடும்). இவ்வாறு மலைச்சுனைகளும் அருவிநீரும் குறவர் விளைவிக்கும் தினைப்புனமும் மலைநெல்லும் ஒன்றாக வற்றி மடிந்துபோனால் (மலைச்சுனை தினையொடு மடிந்திடின்), குறிஞ்சி மலையின் உயிர்ச்சூழல் சமநிலை முற்றிலும் கெட்டு (நிலைகெட), தழைத்த பச்சை நிறமும் உயிர்ப்பும் அற்று (நிறமற), மலைகளைப் போர்த்திய பசுமையே மங்கிப் பிரிந்து மறைந்துவிடும் (பசுமை மங்குமே).",
+    englishExplanation:
+      "When humans snap and fell Kurinji's anchoring teak (Thekku), sandalwood (Sandhanam), kino, and eaglewood trees (Maandhar Murikka), local climate heat intensifies (Kanalura)—and iconic glory lilies (Kaanthalum) alongside twelve-year Kurinji blooms (Kurinjiyum) unravel and collapse (Kulaindhidum). As graceful peacocks (Madamayil), mighty tusked elephants (Madhagari), tigers, and bears separate from the fractured flowering hill-forest (Malarvanam Pirindhida), young parrots (Ilangkili)—stripped of habitat (Idamara) and shrinking in flock numbers (Inamkeda)—pull away from the highlands (Vilagidum). If mountain springs (Malaisunai) and waterfalls perish alongside hillside foxtail millet (Thinaiyodu Madindhidin), ecological stability breaks down (Nilaikeda)—and stripped of its vibrant living hue (Niramara), the greenery of Kurinji fades away (Pasumai Mangume).",
+    greenThinking:
+      "A mountain's greenery is not paint on rock—it is a fragile, living alliance among trees, flowers, springs, birds, mammals, and people. When human-induced logging, hill-clearing, commercial plantations, and warming emissions break native timber and canopy trees (மாந்தர் தேக்கு சந்தனம் முறிக்க), highland microclimates heat up rapidly (கனலுற), disrupting the precise thermal and moisture cues that trigger Kaanthal and twelve-year Neelakurinji flowering cycles (காந்தளும் குறிஞ்சியும் குலைந்திடும்). Once canopy cover and native flora fracture, the chain of ecological Pirithal (Separation) cascades across every Karupporul layer: elephants, peacocks, tigers, and bears lose shelter and separate from hill forests (மடமயில் மதகரி மலர்வனம் பிரிந்திட), endemic hill birds like parrots shrink in population and abandon degraded ranges (இடமற இளங்கிளி இனம்கெட விலகிடும்), and headwater springs collapse alongside traditional hill crops (மலைச்சுனை தினையொடு மடிந்திடின்). Without those living elements holding moisture and cycling nutrients together, Kurinji loses its ecological balance and its lush green mantle steadily fades into bare, warming slopes (நிலைகெட நிறமறப் பசுமை மங்குமே).",
+    quoteTamil:
+      "மாந்தர் தேக்கும் சந்தனமும் முறிக்கக் காந்தளும் குறிஞ்சியும் கனலுறக் குலையும்; மயிலொடு களிறும் கிளியும் பிரிந்து மலைச்சுனையும் தினையும் மடிந்தால், குறிஞ்சியின் பசுமையே மங்கும்.",
+    quoteEng:
+      "Fell highland teak and sandalwood, and warming heat collapses native blooms while peacocks, elephants, and parrots depart—let mountain springs and millet perish, and Kurinji's greenery fades away.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'மங்குமே' (Egara Eeru — directly capturing Kurinji's lush greenery fading away; 100% distinct from all 35 prior endings P-01 through P-35)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: மாந்தர் (தேமா) | தேக்கு (தேமா) | சந்தனம் (கூவிளம்) | முறிக்க (புளிமா)",
+          "L2: காந்தளும் (கூவிளம்) | குறிஞ்சியும் (கருவிளம்) | கனலுறக் (கருவிளம்) | குலைந்திடும் (கருவிளம்)",
+          "L3: மடமயில் (கருவிளம்) | மதகரி (கருவிளம்) | மலர்வனம் (கருவிளம்) | பிரிந்திட (கருவிளம்)",
+          "L4: இடமற (கருவிளம்) | இளங்கிளி (கருவிளம்) | இனம்கெட (கருவிளம்) | விலகிடும் (கருவிளம்)",
+          "L5: மலைச்சுனை (கருவிளம்) | தினையொடு (கருவிளம்) | மடிந்திடின் (கருவிளம்)",
+          "L6: நிலைகெட (கருவிளம்) | நிறமறப் (கருவிளம்) | பசுமை (புளிமா) | மங்குமே (கூவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: மாந்தர் / காந்தளும் | L3-L4: மடமயில் / இடமற | L5-L6: மலைச்சுனை / நிலைகெட",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: மாந்தர்/முறிக்க | L2: காந்தளும்/குறிஞ்சியும்/கனலுறக்/குலைந்திடும் (quadruple) | L3: மடமயில்/மதகரி/மலர்வனம் (triple) | L4: இடமற/இளங்கிளி/இனம்கெட (triple) | L5: மலைச்சுனை/மடிந்திடின் | L6: நிலைகெட/நிறமறப்",
+        status: "PASS (All 6 lines)"
+      },
+      karupporulVerification: {
+        label: "Karupporul Verification",
+        waterAndFlora: "மலைச்சுனை, தேக்கு, சந்தனம், மலர்வனம், காந்தள், குறிஞ்சி",
+        faunaAndBirds: "மடமயில், மதகரி, இளங்கிளி",
+        peopleAndFood: "மாந்தர், தினை",
+        behavioralPirithal:
+          "Expresses collapse of natural elements & fading greenery purely through concrete action (தேக்கு சந்தனம் முறிக்க, கனலுறக் குலைந்திடும், மலர்வனம் பிரிந்திட, இளங்கிளி விலகிடும், பசுமை மங்குமே)",
+        muthalPorulExclusion:
+          "Kurinji's space/time markers (யாமம், கூதிர், முன்பனி) cleanly reserved for P-01, P-11, P-21 & P-31",
+        status: "PASS"
+      }
+    }
+  },
+
+
+/* --------------------------------------------------------------------------
+     POEM 37 — MULLAI (FORESTS & PASTORAL LANDS · KARUPPORUL · PIRITHAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE KARUPPORUL CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-37",
+      poemNumber: "பாடல் 37 (Poem 37)",
+      uripporul:
+        "பிரிதல் (Separation: Collapse of Woodland Elements, Habitat Drift & Pastoral Dispersion)",
+      porulType: "கருப்பொருள் (Natural & Cultural Elements)",
+      tinai: "முல்லை (Forests & Pastoral Lands)",
+      deity: "மாயோன் / திருமால் (Maayon / Thirumal — Guardian of woodland life & pastoral continuity)",
+      water: "காட்டாறு — கான்புனல் (Jungle streams & woodland rivulets)",
+      trees: "காயா, கொன்றை, குருந்தம் (Ironwood, Golden Shower, Wild Lime)",
+      flowers: "தோன்றி, முல்லை, பிடவம் (Crimson Lily, Wild Jasmine, Pidavam)",
+      fauna:
+        "மான், முயல், புலி, ஆனிரை — மான்மயில், பல்லுயிர் (Deer, Hare, Tiger, Cattle Herds & Woodland Biodiversity)",
+      birds: "மயில், காட்டுக்கோழி — மான்மயில் (Peacock, Jungle Fowl)",
+      people: "ஆயர், ஆய்ச்சியர், இடையர் — தொழுவும், பாடியும் (Pastoral Cattle-Folds & Woodland Hamlets)",
+      food: "வரகு, சாமை, பால் — புல்வெளி (Grazing Pastures, Kodo Millet, Little Millet, Pure Milk)",
+      stamp:
+        "P-37 · பிரிதல் (Separation: Collapse of Woodland Elements, Habitat Drift & Pastoral Dispersion) · கருப்பொருள் (Natural & Cultural Elements) · முல்லை (Forests & Pastoral Lands)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-37",
+    number: "37",
+    poemNumberLabel: "பாடல் 37 (Poem 37)",
+    tinaiKey: "mullai",
+    tinaiTamil: "முல்லை",
+    tinaiEng: "Mullai — Forests & Pastoral Lands",
+    tinaiFull: "முல்லை (Forests & Pastoral Lands)",
+    uripporul:
+      "பிரிதல் (Separation: Collapse of Woodland Elements, Habitat Drift & Pastoral Dispersion)",
+    porul: "கருப்பொருள் (Natural & Cultural Elements)",
+    stamp:
+      "P-37 · பிரிதல் (Separation: Collapse of Woodland Elements, Habitat Drift & Pastoral Dispersion) · கருப்பொருள் (Natural & Cultural Elements) · முல்லை (Forests & Pastoral Lands)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p37.jpg",
+    imageCaption:
+      "கருப்பொருள் · நீர்: கான்புனல் · மரம் & பூ: காயா, கொன்றை, குருந்தம், தோன்றி, முல்லை · விலங்கு & பறவை: மான்மயில், பல்லுயிர் · மக்கள் & உணவு: புல்வெளி, தொழுவும், பாடியும்",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "காயா கொன்றை கோடரி சரிக்க",
+      "ஓயா வெம்வளி குருந்தமும் உலரும்",
+      "தோன்றி முல்லை தீயவே உதிர",
+      "கான்புனல் குறைய மான்மயில் ஒதுங்கும்",
+      "புல்வெளி பசுமை நீங்கின்",
+      "பல்லுயிர் தொழுவும் பாடியும் கலையுமே."
+    ],
+    transliteration: [
+      "Kāyā koṉṟai kōḍari sarikka",
+      "Ōyā vemvaḷi kurundhamum ularum",
+      "Thōṉṟi mullai thīyavē udhira",
+      "Kāṉpuṉal kuṟaiya māṉmayil odhuṅgum",
+      "Pulveḷi pasumai nīṅgiṉ",
+      "Palluyir thozhuvum pāḍiyum kalaiyumē."
+    ],
+    glossary: [
+      {
+        word: "காயா கொன்றை கோடரி சரிக்க",
+        meaning: "முல்லைக் காட்டின் காயா மற்றும் கொன்றை மரங்களைக் கோடரிகள் வெட்டிச் சாய்க்க (As Axes Fell Mullai's Ironwood & Golden Shower Trees)"
+      },
+      {
+        word: "ஓயா வெம்வளி",
+        meaning: "கரிம வெப்பத்தால் ஓயாமல் வீசும் அனல்காற்று (Ceaseless Carbon-Heated Scorching Air)"
+      },
+      {
+        word: "குருந்தமும் உலரும்",
+        meaning: "வறட்சி தாங்கும் காட்டு எலுமிச்சை மரமும் ஈரமிழந்து உலர்ந்து போகும் (Even Hardy Wild-Lime Groves Wither Dry)"
+      },
+      {
+        word: "தோன்றி முல்லை தீயவே உதிர",
+        meaning: "தோன்றி மலர்களும் முல்லைக் கொடிகளும் வெப்பத்தில் கருகித் தீய்ந்து உதிர (As Crimson Lilies & Wild Jasmine Scorch and Shed Away)"
+      },
+      {
+        word: "கான்புனல் குறைய",
+        meaning: "காட்டாற்று நீரோடை சுருங்கி வற்றிட (As the Jungle Stream Dwindles)"
+      },
+      {
+        word: "மான்மயில் ஒதுங்கும்",
+        meaning: "காட்டு மான்களும் மயில்களும் வாழ்விடத்தை விட்டு விலகி ஒதுங்கும் (Deer and Peacocks Withdraw and Retreat Away)"
+      },
+      {
+        word: "புல்வெளி பசுமை நீங்கின்",
+        meaning: "மேய்ச்சல் புல்வெளிகளின் பசுமை நிலத்தை விட்டு நீங்கிப் பிரிந்தால் (If Greenery Departs From the Grazing Pastures)"
+      },
+      {
+        word: "தொழுவும் பாடியும் கலையுமே",
+        meaning: "பல்லுயிர் வாழ்வோடு ஆயர் தொழுவங்களும் முல்லைப் பாடி ஊர்களும் சிதறிக் கலைந்து போகும் (Biodiversity, Cattle-Folds & Pastoral Hamlets Scatter and Disperse Apart)"
+      }
+    ],
+    tamilExplanation:
+      "முல்லைக் காட்டின் உயிர் அரணாக நிற்கும் காயா மற்றும் கொன்றை மரங்களைக் கோடரிகள் தொடர்ந்து வெட்டிச் சாய்க்கும்போது (காயா கொன்றை கோடரி சரிக்க), காடழிப்பாலும் கரிம உமிழ்வாலும் ஓயாமல் வீசும் வெப்ப அனல்காற்றில் (ஓயா வெம்வளி) குருந்த மரங்களும் ஈரமிழந்து உலர்ந்து போகின்றன (குருந்தமும் உலரும்). இதனால் முல்லைக்குப் பொலிவும் மணமும் தரும் தோன்றி மலர்களும் முல்லைப் பூக்களும் பிடவமும் வெப்பத்தால் தீய்ந்து வாடி உதிர (தோன்றி முல்லை தீயவே உதிர), நிழலிழந்த காட்டாறான கான்புனல் நீர் சுருங்கி வற்ற (கான்புனல் குறைய), அக்காட்டை நம்பி வாழ்ந்த மான்களும் மயில்களும் முயல்களும் காட்டுக்கோழிகளும் வாழ்வாதாரமின்றித் தம் வாழிடத்தை விட்டு ஒதுங்கி விலகுகின்றன (மான்மயில் ஒதுங்கும்). இவ்வாறு ஆனிரை மேயும் புல்வெளிகளிலிருந்து பசுமை முற்றிலும் நீங்கிப் பிரிந்துபோனால் (புல்வெளி பசுமை நீங்கின்), முல்லைக் காட்டின் பல்லுயிர்ப் பிணைப்போடு ஆயர்-இடையர் வளர்க்கும் ஆனிரைத் தொழுவங்களும் வரகு, சாமை, பால்வளம் தரும் பாடி ஊர்களும் தம் ஒற்றுமை சிதைந்து கலைந்துவிடும் (பல்லுயிர் தொழுவும் பாடியும் கலையுமே).",
+    englishExplanation:
+      "When logging axes topple Mullai's ironwood (Kaayaa) and golden shower (Kondrai) trees (Kodari Sarikka), ceaseless scorching air (Oyaa Vemvali) withers even hardy wild-lime groves dry (Kurundhamum Ularum). As crimson lilies (Thondri) and wild jasmine (Mullai) scorch and drop their blooms (Theeyave Udhira), and woodland streams dwindle (Kaanpunal Kuraiya), deer and peacocks (Maanmayil) withdraw and retreat from their shrinking refuge (Odhungum). If green cover departs from the grazing pastures (Pulveli Pasumai Neengin), woodland biodiversity (Palluyir), cattle-folds (Thozhuvum), and entire pastoral hamlets (Paadiyum) break apart and disperse (Kalaiyume).",
+    greenThinking:
+      "Woodland and pastoral ecosystems (Mullai) hold together like a braided rope—trees, wildflowers, jungle streams, herbivores, birds, grazing meadows, and pastoral communities all anchoring one another. When deforestation, habitat clearing, and rising greenhouse heat cut the first strands (காயா கொன்றை கோடரி சரிக்க / ஓயா வெம்வளி குருந்தமும் உலரும்), ecological Pirithal (Separation) spreads across every living element. Scorched native flowers drop without setting seed or feeding pollinators (தோன்றி முல்லை தீயவே உதிர); shrinking jungle streams push deer, hares, and peacocks out of degraded corridors (கான்புனல் குறைய மான்மயில் ஒதுங்கும்); and once green cover detaches from open grazing pastures (புல்வெளி பசுமை நீங்கின்), the collapse hits human heritage directly—forcing pastoral cattle-folds and entire traditional hamlets to scatter in rural displacement (பல்லுயிர் தொழுவும் பாடியும் கலையுமே). Protecting native woodland trees, keeping forest streams flowing, and defending pastoral grasslands from conversion and heat stress keeps both wildlife and rural communities rooted together.",
+    quoteTamil:
+      "காயாவும் கொன்றையும் கோடரி சரிக்க ஓயா வெம்வளியில் குருந்தமும் முல்லையும் உதிரும்; புல்வெளி பசுமை நீங்கினால் பல்லுயிரொடு தொழுவும் பாடியும் கலையும்.",
+    quoteEng:
+      "Fell ironwood and golden shower beneath ceaseless heat, and wild jasmine drops while streams shrink and deer retreat—once greenery leaves the pastures, biodiversity, cattle-folds, and pastoral hamlets disperse.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'கலையுமே' (Egara Eeru — evoking wildlife, herds, and pastoral communities dispersing apart; 100% distinct from all 36 prior endings P-01 through P-36)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: காயா (தேமா) | கொன்றை (தேமா) | கோடரி (கூவிளம்) | சரிக்க (புளிமா)",
+          "L2: ஓயா (தேமா) | வெம்வளி (கூவிளம்) | குருந்தமும் (கருவிளம்) | உலரும் (புளிமா)",
+          "L3: தோன்றி (தேமா) | முல்லை (தேமா) | தீயவே (கூவிளம்) | உதிர (புளிமா)",
+          "L4: கான்புனல் (கூவிளம்) | குறைய (புளிமா) | மான்மயில் (கூவிளம்) | ஒதுங்கும் (புளிமா)",
+          "L5: புல்வெளி (கூவிளம்) | பசுமை (புளிமா) | நீங்கின் (தேமா)",
+          "L6: பல்லுயிர் (கூவிளம்) | தொழுவும் (புளிமா) | பாடியும் (கூவிளம்) | கலையுமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: காயா / ஓயா | L3-L4: தோன்றி / கான்புனல் | L5-L6: புல்வெளி / பல்லுயிர்",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: காயா/கொன்றை/கோடரி (triple) | L2: ஓயா/உலரும் | L3: தோன்றி/தீயவே | L4: கான்புனல்/குறைய | L5: புல்வெளி/பசுமை | L6: பல்லுயிர்/பாடியும்",
+        status: "PASS (All 6 lines)"
+      },
+      karupporulVerification: {
+        label: "Karupporul Verification",
+        waterAndFlora: "கான்புனல், காயா, கொன்றை, குருந்தம், தோன்றி, முல்லை",
+        faunaAndBirds: "மான்மயில், பல்லுயிர்",
+        peopleAndFood: "புல்வெளி, தொழுவும், பாடியும்",
+        behavioralPirithal:
+          "Expresses collapse of woodland elements & pastoral dispersion purely through concrete action (கோடரி சரிக்க, குருந்தமும் உலரும், தீயவே உதிர, மான்மயில் ஒதுங்கும், புல்வெளி பசுமை நீங்கின், தொழுவும் பாடியும் கலையுமே)",
+        muthalPorulExclusion:
+          "Mullai's space/time markers (கார் காலம், கார்முகில், மாலை, செம்புலம், புரவெலாம்) cleanly reserved for P-02, P-12, P-22 & P-32",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 38 — MARUTHAM (FERTILE AGRICULTURAL PLAINS · KARUPPORUL · PIRITHAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE KARUPPORUL CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-38",
+      poemNumber: "பாடல் 38 (Poem 38)",
+      uripporul:
+        "பிரிதல் (Separation: Collapse of Agrarian Elements, Wetland Flight & Farmer Displacement)",
+      porulType: "கருப்பொருள் (Natural & Cultural Elements)",
+      tinai: "மருதம் (Fertile Agricultural Plains)",
+      deity: "வேந்தன் / இந்திரன் (Venthan / Indiran — Guardian of rains, irrigation harmony & agrarian life)",
+      water: "ஆறு, பொய்கை, ஏரி, மடை — நதியினில், ஏரி, மடையற (Rivers, irrigation lakes/tanks & field sluices)",
+      trees: "வஞ்சி, காஞ்சி, மருதம் (Willow, River Portia, Arjuna)",
+      flowers: "குவளை, தாமரை (Blue Water Lily, Lotus)",
+      fauna: "எருமை, நீர்நாய் (Water Buffalo, River Otter)",
+      birds: "அன்னம், நாரை, நீர்க்கோழி (Swan, Stork, Waterfowl)",
+      people: "உழவர், உழத்தியர் — உழவரும் (Farmers)",
+      food:
+        "கரும்பு, செந்நெல், வெண்ணெல் — கரும்பும், செந்நெல், பயிர்வளம் (Sugarcane, Native Red Paddy & Crop Abundance)",
+      stamp:
+        "P-38 · பிரிதல் (Separation: Collapse of Agrarian Elements, Wetland Flight & Farmer Displacement) · கருப்பொருள் (Natural & Cultural Elements) · மருதம் (Fertile Agricultural Plains)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-38",
+    number: "38",
+    poemNumberLabel: "பாடல் 38 (Poem 38)",
+    tinaiKey: "marutham",
+    tinaiTamil: "மருதம்",
+    tinaiEng: "Marutham — Fertile Agricultural Plains",
+    tinaiFull: "மருதம் (Fertile Agricultural Plains)",
+    uripporul:
+      "பிரிதல் (Separation: Collapse of Agrarian Elements, Wetland Flight & Farmer Displacement)",
+    porul: "கருப்பொருள் (Natural & Cultural Elements)",
+    stamp:
+      "P-38 · பிரிதல் (Separation: Collapse of Agrarian Elements, Wetland Flight & Farmer Displacement) · கருப்பொருள் (Natural & Cultural Elements) · மருதம் (Fertile Agricultural Plains)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p38.jpg",
+    imageCaption:
+      "கருப்பொருள் · நீர்: நதியினில், ஏரி, மடையற · மரம் & பூ: வஞ்சி, காஞ்சி, குவளை · விலங்கு & பறவை: எருமை, அன்னம் · மக்கள் & உணவு: உழவரும், கரும்பும், செந்நெல், பயிர்வளம்",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "வஞ்சி காஞ்சி வேரற விலக்க",
+      "நஞ்சுற நதியினில் குவளை நீங்கிடும்",
+      "கரும்பும் செந்நெல் ஈரறக் கருகிட",
+      "எருமை ஏரி அன்னமும் ஒதுங்கிடும்",
+      "பயிர்வளம் மடையறப் பிரிந்திடின்",
+      "உயிரற உழவரும் உறைநிலம் துறப்பரே."
+    ],
+    transliteration: [
+      "Vañji kāñji vēraṟa vilakka",
+      "Nañjuṟa nadhiyiṉil kuvaḷai nīṅgiḍum",
+      "Karumpum sennel īraṟak karugiḍa",
+      "Erumai ēri aṉṉamum odhuṅgiḍum",
+      "Payirvaḷam maḍaiyaṟap pirindhiḍiṉ",
+      "Uyiraṟa uzhavarum uṟainilam thuṟapparē."
+    ],
+    glossary: [
+      {
+        word: "வஞ்சி காஞ்சி வேரற விலக்க",
+        meaning: "ஆற்றங்கரை அரணான வஞ்சி மற்றும் காஞ்சி மரங்களை வேரோடு பிடுங்கி அகற்ற (Clearing Riverside Vanchi & Kanchi Trees Down to Their Roots)"
+      },
+      {
+        word: "நஞ்சுற நதியினில் குவளை நீங்கிடும்",
+        meaning: "வேதி-தொழிற்சாலைக் கழிவுகளால் நதிநீர் நஞ்சாக, குவளை மலர்களும் தாமரையும் நீரை விட்டு நீங்கி மறையும் (As River Water Turns Poisoned, Blue Water Lilies Vanish From the Stream)"
+      },
+      {
+        word: "கரும்பும் செந்நெல் ஈரறக் கருகிட",
+        meaning: "மண்ணின் ஈரப்பதம் வற்றக் கரும்புத் தோட்டங்களும் மரபுச் செந்நெல் பயிர்களும் கருகி வாட (As Sugarcane & Native Red Paddy Scorch Dry, Stripped of Moisture)"
+      },
+      {
+        word: "எருமை ஏரி அன்னமும் ஒதுங்கிடும்",
+        meaning: "மருதத்தின் எருமைகளும் ஏரி வாழ் அன்னப் பறவைகளும் நீர்நிலைகளை விட்டு விலகி ஒதுங்கும் (Water Buffaloes & Lake-Dwelling Swans Withdraw and Retreat Away)"
+      },
+      {
+        word: "பயிர்வளம் மடையறப் பிரிந்திடின்",
+        meaning: "பாசன மடைகள் வற்றிப் பயிர்விளைச்சல் வளம் நிலத்தை விட்டுப் பிரிந்து போனால் (If Crop Abundance Detaches as Irrigation Sluices Run Dry)"
+      },
+      {
+        word: "உயிரற உழவரும் உறைநிலம் துறப்பரே",
+        meaning: "மண்ணின் உயிர்ச்சத்து அற்றுப்போக, உழவர்களே தம் மூதாதையர் உறைநிலத்தை விட்டுத் துறந்து இடம்பெயர்வார்கள் (Stripped of Living Soil Vitality, Farmers Themselves Forsake Their Ancestral Homeland)"
+      }
+    ],
+    tamilExplanation:
+      "ஆற்றங்கரைகளையும் பாசனக் கரைகளையும் காத்துவந்த வஞ்சி, காஞ்சி, மருதம் முதலிய மரங்களை மனித ஆக்கிரமிப்புகள் வேரோடு பிடுங்கி விலக்கும்போது (வஞ்சி காஞ்சி வேரற விலக்க), தொழிற்சாலைக் கழிவுகளும் அளவற்ற வேதி நஞ்சுகளும் கலந்து நதிநீர் நஞ்சுற்றுப் போவதால், அந்நதியிலும் பொய்கையிலும் மலர்ந்த குவளை மற்றும் தாமரை மலர்கள் நீரை விட்டு நீங்கி மறைகின்றன (நஞ்சுற நதியினில் குவளை நீங்கிடும்). பருவமழை மாற்றமும் நீர்ப்பற்றாக்குறையும் சேர்ந்து நிலத்தின் ஈரப்பசையை வற்றச்செய்ய, மருதத்தின் அடையாளங்களான கரும்பும் மரபுச் செந்நெல் பயிரும் கருகிப் போகின்றன (கரும்பும் செந்நெல் ஈரறக் கருகிட). நீர்நிலைகளும் தீவனமும் சுருங்கியதால், உழவுக்குத் துணைநின்ற எருமைகளும் ஏரிகளில் உலவிய அன்னம், நாரை முதலிய நீர்ப்பறவைகளும் வாழ்விடமிழந்து ஒதுங்கி விலகுகின்றன (எருமை ஏரி அன்னமும் ஒதுங்கிடும்). இவ்வாறு ஏரி-ஆற்றுப் பாசன மடைகள் வற்றிப் பயிர்வளம் நிலத்தை விட்டுப் பிரிந்துபோனால் (பயிர்வளம் மடையறப் பிரிந்திடின்), மண்ணின் உயிர்த்தன்மையும் ஊட்டச்சத்தும் முற்றிலும் அற்றுப்போய் (உயிரற), தலைமுறை தலைமுறையாக அம்மண்ணை நம்பி வாழ்ந்த உழவர்களே வாழ வழியின்றித் தம் உறைநிலத்தைத் துறந்து நகரங்களை நோக்கி இடம்பெயர நேரிடும் (உழவரும் உறைநிலம் துறப்பரே).",
+    englishExplanation:
+      "When encroachment clears riverside Vanchi and Kanchi trees down to their roots (Vanchi Kanchi Verara Vilakka), agrochemical runoff and effluents turn river water toxic (Nanjura Nadhiyinil)—and native blue water-lilies (Kuvalai) vanish from the streams (Neengidum). Stripped of soil moisture (Eerara), sugarcane groves (Karumpum) and heritage red paddy (Sennel) scorch dry (Karugida), driving water buffaloes (Erumai) and lake-dwelling swans (Eri Annamum) to withdraw from degraded wetlands (Odhungidum). If crop abundance separates from the fields as irrigation sluices run dry (Payirvalam Madaiyarap Pirindhidin), stripped of living soil vitality (Uyirara), farmers themselves are forced to forsake their ancestral homeland (Uzhavarum Urainilam Thurappare).",
+    greenThinking:
+      "In Marutham, ecological Pirithal (Separation) culminates in one of our era's deepest human tragedies: agrarian displacement and the abandonment of living farmland. Clearing riparian Vanchi and Kanchi trees destabilizes riverbanks and strips natural shade (வஞ்சி காஞ்சி வேரற விலக்க), while chemical fertilizers, pesticides, and industrial effluents poison rivers and wipe out aquatic bio-indicators like Kuvalai lilies (நஞ்சுற நதியினில் குவளை நீங்கிடும்). As monsoon shifts, over-extraction, and heat strip moisture from paddy soils, heritage crops like Sennel and sugarcane wither (கரும்பும் செந்நெல் ஈரறக் கருகிட), pushing wetland birds, swans, and domestic buffaloes away from shrinking village lakes (எருமை ஏரி அன்னமும் ஒதுங்கிடும்). Once irrigation sluices fail and soil loses its microbial life, the bond between farmer and field finally snaps (பயிர்வளம் மடையறப் பிரிந்திடின்)—leaving villages hollowed out as agrarian families migrate into urban margins (உயிரற உழவரும் உறைநிலம் துறப்பரே). Reviving village tanks, keeping rivers free of chemical waste, and rebuilding living organic soils are what keep farmers, crops, and wetlands united.",
+    quoteTamil:
+      "வஞ்சியும் காஞ்சியும் விலக்கி நதியை நஞ்சாக்கினால் குவளையும் கரும்பும் செந்நெல்லும் கருகும்; மடையறப் பயிர்வளம் பிரிந்தால் உயிரற உழவரும் உறைநிலம் துறப்பர்.",
+    quoteEng:
+      "Uproot riverside trees and poison the streams, and lilies vanish while sugarcane and red paddy scorch—once irrigation fails and soil loses life, farmers themselves forsake their ancestral land.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'துறப்பரே' (Egara Eeru — grammatically pure Uyartinai plural matching உழவரும், evoking farmers forsaking ancestral fields; 100% distinct from all 37 prior endings P-01 through P-37)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: வஞ்சி (தேமா) | காஞ்சி (தேமா) | வேரற (கூவிளம்) | விலக்க (புளிமா)",
+          "L2: நஞ்சுற (கூவிளம்) | நதியினில் (கருவிளம்) | குவளை (புளிமா) | நீங்கிடும் (கூவிளம்)",
+          "L3: கரும்பும் (புளிமா) | செந்நெல் (தேமா) | ஈரறக் (கூவிளம்) | கருகிட (கருவிளம்)",
+          "L4: எருமை (புளிமா) | ஏரி (தேமா) | அன்னமும் (கூவிளம்) | ஒதுங்கிடும் (கருவிளம்)",
+          "L5: பயிர்வளம் (கருவிளம்) | மடையறப் (கருவிளம்) | பிரிந்திடின் (கருவிளம்)",
+          "L6: உயிரற (கருவிளம்) | உழவரும் (கருவிளம்) | உறைநிலம் (கருவிளம்) | துறப்பரே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: வஞ்சி / நஞ்சுற (plus internal rhyme வஞ்சி காஞ்சி) | L3-L4: கரும்பும் / எருமை | L5-L6: பயிர்வளம் / உயிரற",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: வஞ்சி/வேரற/விலக்க (triple) | L2: நஞ்சுற/நதியினில்/நீங்கிடும் (triple) | L3: கரும்பும்/கருகிட | L4: எருமை/ஏரி | L5: பயிர்வளம்/பிரிந்திடின் | L6: உயிரற/உழவரும்/உறைநிலம் (triple)",
+        status: "PASS (All 6 lines)"
+      },
+      karupporulVerification: {
+        label: "Karupporul Verification",
+        waterAndFlora: "நதியினில், ஏரி, மடையற, வஞ்சி, காஞ்சி, குவளை",
+        faunaAndBirds: "எருமை, அன்னம்",
+        peopleAndFood: "உழவரும், கரும்பும், செந்நெல், பயிர்வளம்",
+        behavioralPirithal:
+          "Expresses agrarian collapse & farmer displacement purely through concrete action (வேரற விலக்க, குவளை நீங்கிடும், ஈரறக் கருகிட, அன்னமும் ஒதுங்கிடும், மடையறப் பிரிந்திடின், உறைநிலம் துறப்பரே)",
+        muthalPorulExclusion:
+          "Marutham's space/time markers (வைகறை, வண்டல், அறுவகைப் பருவமும், சமவெளி) cleanly reserved for P-03, P-13, P-23 & P-33",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 39 — NEITHAL (SEASHORE & COASTAL REGION · KARUPPORUL · PIRITHAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE KARUPPORUL CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-39",
+      poemNumber: "பாடல் 39 (Poem 39)",
+      uripporul:
+        "பிரிதல் (Separation: Loss of Cool Coastal Breeze, Superheated Winds & Mangrove Greenery Bleaching)",
+      porulType: "கருப்பொருள் (Natural & Cultural Elements)",
+      tinai: "நெய்தல் (Seashore & Coastal Region)",
+      deity: "வருணன் (Varunan — Guardian of sea winds, tides & coastal balance)",
+      water: "உவர்க்கழி, மணற்கிணறு — கழியினில் (Tidal backwater lagoons & coastal sand-wells)",
+      trees: "கண்டல், புன்னை, ஞாழல் (Mangrove, Laurelwood, Coastal Cassia)",
+      flowers: "தாழை, நெய்தல், முண்டகம் (Screwpine, Blue Water Lily, Mundagam)",
+      fauna: "சுறா, முதலை, நண்டு (Shark, Crocodile, Crab)",
+      birds: "குருகு, அன்றில், கடற்காகம் — குருகினம் (Coastal Waterbirds/Herons, Curlew, Seagull)",
+      people: "நுளையர், பரதவர், பரத்தியர் — நுளையரும் (Coastal Fisherfolk & Salt Makers)",
+      food: "மீன், உப்பு (Marine Fish & Salt-Pan Livelihoods)",
+      stamp:
+        "P-39 · பிரிதல் (Separation: Loss of Cool Coastal Breeze, Superheated Winds & Mangrove Greenery Bleaching) · கருப்பொருள் (Natural & Cultural Elements) · நெய்தல் (Seashore & Coastal Region)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-39",
+    number: "39",
+    poemNumberLabel: "பாடல் 39 (Poem 39)",
+    tinaiKey: "neithal",
+    tinaiTamil: "நெய்தல்",
+    tinaiEng: "Neithal — Seashore & Coastal Region",
+    tinaiFull: "நெய்தல் (Seashore & Coastal Region)",
+    uripporul:
+      "பிரிதல் (Separation: Loss of Cool Coastal Breeze, Superheated Winds & Mangrove Greenery Bleaching)",
+    porul: "கருப்பொருள் (Natural & Cultural Elements)",
+    stamp:
+      "P-39 · பிரிதல் (Separation: Loss of Cool Coastal Breeze, Superheated Winds & Mangrove Greenery Bleaching) · கருப்பொருள் (Natural & Cultural Elements) · நெய்தல் (Seashore & Coastal Region)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p39.jpg",
+    imageCaption:
+      "கருப்பொருள் · நீர்: கழியினில் · மரம் & பூ: கண்டல், தாழை, நெய்தல் · விலங்கு & பறவை: சுறா, குருகினம் · மக்கள் & உணவு: நுளையரும், மீன், உப்பு",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "தென்றல் தண்மை தீர்ந்திட அகல",
+      "வன்வளி கனல்மேல் வெம்மை வீசிடும்",
+      "சுறவொடு குருகினம் கழியினில் சுருங்கிட",
+      "நிறமற நலம்கெட நுளையரும் நகர்வர்",
+      "தாழை நெய்தலும் தளரின்",
+      "வாழ்வறப் பசுமை கண்டலின் வெளுக்குமே."
+    ],
+    transliteration: [
+      "Theṉṟal thaṇmai thīrndhiḍa agala",
+      "Vaṉvaḷi kaṉalmēl vemmai vīsiḍum",
+      "Suṟavoḍu kurugiṉam kazhiyiṉil suruṅgiḍa",
+      "Niṟamaṟa nalamkeḍa nuḷaiyarum nagarvar",
+      "Thāzhai neydhalum thaḷariṉ",
+      "Vāzhvaṟap pasumai kaṇḍaliṉ veḷukkumē."
+    ],
+    glossary: [
+      {
+        word: "தென்றல் தண்மை தீர்ந்திட அகல",
+        meaning: "கடற்கரையின் குளிர்ந்த தென்றல் தன் குளிர்ச்சி முற்றிலும் தீர்ந்துபோய் நிலத்தை விட்டு அகல (As the Cool Coastal Sea Breeze Loses All Its Chill and Departs)"
+      },
+      {
+        word: "வன்வளி கனல்மேல் வெம்மை வீசிடும்",
+        meaning: "கடுமையான கடற்காற்று அனலின் மேல் அனல் ஏறி மேலும் மேலும் வெப்பமாக வீசும் (Fierce Coastal Wind Piles Blaze Upon Blaze, Blowing Hotter and Hotter Heat)"
+      },
+      {
+        word: "சுறவொடு குருகினம் கழியினில் சுருங்கிட",
+        meaning: "சுறாமீன்களோடு கடற்கரைக் குருகுப் பறவைகளும் உவர்க்கழிப் பின்னீர்வெளியில் எண்ணிக்கை சுருங்கி அழிய (As Sharks Alongside Flocks of Coastal Waterbirds Dwindle Inside Backwater Lagoons)"
+      },
+      {
+        word: "நிறமற நலம்கெட",
+        meaning: "கடலோர உயிர்ப்பசுமை நிறமும் சூழல் நலமும் அற்றுக் கெட (Stripped of Living Color and Ecological Health)"
+      },
+      {
+        word: "நுளையரும் நகர்வர்",
+        meaning: "கடலை நம்பி வாழும் நுளையர்-பரதவர் மக்களும் வாழ்வாதாரமின்றி இடம் பெயர்ந்து நகர்வார்கள் (Coastal Fisherfolk Communities Migrate Away)"
+      },
+      {
+        word: "தாழை நெய்தலும் தளரின்",
+        meaning: "கடற்கரைத் தாழைப் புதர்களும் நெய்தல் மலர்களும் வலிமை தளர்ந்து வாடினால் (If Screwpine Groves and Coastal Water Lilies Weaken)"
+      },
+      {
+        word: "வாழ்வறப் பசுமை கண்டலின் வெளுக்குமே",
+        meaning: "உயிர்வாழ்வு அற்றுப்போய், அலையாத்திக் கண்டல் காடுகளின் பசுமை முற்றிலும் வெளுத்துப் பசுமை இழந்துபோகும் (Stripped of Living Vitality, the Greenery of Mangrove Forests Bleaches Pale and Lifeless)"
+      }
+    ],
+    tamilExplanation:
+      "மனிதனின் கரிம உமிழ்வாலும் கடலோரச் சூழல் அழிப்பாலும் நெய்தல் கரையைத் தழுவி வீசிய குளிர்ந்த கடல் தென்றல் தன் இயற்கையான தண்மையை முற்றிலும் இழந்து அகன்று போகிறது (தென்றல் தண்மை தீர்ந்திட அகல). அதன் இடத்தில், கடுமையான வன்வளிக் காற்று வெப்பத்தின் மேல் வெப்பம் அடுக்கி மேலும் மேலும் சுடும் அனல்வெம்மையைக் கடற்கரையெங்கும் வீசுகிறது (வன்வளி கனல்மேல் வெம்மை வீசிடும்). இத்தகைய கடல் வெப்பமேற்றத்தாலும் சூழல் சிதைவாலும் உவர்க்கழிப் பின்னீர்வெளிகளை நம்பி வாழும் சுறாமீன்களும் நண்டுகளும், குருகு, அன்றில், கடற்காகம் முதலிய பறவை இனங்களும் வாழ இயலாது எண்ணிக்கையில் சுருங்கி மறைகின்றன (சுறவொடு குருகினம் கழியினில் சுருங்கிட). இதனால் கடலோரச் சூழலின் உயிர்நிறமும் வாழ்வாதார நலமும் கெட்டுப்போக, தலைமுறை தலைமுறையாகக் கடற்கரையில் வாழ்ந்த நுளையர் மற்றும் பரதவர் மக்களும் உள்நாட்டை நோக்கி இடம்பெயர்ந்து நகர நேரிடுகிறது (நிறமற நலம்கெட நுளையரும் நகர்வர்). இவ்வாறு கரையோரத் தாழை, புன்னை, ஞாழல் மரங்களும் நெய்தல், முண்டகம் மலர்களும் வெப்பத்திலும் உப்பேற்றத்திலும் தளர்ந்து போனால் (தாழை நெய்தலும் தளரின்), உயிர்த்தன்மை அற்றுப்போய் (வாழ்வற), கடற்கரையின் பசுமை அரணாகிய கண்டல் அலையாத்திக் காடுகளின் பசுமை முற்றிலும் வெளுத்துப் பசுமையற்றுப் போகும் (பசுமை கண்டலின் வெளுக்குமே).",
+    englishExplanation:
+      "As coastal warming and carbon heat strip the sea breeze (Thendral) of its natural coolness until it departs (Thanmai Theerndhida Agala), harsh coastal winds pile heat upon heat and blow hotter and hotter scorching gales across the shore (Vanvali Kanalmel Vemmai Veesidum). Within heated, degraded backwater lagoons (Kazhiyinil), sharks (Suravodu), crabs, and flocks of coastal waterbirds (Kuruginam) dwindle away (Surungida). With coastal vitality losing its living hue (Niramara) and ecological health breaking down (Nalamkeda), traditional Nulaiyar fisherfolk communities are displaced and forced to move inland (Nulaiyarum Nagarvar). If coastal screwpine (Thaazhai), laurelwood, and blue water-lilies (Neythalum) weaken under relentless heat (Thalarin), stripped of living resilience (Vaazhvara), the lush greenery of the mangrove forests (Pasumai Kandalin) bleaches pale and loses its green (Velukkume).",
+    greenThinking:
+      "A living seashore depends on an unbroken exchange between cool ocean breezes, shading coastal flora, and vibrant mangrove nurseries. When greenhouse-gas warming, concrete coastal sprawl, and estuarine degradation break that thermal cushion, ecological Pirithal (Separation) transforms the shoreline itself: the cool sea breeze vanishes (தென்றல் தண்மை தீர்ந்திட அகல), replaced by hotter and hotter humid heat-winds that scorch every coastal belt (வன்வளி கனல்மேல் வெம்மை வீசிடும்). Overheated, salinity-stressed lagoons drive away marine predators and estuarine birds (சுறவொடு குருகினம் கழியினில் சுருங்கிட), eroding traditional fishing livelihoods until Nulaiyar and Parathavar families migrate inland (நிறமற நலம்கெட நுளையரும் நகர்வர்). When outer coastal buffers like Thaazhai, Punnai, and Neithal falter (தாழை நெய்தலும் தளரின்), even resilient mangrove canopies suffer heat-stress, hypersalinity, and chlorosis—bleaching pale and losing the dense greenery that once stored blue carbon and shielded coastal towns (வாழ்வறப் பசுமை கண்டலின் வெளுக்குமே). Cutting emissions and protecting intact mangrove-lagoon corridors is how we restore cool coastal winds and keep shoreline ecosystems green.",
+    quoteTamil:
+      "கடல் தென்றல் தண்மை தீர்ந்து கனல்மேல் வெம்மை வீசினால் சுறவொடு குருகும் சுருங்கி நுளையரும் நகர்வர்; தாழையும் நெய்தலும் தளர்ந்தால் கண்டலின் பசுமையே வெளுக்கும்.",
+    quoteEng:
+      "When the sea breeze loses its chill and blows hotter and hotter heat, lagoon sharks and birds dwindle while fisherfolk migrate—and as screwpine and coastal lilies weaken, even mangrove greenery bleaches pale.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'வெளுக்குமே' (Egara Eeru — evoking mangrove & coastal greenery bleaching pale into lifelessness; 100% distinct from all 38 prior endings P-01 through P-38)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: தென்றல் (தேமா) | தண்மை (தேமா) | தீர்ந்திட (கூவிளம்) | அகல (புளிமா)",
+          "L2: வன்வளி (கூவிளம்) | கனல்மேல் (புளிமா) | வெம்மை (தேமா) | வீசிடும் (கூவிளம்)",
+          "L3: சுறவொடு (கருவிளம்) | குருகினம் (கருவிளம்) | கழியினில் (கருவிளம்) | சுருங்கிட (கருவிளம்)",
+          "L4: நிறமற (கருவிளம்) | நலம்கெட (கருவிளம்) | நுளையரும் (கருவிளம்) | நகர்வர் (புளிமா)",
+          "L5: தாழை (தேமா) | நெய்தலும் (கூவிளம்) | தளரின் (புளிமா)",
+          "L6: வாழ்வறப் (கூவிளம்) | பசுமை (புளிமா) | கண்டலின் (கூவிளம்) | வெளுக்குமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: தென்றல் / வன்வளி | L3-L4: சுறவொடு / நிறமற | L5-L6: தாழை / வாழ்வறப்",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: தென்றல்/தண்மை/தீர்ந்திட (triple) | L2: வன்வளி/வெம்மை/வீசிடும் (triple) | L3: சுறவொடு/சுருங்கிட | L4: நிறமற/நலம்கெட/நுளையரும்/நகர்வர் (quadruple) | L5: தாழை/தளரின் | L6: வாழ்வறப்/வெளுக்குமே",
+        status: "PASS (All 6 lines)"
+      },
+      karupporulVerification: {
+        label: "Karupporul Verification",
+        waterAndFlora: "கழியினில், தாழை, நெய்தல், கண்டல்",
+        faunaAndBirds: "சுறா, குருகினம்",
+        peopleAndFood: "நுளையரும், தென்றல் -> வன்வளி கனல்மேல் வெம்மை",
+        behavioralPirithal:
+          "Expresses loss of cool sea breeze, coastal migration & mangrove bleaching purely through concrete action (தண்மை தீர்ந்திட அகல, கனல்மேல் வெம்மை வீசிடும், கழியினில் சுருங்கிட, நுளையரும் நகர்வர், பசுமை கண்டலின் வெளுக்குமே)",
+        muthalPorulExclusion:
+          "Neithal's space/time markers (எற்பாடு, அறுவகைப் பருவமும், பெருமணல்) cleanly reserved for P-04, P-14, P-24 & P-34",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 40 — PALAI (ARID DRYLANDS & BARREN WASTELAND · KARUPPORUL · PIRITHAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE KARUPPORUL CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-40",
+      poemNumber: "பாடல் 40 (Poem 40)",
+      uripporul:
+        "பிரிதல் (Separation: Greenery Detaching From Kurinji, Mullai & Marutham Into Human-Made Barren Land)",
+      porulType: "கருப்பொருள் (Natural & Cultural Elements)",
+      tinai: "பாலை (Arid Drylands & Barren Wasteland)",
+      deity: "கொற்றவை (Kotravai — Guardian of dryland endurance & ecological thresholds)",
+      water:
+        "வற்றிய சுனை, வற்றிய கிணறு — சுனைகளும், கிணறொடு (Scarce desert springs & drying deep wells)",
+      trees:
+        "இலுப்பை, பாலை, ஓமை (Indian Butter Tree, Ivory Tree, Omai — alongside parent-landscape greenery of குறிஞ்சி, முல்லை, மருதம்)",
+      flowers: "குரவம், பாதிரி, மராஅம் (Bottle-Flower, Trumpet Flower, Maraam)",
+      fauna: "வலி இழந்த யானை, புலி, செந்நாய் (Fatigued Elephant, Tiger, Wild Dog)",
+      birds: "பருந்து, கழுகு, புறா — பருந்தொடு, கழுகினம், புறவினம் (Kite, Flocks of Vultures & Dryland Doves)",
+      people: "எயினர், எயிற்றியர், மறவர் (Dryland Dwellers & Warriors)",
+      food: "வழிப்பொருள் (Scarce Foraged Sustenance)",
+      stamp:
+        "P-40 · பிரிதல் (Separation: Greenery Detaching From Kurinji, Mullai & Marutham Into Human-Made Barren Land) · கருப்பொருள் (Natural & Cultural Elements) · பாலை (Arid Drylands & Barren Wasteland)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-40",
+    number: "40",
+    poemNumberLabel: "பாடல் 40 (Poem 40)",
+    tinaiKey: "palai",
+    tinaiTamil: "பாலை",
+    tinaiEng: "Palai — Arid Drylands & Barren Wasteland",
+    tinaiFull: "பாலை (Arid Drylands & Barren Wasteland)",
+    uripporul:
+      "பிரிதல் (Separation: Greenery Detaching From Kurinji, Mullai & Marutham Into Human-Made Barren Land)",
+    porul: "கருப்பொருள் (Natural & Cultural Elements)",
+    stamp:
+      "P-40 · பிரிதல் (Separation: Greenery Detaching From Kurinji, Mullai & Marutham Into Human-Made Barren Land) · கருப்பொருள் (Natural & Cultural Elements) · பாலை (Arid Drylands & Barren Wasteland)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p40.jpg",
+    imageCaption:
+      "கருப்பொருள் · நீர்: சுனைகளும், கிணறொடு · மரம் & பூ: குரவம், இலுப்பை, பாதிரி (குறிஞ்சி, முல்லை, மருதம்) · விலங்கு & பறவை: பருந்தொடு, கழுகினம், புறவினம் · மக்கள் & உணவு: எயினர், மறவர், வழிப்பொருள்",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "குறிஞ்சி முல்லை வன்செயல் குலைத்திட",
+      "பறித்திட மருதமும் பசுமை நீங்கிடும்",
+      "குரவமும் இலுப்பை பாதிரி கழன்றிட",
+      "பருந்தொடு கழுகினம் புறவினம் பிரிந்திடும்",
+      "சுனைகளும் கிணறொடு சுருங்கிடின்",
+      "வினையினால் வளநிலம் தரிசாய் மாறுமே."
+    ],
+    transliteration: [
+      "Kuṟiñji mullai vaṉseyal kulaitthiḍa",
+      "Paṟitthiḍa marudhamum pasumai nīṅgiḍum",
+      "Kuravamum iluppai pādhiri kazhaṉṟiḍa",
+      "Parundhoḍu kazhugiṉam puṟaviṉam pirindhiḍum",
+      "Suṉaigaḷum kiṇaṟoḍu suruṅgiḍiṉ",
+      "Viṉaiyiṉāl vaḷanilam tharisāy māṟumē."
+    ],
+    glossary: [
+      {
+        word: "குறிஞ்சி முல்லை வன்செயல் குலைத்திட",
+        meaning: "மனிதரின் கடுமையான அழிப்புச் செயல்கள் குறிஞ்சி மற்றும் முல்லை நிலங்களின் இயற்கை ஒழுங்கைச் சிதைத்துக் குலைக்க (As Reckless Human Actions Unravel Kurinji & Mullai)"
+      },
+      {
+        word: "பறித்திட மருதமும் பசுமை நீங்கிடும்",
+        meaning: "வளச்சுரண்டல் மருத நிலத்தையும் பறிக்க, மூன்று நிலங்களிலிருந்தும் பசுமைப் போர்வை பிரிந்து நீங்கிவிடும் (And Plunder Strips Marutham Too, Greenery Departs and Separates)"
+      },
+      {
+        word: "குரவமும் இலுப்பை பாதிரி கழன்றிட",
+        meaning: "சங்க காலப் பாலையிலும் உயிர்ப்புடன் வாழ்ந்த குரவம், இலுப்பை, பாதிரி மரமலர்களும் வேர்ப்பிடிப்பு அற்றுக் கழன்று விழ (As Sangam Palai's Own Adaptive Kuravam, Iluppai & Paathiri Peel Away)"
+      },
+      {
+        word: "பருந்தொடு கழுகினம் புறவினம் பிரிந்திடும்",
+        meaning: "பாலைக்குரிய பருந்து, கழுகு, புறா ஆகிய மூன்று பறவையினங்களும் உயிர்ச்சங்கிலி அறுந்து பிரிந்து செல்லும் (Kites Alongside Flocks of Vultures & Dryland Doves Separate and Leave)"
+      },
+      {
+        word: "சுனைகளும் கிணறொடு சுருங்கிடின்",
+        meaning: "பாலை நிலத்துச் சுனைகளும் கிணறுகளும் நீரற்றுச் சுருங்கிப் போனால் (If Desert Springs Alongside Wells Shrink Dry)"
+      },
+      {
+        word: "வினையினால் வளநிலம் தரிசாய் மாறுமே",
+        meaning: "மனிதனின் தீவினைச் செயல்களாலேயே வளமான உயிர்நிலம் உயிர்ப்பற்ற தரிசுப் பாழ்நிலமாக மாறிவிடும் (Through Human-Induced Deeds, Fertile Living Land Transforms Into Barren Wasteland)"
+      }
+    ],
+    tamilExplanation:
+      "சங்க இலக்கிய மரபில் 'பாலை' என்பது தனியொரு செத்த பாலைவனமன்று; குறிஞ்சியும் முல்லையும் தம் இயல்பிலிருந்து மாறித் திரியும் பருவநிலையே அன்று பாலை எனப்பட்டது. ஆனால் இன்றைய காலத்தில் மனிதரின் கடுமையான அழிப்புச் செயல்கள் (வன்செயல்) குறிஞ்சியையும் முல்லையையும் மட்டுமன்றி (குறிஞ்சி முல்லை குலைத்திட), மருதத்தின் நீர்வளத்தையும் மண்வளத்தையும் அளவற்றுப் பறிப்பதால் (பறித்திட மருதமும்), இம்மூன்று வளநிலங்களிலிருந்தும் பசுமை முற்றிலும் பிரிந்து நீங்கிவிடுகிறது (பசுமை நீங்கிடும்). அவ்வாறு உருவான பாலைநிலத்திலும்கூடச் சங்க காலத்தில் தாக்குப்பிடித்து வளர்ந்த குரவம், இலுப்பை, பாதிரி, ஓமை, மராஅம் ஆகிய வறட்சி தாங்கும் மரமலர்கள் மனித வெப்பத்தாலும் மண் சிதைவாலும் பிடிப்பு அற்றுக் கழன்று அழிகின்றன (குரவமும் இலுப்பை பாதிரி கழன்றிட). அவற்றின் நிழலும் உயிர்ச்சங்கிலியும் அறுந்ததால், பாலைக்குரிய பருந்துகளோடு கழுகினமும் புறவினமும், களிறு, புலி, செந்நாய் முதலிய விலங்குகளும் வாழ்விடம் இழந்து பிரிந்து அகல்கின்றன (பருந்தொடு கழுகினம் புறவினம் பிரிந்திடும்). இவ்வாறு கடைசி நீராதாரமான சுனைகளும் கிணறுகளும் ஒன்றாக வற்றிச் சுருங்கிப் போனால் (சுனைகளும் கிணறொடு சுருங்கிடின்), இயற்கையின் போக்கால் அன்றி மனிதனின் வினையாலேயே (வினையினால்) குறிஞ்சி-முல்லை-மருதமாகிய வளநிலம் அனைத்தும் உயிர்ப்பற்ற தரிசு நிலமாக மாறிவிடும் (வளநிலம் தரிசாய் மாறுமே).",
+    englishExplanation:
+      "When reckless human actions (Vanseyal) unravel Kurinji and Mullai (Kurinji Mullai Kulaitthida) while relentless plunder (Paritthida) strips fertile Marutham as well (Marudhamum), living greenery detaches and departs across all three landscapes (Pasumai Neengidum). Even the drought-hardy flora that kept Sangam-era Palai alive—bottle-flower (Kuravamum), Indian butter tree (Iluppai), and trumpet flower (Paathiri)—peel away and detach (Kazhanrida), driving Palai's own kites (Parundhodu), flocks of vultures (Kazhuginam), and dryland doves (Puravinam) to separate and abandon the shrinking web (Pirindhidum). If scarce desert springs (Sunaigalum) shrink dry alongside deep wells (Kinarodu Surungidin), it is human-induced deeds (Vinaiyinaal)—not mere nature—that transform fertile living land (Valanilam) into lifeless barren wasteland (Tharisaay Maarume).",
+    greenThinking:
+      "Classical Sangam wisdom recognized that Palai was never a dead void—it was a seasonal dryland transition arising when Kurinji and Mullai temporarily parched, yet still anchored by resilient Iluppai, Kuravam, and Paathiri trees, trickling springs, raptors, and doves. Today, human-induced ecological Pirithal (Separation) has broken that ancient boundary completely. Deforestation, hill-quarrying, groundwater mining, agrochemical exhaustion, and rising carbon footprints unravel Kurinji, Mullai, and even irrigated Marutham simultaneously (குறிஞ்சி முல்லை வன்செயல் குலைத்திட / பறித்திட மருதமும் பசுமை நீங்கிடும்), stripping greenery away faster than ecosystems can recover. Once human heat and over-extraction push past the endurance of even drought-hardy Palai flora and fauna (குரவமும் இலுப்பை பாதிரி கழன்றிட / பருந்தொடு கழுகினம் புறவினம் பிரிந்திடும்) and drain the final springs and wells (சுனைகளும் கிணறொடு சுருங்கிடின்), seasonal Palai hardens into permanent anthropogenic desertification—turning once-fertile living land into sterile barren wasteland (வினையினால் வளநிலம் தரிசாய் மாறுமே). Reversing human-driven land degradation is the only way to keep Earth's green landscapes from tipping permanently into barrenness.",
+    quoteTamil:
+      "குறிஞ்சி முல்லை மருதத்தை வன்செயல் பறித்துப் பசுமை நீங்கி, குரவம் இலுப்பை சுனைகளும் சுருங்கினால், மனித வினையாலேயே வளநிலம் தரிசாய் மாறும்.",
+    quoteEng:
+      "When reckless human plunder strips greenery from Kurinji, Mullai, and Marutham until even hardy Palai flora, birds, and springs shrink away, human deeds turn fertile living land into barren wasteland.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'மாறுமே' (Egara Eeru — directly sealing fertile living land turning into barren wasteland; 100% distinct from all 39 prior endings P-01 through P-39)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: குறிஞ்சி (புளிமா) | முல்லை (தேமா) | வன்செயல் (கூவிளம்) | குலைத்திட (கருவிளம்)",
+          "L2: பறித்திட (கருவிளம்) | மருதமும் (கருவிளம்) | பசுமை (புளிமா) | நீங்கிடும் (கூவிளம்)",
+          "L3: குரவமும் (கருவிளம்) | இலுப்பை (புளிமா) | பாதிரி (கூவிளம்) | கழன்றிட (கருவிளம்)",
+          "L4: பருந்தொடு (கருவிளம்) | கழுகினம் (கருவிளம்) | புறவினம் (கருவிளம்) | பிரிந்திடும் (கருவிளம்)",
+          "L5: சுனைகளும் (கருவிளம்) | கிணறொடு (கருவிளம்) | சுருங்கிடின் (கருவிளம்)",
+          "L6: வினையினால் (கருவிளம்) | வளநிலம் (கருவிளம்) | தரிசாய் (புளிமா) | மாறுமே (கூவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: குறிஞ்சி / பறித்திட | L3-L4: குரவமும் / பருந்தொடு (Varukka Edugai) | L5-L6: சுனைகளும் / வினையினால்",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: குறிஞ்சி/குலைத்திட | L2: பறித்திட/பசுமை | L3: குரவமும்/கழன்றிட | L4: பருந்தொடு/புறவினம்/பிரிந்திடும் (triple) | L5: சுனைகளும்/சுருங்கிடின் | L6: வினையினால்/வளநிலம்",
+        status: "PASS (All 6 lines)"
+      },
+      karupporulVerification: {
+        label: "Karupporul Verification",
+        waterAndFlora: "சுனைகளும், கிணறொடு, குறிஞ்சி, முல்லை, மருதம், பசுமை, குரவம், இலுப்பை, பாதிரி",
+        faunaAndBirds: "பருந்தொடு, கழுகினம், புறவினம்",
+        peopleAndFood: "எயினர், மறவர், வழிப்பொருள் (Human impact via வன்செயல் & வினையினால்)",
+        behavioralPirithal:
+          "Expresses greenery detaching from fertile landscapes into human-made barren land purely through concrete action (வன்செயல் குலைத்திட, பசுமை நீங்கிடும், பாதிரி கழன்றிட, புறவினம் பிரிந்திடும், வளநிலம் தரிசாய் மாறுமே)",
+        muthalPorulExclusion:
+          "Palai's space/time markers (வேனில், பின்பனி, நண்பகல், நெடுஞ்சுரம்) cleanly reserved for P-05, P-15, P-25 & P-35",
+        status: "PASS"
+      }
+    }
+  },
+
+
+/* ==========================================================================
+     SECTION 5A — IRANGAL × MUTHAL PORUL (P-41 TO P-45)
+     ========================================================================== */
+
+  /* --------------------------------------------------------------------------
+     POEM 41 — KURINJI (MOUNTAINS · MUTHAL PORUL · IRANGAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE 9-FIELD CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-41",
+      poemNumber: "பாடல் 41 (Poem 41)",
+      uripporul:
+        "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+      porulType: "முதற்பொருள் (Space & Time)",
+      tinai: "குறிஞ்சி (Mountains)",
+      nilam:
+        "மலையும் மலை சார்ந்த இடமும் — நெடுவரை, சாரல், பெருமலை, நிலவளம் (Vast Towering Mountains, Highland Mist-Slopes & Living Mountain Terrain)",
+      perumpozhuthu: "கூதிர், முன்பனி (Cool Autumn & Early Winter Dew — ஐப்பசி முதல் தை வரை)",
+      sirupozhuthu: "யாமம் (Midnight — 10:00 PM to 2:00 AM)",
+      stamp:
+        "P-41 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · முதற்பொருள் (Space & Time) · குறிஞ்சி (Mountains)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-41",
+    number: "41",
+    poemNumberLabel: "பாடல் 41 (Poem 41)",
+    tinaiKey: "kurinji",
+    tinaiTamil: "குறிஞ்சி",
+    tinaiEng: "Kurinji — Mountains",
+    tinaiFull: "குறிஞ்சி (Mountains)",
+    uripporul:
+      "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+    porul: "முதற்பொருள் (Space & Time)",
+    stamp:
+      "P-41 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · முதற்பொருள் (Space & Time) · குறிஞ்சி (Mountains)",
+    nilam:
+      "மலையும் மலை சார்ந்த இடமும் — நெடுவரை, சாரல், பெருமலை, நிலவளம் (Vast Towering Mountains, Highland Mist-Slopes & Living Mountain Terrain)",
+    perumpozhuthu: "கூதிர், முன்பனி (Cool Autumn & Early Winter Dew — ஐப்பசி முதல் தை வரை)",
+    sirupozhuthu: "யாமம் (Midnight — 10:00 PM to 2:00 AM)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p41.jpg",
+    imageCaption:
+      "நிலம்: மலையும் மலை சார்ந்த இடமும் (நெடுவரை, சாரல், பெருமலை, நிலவளம்) · பெரும்பொழுது: கூதிர், முன்பனி (ஐப்பசி முதல் தை வரை) · சிறுபொழுது: யாமம் (10:00 PM – 2:00 AM)",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "நெடுவரை செழிப்பற நிழலற நலிந்திட",
+      "வடுவுற வறள யாமமும் இரங்கும்",
+      "கூதிர் சாரல் முன்பனி குறைய",
+      "நீதியும் பரிவும் நெஞ்சகம் நிறைந்திடும்",
+      "பணிவொடு பெருமலை புரந்திடின்",
+      "தணிவுற முகிலொடு நிலவளம் துளிர்க்குமே."
+    ],
+    transliteration: [
+      "Neḍuvarai sezhippaṟa nizhalaṟa nalindhiḍa",
+      "Vaḍuvuṟa vaṟaḷa yāmamum iraṅgum",
+      "Kūdhir sāral muṉpaṉi kuṟaiya",
+      "Nīdhiyum parivum neñjagam niṟaindhiḍum",
+      "Paṇivoḍu perumalai purandhiḍiṉ",
+      "Thaṇivuṟa mugiloḍu nilavaḷam thulirkkumē."
+    ],
+    glossary: [
+      { word: "நெடுவரை", meaning: "வானளாவிய நெடிய மலைத்தொடர் (Vast, Towering Mountain Ranges)" },
+      {
+        word: "செழிப்பற நிழலற நலிந்திட",
+        meaning: "தன் பசுமைச் செழிப்பும் அடர்ந்த நிழலும் அற்று மலை மெலிந்து நலிய (As Mountains Languish, Stripped of Their Former Lushness and Canopy Shade)"
+      },
+      {
+        word: "வடுவுற வறள",
+        meaning: "சுரண்டலாலும் வெப்பத்தாலும் ஆழமான வடுக்கள் பட்டு வறண்டு போக (Lying Deeply Scarred and Parched)"
+      },
+      {
+        word: "யாமமும் இரங்கும்",
+        meaning: "குறிஞ்சிக்குரிய நள்ளிரவுப் பொழுதும் அமைதியில் மனம் இரங்கி வருந்தும் (Even Kurinji's Midnight Hour Laments in Quiet Grief)"
+      },
+      {
+        word: "கூதிர் சாரல் முன்பனி குறைய",
+        meaning: "கூதிர் காலக் குளிரும் மலைச்சாரலும் முன்பனியும் நாளுக்கு நாள் சுருங்கி அருக (As Cool Autumn, Highland Drizzle & Early Winter Dew Dwindle)"
+      },
+      {
+        word: "நீதியும் பரிவும் நெஞ்சகம் நிறைந்திடும்",
+        meaning: "இயற்கைக்கான அறநியாய உணர்வும் உயிர்ப்பரிவும் மனித நெஞ்சத்தை நிறைக்கும் (Moral Conscience and Deep Empathy Fill the Human Heart)"
+      },
+      {
+        word: "பணிவொடு பெருமலை புரந்திடின்",
+        meaning: "மலையின் பேருருவின் முன் ஆணவம் களைந்து பணிவுடன் அம்மலையைப் பேணிக் காத்தால் (If Humanity Bows in Humility Before the Vast Mountain and Protects It)"
+      },
+      {
+        word: "தணிவுற முகிலொடு நிலவளம் துளிர்க்குமே",
+        meaning: "வெப்பம் தணிந்து, மழைமுகில்களோடு சேர்ந்து மலைநிலத்தின் பசுமை வளம் மீண்டும் செழித்துத் துளிர்க்கும் (As Heat Soothes Away, Together With Returning Rain-Clouds, the Land's Lush Vitality Will Flourish Anew)"
+      }
+    ],
+    tamilExplanation:
+      "காலங்காலமாகப் பசுமை போர்த்தி நின்ற வானளாவிய நெடுவரை மலைத்தொடர்கள் (நெடுவரை) மனிதச் சுரண்டலால் தம் இயற்கைச் செழிப்பும் குளிர்நிழலும் அற்று மெலிந்து நலியும்போது (செழிப்பற நிழலற நலிந்திட), சிதைக்கப்பட்ட ஆழமான வடுக்களோடு வறண்டு கிடக்கும் அம்மாபெரும் மலைவெளியைக் கண்டு குறிஞ்சியின் நள்ளிரவு யாமப் பொழுதே மௌனமாக இரங்கி வருந்துகிறது (வடுவுற வறள யாமமும் இரங்கும்). குளிர்ச்சி தரும் கூதிர் காலமும், மலைச்சாரலும், தை வரையிலான முன்பனியும் தம் இயல்பு சுருங்கி நாளுக்கு நாள் குறையும் அத்துயரக் காட்சியைப் பார்க்கும்போது (கூதிர் சாரல் முன்பனி குறைய), மனிதனின் உள்ளத்தில் ஆணவம் மறைந்து, இயற்கை மீதான அறநீதி உணர்வும் உயிர்களிடத்திலான ஆழ்ந்த பரிவும் நெஞ்சகம் முழுவதும் நிறைகின்றன (நீதியும் பரிவும் நெஞ்சகம் நிறைந்திடும்). இத்தகைய மனத்திருத்தத்தோடு, மலையின் பேராற்றலுக்கும் விரிவுக்கும் முன் பணிவோடு தலைவணங்கி அப்பெருமலையைப் பேணிப் புரந்து காத்தால் (பணிவொடு பெருமலை புரந்திடின்), சூடேறிய காலநிலை மெள்ளத் தணிந்து, திரும்பி வரும் மழைமுகில்களோடு சேர்ந்து குறிஞ்சி நிலத்தின் பசுமை வளம் மீண்டும் உயிர்ப்புடன் தழைத்துச் செழிக்கும் (தணிவுற முகிலொடு நிலவளம் துளிர்க்குமே).",
+    englishExplanation:
+      "As vast, towering mountain ranges (Neduvarai) languish—stripped of their lushness (Sezhippara) and cooling canopy shade (Nizhalara Nalindhida)—lying deeply scarred and parched (Vaduvura Varala), even Kurinji's silent midnight hour laments in quiet grief (Yamamum Irangum). Watching cool autumn (Koothir), mountain drizzle (Saaral), and early winter dew (Munpani) steadily dwindle (Kuraiya), arrogance gives way inside the human spirit: moral conscience (Needhiyum) and deep empathy (Parivum) fill the heart (Nenjagam Niraindhidum). If humanity bows in humility (Panivodu) before the vastness of the great mountains and guards them as sacred trusts (Perumalai Purandhidin), scorching imbalance will soothe (Thanivura)—and together with returning rain-clouds (Mugilodu), the living lushness of the land will flourish green anew (Nilavalam Thulirkkume).",
+    greenThinking:
+      "True ecological renewal does not begin with a machine—it begins with Irangal (இரங்கல்): pausing in stillness to actually feel the grief of a wounded landscape. When we stand on a stripped mountain ridge at midnight (நெடுவரை செழிப்பற நிழலற நலிந்திட / வடுவுற வறள யாமமும் இரங்கும்) and notice how autumn mist, drizzle, and early winter dew have shrunk from living memory (கூதிர் சாரல் முன்பனி குறைய), the landscape itself holds up a mirror to human excess. Rather than turning away in numbness, Irangal lets that quiet witness awaken moral conscience and empathy inside us (நீதியும் பரிவும் நெஞ்சகம் நிறைந்திடும்). Before the geological vastness of a mountain range that took millions of years to rise and shape regional monsoons, human mastery is an illusion; only humility and active stewardship (பணிவொடு பெருமலை புரந்திடின்)—halting hill-blasting, protecting watershed slopes, cutting carbon warming, and letting native forests recover—can cool the hills, welcome back mist-bearing clouds, and allow Kurinji's lost lushness to flourish once more (தணிவுற முகிலொடு நிலவளம் துளிர்க்குமே).",
+    quoteTamil:
+      "செழிப்பற வடுவுற்ற நெடுவரையும் குறையும் கூதிர்-முன்பனியும் இரங்கும் காட்சியே நெஞ்சில் நீதியும் பரிவும் நிறைக்கும்; பணிவொடு பெருமலையைப் புரந்தால் முகிலொடு நிலவளம் மீண்டும் துளிர்க்குமே.",
+    quoteEng:
+      "Let the quiet lament of scarred mountains and dwindling autumn dew awaken moral conscience and empathy within the heart; guard the vast highlands in humility, and rain-clouds and lushness will flourish anew.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'துளிர்க்குமே' (Egara Eeru — an affirmative renewal close opening Pillar 5 as highland lushness flourishes anew; 100% distinct from all 40 prior endings P-01 through P-40)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: நெடுவரை (கருவிளம்) | செழிப்பற (கருவிளம்) | நிழலற (கருவிளம்) | நலிந்திட (கருவிளம்)",
+          "L2: வடுவுற (கருவிளம்) | வறள (புளிமா) | யாமமும் (கூவிளம்) | இரங்கும் (புளிமா)",
+          "L3: கூதிர் (தேமா) | சாரல் (தேமா) | முன்பனி (கூவிளம்) | குறைய (புளிமா)",
+          "L4: நீதியும் (கூவிளம்) | பரிவும் (புளிமா) | நெஞ்சகம் (கூவிளம்) | நிறைந்திடும் (கருவிளம்)",
+          "L5: பணிவொடு (கருவிளம்) | பெருமலை (கருவிளம்) | புரந்திடின் (கருவிளம்)",
+          "L6: தணிவுற (கருவிளம்) | முகிலொடு (கருவிளம்) | நிலவளம் (கருவிளம்) | துளிர்க்குமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: நெடுவரை / வடுவுற | L3-L4: கூதிர் / நீதியும் | L5-L6: பணிவொடு / தணிவுற",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: நெடுவரை/நிழலற/நலிந்திட (triple) | L2: வடுவுற/வறள | L3: கூதிர்/குறைய | L4: நீதியும்/நெஞ்சகம்/நிறைந்திடும் (triple) | L5: பணிவொடு/பெருமலை/புரந்திடின் (triple) | L6: தணிவுற/துளிர்க்குமே",
+        status: "PASS (All 6 lines)"
+      },
+      muthalPorulVerification: {
+        label: "Muthal Porul Verification",
+        land: "நெடுவரை, சாரல், பெருமலை, நிலவளம் (Vast Towering Mountains, Highland Mist-Slopes & Living Mountain Terrain)",
+        season: "கூதிர், முன்பனி (Cool Autumn & Early Winter Dew)",
+        time: "யாமம் (Midnight)",
+        behavioralIrangal:
+          "Expresses quiet lament, moral conscience, empathy, humility before vastness, and renewal purely through concrete action (வடுவுற வறள யாமமும் இரங்கும், நீதியும் பரிவும் நெஞ்சகம் நிறைந்திடும், பணிவொடு பெருமலை புரந்திடின், நிலவளம் துளிர்க்குமே)",
+        karupporulExclusion:
+          "Kurinji's Karupporul elements (குறிஞ்சி, காந்தள், சந்தனம், தேக்கு, வேங்கை, அகில், அருவி, சுனை, புலி, யானை, கரடி, மயில், கிளி, குறவர், தினை, தேன்) cleanly reserved for P-46",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 42 — MULLAI (FORESTS & PASTORAL LANDS · MUTHAL PORUL · IRANGAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE 9-FIELD CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-42",
+      poemNumber: "பாடல் 42 (Poem 42)",
+      uripporul:
+        "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+      porulType: "முதற்பொருள் (Space & Time)",
+      tinai: "முல்லை (Forests & Pastoral Lands)",
+      nilam: "காடும் காடு சார்ந்த இடமும் — செம்புலம், செவ்வனம் (Red Woodland Earth & Lush Forest Expanse)",
+      perumpozhuthu: "கார் காலம் — கார்முகில் (Monsoon / Rainy Season — ஆவணி, புரட்டாசி)",
+      sirupozhuthu: "மாலை — அந்தி (Dusk / Evening — 6:00 PM to 10:00 PM)",
+      stamp:
+        "P-42 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · முதற்பொருள் (Space & Time) · முல்லை (Forests & Pastoral Lands)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-42",
+    number: "42",
+    poemNumberLabel: "பாடல் 42 (Poem 42)",
+    tinaiKey: "mullai",
+    tinaiTamil: "முல்லை",
+    tinaiEng: "Mullai — Forests & Pastoral Lands",
+    tinaiFull: "முல்லை (Forests & Pastoral Lands)",
+    uripporul:
+      "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+    porul: "முதற்பொருள் (Space & Time)",
+    stamp:
+      "P-42 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · முதற்பொருள் (Space & Time) · முல்லை (Forests & Pastoral Lands)",
+    nilam: "காடும் காடு சார்ந்த இடமும் — செம்புலம், செவ்வனம் (Red Woodland Earth & Lush Forest Expanse)",
+    perumpozhuthu: "கார் காலம் — கார்முகில் (Monsoon / Rainy Season — ஆவணி, புரட்டாசி)",
+    sirupozhuthu: "மாலை — அந்தி (Dusk / Evening — 6:00 PM to 10:00 PM)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p42.jpg",
+    imageCaption:
+      "நிலம்: காடும் காடு சார்ந்த இடமும் (செம்புலம், செவ்வனம்) · பெரும்பொழுது: கார் காலம் (ஆவணி, புரட்டாசி) · சிறுபொழுது: மாலை — அந்தி (6:00 PM – 10:00 PM)",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "இலையுதிர் மலருதிர் இயல்நெறி நிகழ்ந்திட",
+      "கலைத்திடக் கரிவளி விரைவுறக் கருகும்",
+      "முந்தியே முதிர்முன் செம்புலம் மெலிய",
+      "அந்தியும் அழலக் கார்முகில் இரங்கும்",
+      "வேகம் அன்பொடு விலக்கின்",
+      "சோகம் தீரச் செவ்வனம் உயிர்க்குமே."
+    ],
+    transliteration: [
+      "Ilaiyudhir malarudhir iyalneṟi nigazhndhiḍa",
+      "Kalaitthiḍak karivaḷi viraivuṟak karugum",
+      "Mundhiyē mudhirmuṉ sempulam meliya",
+      "Andhiyum azhalak kārmugil iraṅgum",
+      "Vēgam aṉpoḍu vilakkiṉ",
+      "Sōgam thīrac cevvaṉam uyirkkumē."
+    ],
+    glossary: [
+      {
+        word: "இலையுதிர் மலருதிர் இயல்நெறி",
+        meaning: "இலை உதிர்ந்து பூ மலர்ந்து வாடி விழும் இயற்கையின் இயல்பான காலச் சுழற்சி ஒழுங்கு (Nature's Standard Lifecycle Law of Leaves Shedding and Flowers Blooming & Fading in Due Course)"
+      },
+      {
+        word: "கலைத்திடக் கரிவளி விரைவுறக் கருகும்",
+        meaning: "மனிதனின் கரிமப் புகைக்காற்று அந்த இயற்கை ஒழுங்கைக் கலைக்க, உயிர்நடை இயல்பைவிட மிக விரைந்து முறிந்து கருகும் (Disrupted by Human Carbon-Air, Life Accelerates Prematurely and Scorches)"
+      },
+      {
+        word: "முந்தியே முதிர்முன்",
+        meaning: "இயற்கையாக முதிர்ச்சி அடையும் காலத்துக்கு முன்பே அவசரமாக முந்திச் செல்ல (Rushing Ahead Prematurely Before Reaching Natural Maturity)"
+      },
+      {
+        word: "செம்புலம் மெலிய",
+        meaning: "முல்லையின் செம்மண் காட்டுநிலம் மேலும் நலிந்து மெலிய (As Mullai's Red Woodland Earth Weakens Further)"
+      },
+      {
+        word: "அந்தியும் அழலக் கார்முகில் இரங்கும்",
+        meaning: "குளிர்ந்த மாலைப் பொழுதாகிய அந்தியும் வெப்பத்தில் அழன்று எரிய, கார் கால மழைமேகங்களும் கண்டு இரங்கி வருந்தும் (As Dusk Burns With Heat, Even Monsoon Clouds Lament)"
+      },
+      {
+        word: "வேகம் அன்பொடு விலக்கின்",
+        meaning: "இயற்கைச் சுழற்சியை முடுக்கிவிடும் மனிதப் பேராசை வேகத்தை உயிர்ப்பரிவுடனும் அன்புடனும் விலக்கினால் (If Humanity Curbs Its Destructive Accelerating Haste With Empathy and Compassion)"
+      },
+      {
+        word: "சோகம் தீரச் செவ்வனம் உயிர்க்குமே",
+        meaning: "முல்லையின் துயரம் தீர்ந்து, செம்மண் வனம் மீண்டும் உயிர்ப்பு பெற்றுத் தழைக்கும் (As Sorrow Ends, the Fertile Red-Earth Woodland Breathes Back to Life)"
+      }
+    ],
+    tamilExplanation:
+      "இலை பழுத்து உதிர்வதும், பூ மலர்ந்து தன் கால அளவு நிறைந்ததும் வாடி விழுவதும் இயற்கையின் இயல்பான வாழ்வியல் நெறியாக அமைதியாக நிகழ்ந்து கொண்டிருக்கும்போது (இலையுதிர் மலருதிர் இயல்நெறி நிகழ்ந்திட), மனிதச் செயல்களால் வளிமண்டலத்தில் கலக்கும் கரிம அனல்வாயு அந்த இயற்கைக் கால ஒழுங்கைக் கலைத்து, உயிர்களின் இயல்பான வாழ்நாள் சுழற்சியை மிக விரைவாக முடுக்கி முன்கூட்டியே கருகச் செய்கிறது (கலைத்திடக் கரிவளி விரைவுறக் கருகும்). இவ்வாறு இலைகளும் மலர்களும் பருவமும் தம் இயல்பான முதிர்ச்சியை அடையும் முன்பே அவசரமாய் முந்திச் சிதைவதால், முல்லை நிலத்தின் செம்மண் பரப்பான செம்புலம் முன்பைவிட மேலும் வலுவிழந்து மெலிகிறது (முந்தியே முதிர்முன் செம்புலம் மெலிய). குளிர்தர வேண்டிய முல்லையின் அந்தி மாலைப் பொழுதும் வெப்பத் தணலில் அழன்று தவிப்பதைக் கண்டு, மழை பொழியும் கார்முகில்களே ஆழ்ந்த துயரத்துடன் இரங்குகின்றன (அந்தியும் அழலக் கார்முகில் இரங்கும்). இயற்கையின் பேரமைதிக்கும் கால ஒழுங்குக்கும் முன் ஆணவமின்றித் தலைவணங்கி, உயிர்ச் சுழற்சியைச் சிதைக்கும் மனிதனின் கட்டற்ற வேகத்தை உயிர்ப்பரிவும் அன்பும் கொண்ட அறவுணர்வால் விலக்கினால் (வேகம் அன்பொடு விலக்கின்), முல்லைக் காட்டைச் சூழ்ந்த துயரம் முற்றிலும் தீர்ந்து, செவ்வனப் பரப்பு தன் இயல்பான கால நடையோடு மீண்டும் உயிர்ப்பு பெற்று வாழும் (சோகம் தீரச் செவ்வனம் உயிர்க்குமே).",
+    englishExplanation:
+      "While nature's gentle standard lifecycle—leaves maturing to shed (Ilaiyudhir) and blossoms opening to fade in their appointed time (Malarudhir Iyalneri Nigazhndhida)—unfolds in quiet balance, human-driven carbon air disrupts that cadence (Kalaitthidak Karivali), forcing life to accelerate prematurely and scorch far ahead of its natural span (Viraivurak Karugum). Rushing forward before reaching full maturity (Mundhiye Mudhirmun), Mullai's red woodland earth weakens into deeper distress (Sempulam Meliya); as evening dusk burns with lingering heat (Andhiyum Azhala), even monsoon rain-clouds look down and lament (Kaarmugil Irangum). Yet if humanity curbs its destructive, life-rushing haste (Vegam Vilakkin) through awakened empathy and compassion (Anpodu), sorrow will lift (Sogam Theera) and the fertile red-earth woodland will breathe back to life at nature's own unhurried tempo (Sevvanam Uyirkkume).",
+    greenThinking:
+      "Nature has never feared shedding or fading—a leaf dropping in due season builds forest humus, and a blossom fading after pollination seeds the next monsoon (இலையுதிர் மலருதிர் இயல்நெறி நிகழ்ந்திட). The ecological crisis we face today is phenological acceleration: human carbon emissions, deforestation, and urban heat stress are speeding up biological clocks far beyond nature's standard lifecycle (கலைத்திடக் கரிவளி விரைவுறக் கருகும்). Buds burst too early before pollinators arrive, leaves scorch and drop before feeding roots, and blossoms wither before setting seed (முந்தியே முதிர்முன் செம்புலம் மெலிய)—compounding stress across already fragile landscapes until even dusk and monsoon clouds seem locked in grief (அந்தியும் அழலக் கார்முகில் இரங்கும்). Irangal calls us to humility before nature's ancient clock: when we choose empathy and restraint to slow our carbon-fueled acceleration (வேகம் அன்பொடு விலக்கின்), forests regain the breathing space to heal their wounded rhythm and revive in living wholeness (சோகம் தீரச் செவ்வனம் உயிர்க்குமே).",
+    quoteTamil:
+      "இலையுதிர்ந்து மலருதிரும் இயல்நெறியைக் கரிவளி கலைத்து முதிர்முன் கருக்கினால் அந்தியும் கார்முகிலும் இரங்கும்; மனித வேகத்தை அன்பொடு விலக்கினால் சோகம் தீர்ந்து செவ்வனம் உயிர்க்கும்.",
+    quoteEng:
+      "Nature's own rhythm lets leaves shed and blossoms fade in peace, but human carbon accelerates life before maturity until dusk and monsoon clouds lament; curb that haste with empathy, and sorrow lifts as the woodland breathes anew.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'உயிர்க்குமே' (Egara Eeru — evoking the red-earth woodland breathing back to life at nature's true tempo; 100% distinct from all 41 prior endings P-01 through P-41)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: இலையுதிர் (கருவிளம்) | மலருதிர் (கருவிளம்) | இயல்நெறி (கருவிளம்) | நிகழ்ந்திட (கருவிளம்)",
+          "L2: கலைத்திடக் (கருவிளம்) | கரிவளி (கருவிளம்) | விரைவுறக் (கருவிளம்) | கருகும் (புளிமா)",
+          "L3: முந்தியே (கூவிளம்) | முதிர்முன் (புளிமா) | செம்புலம் (கூவிளம்) | மெலிய (புளிமா)",
+          "L4: அந்தியும் (கூவிளம்) | அழலக் (புளிமா) | கார்முகில் (கூவிளம்) | இரங்கும் (புளிமா)",
+          "L5: வேகம் (தேமா) | அன்பொடு (கூவிளம்) | விலக்கின் (புளிமா)",
+          "L6: சோகம் (தேமா) | தீரச் (தேமா) | செவ்வனம் (கூவிளம்) | உயிர்க்குமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: இலையுதிர் / கலைத்திடக் (plus internal rhyme இலையுதிர் மலருதிர்) | L3-L4: முந்தியே / அந்தியும் | L5-L6: வேகம் / சோகம்",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: இலையுதிர்/இயல்நெறி | L2: கலைத்திடக்/கரிவளி/கருகும் (triple) | L3: முந்தியே/முதிர்முன்/மெலிய (triple) | L4: அந்தியும்/அழலக் | L5: வேகம்/விலக்கின் | L6: சோகம்/செவ்வனம்",
+        status: "PASS (All 6 lines)"
+      },
+      muthalPorulVerification: {
+        label: "Muthal Porul Verification",
+        land: "செம்புலம், செவ்வனம் (Red Woodland Earth & Lush Forest Expanse)",
+        season: "கார்முகில் (Monsoon / Rainy Season)",
+        time: "அந்தி (Dusk / Evening)",
+        behavioralIrangal:
+          "Expresses standard vs. accelerated lifecycle lament, empathy, restraint & ecological renewal purely through concrete action (இயல்நெறி நிகழ்ந்திட, கரிவளி விரைவுறக் கருகும், அந்தியும் அழலக் கார்முகில் இரங்கும், வேகம் அன்பொடு விலக்கின், செவ்வனம் உயிர்க்குமே)",
+        karupporulExclusion:
+          "Mullai's Karupporul elements (கொன்றை, காயா, குருந்தம், முல்லை, பிடவம், தோன்றி, மான், முயல், மயில், ஆனிரை, ஆயர், இடையர், வரகு, சாமை, பால், கான்புனல்) cleanly reserved for P-47",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 43 — MARUTHAM (FERTILE AGRICULTURAL PLAINS · MUTHAL PORUL · IRANGAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE 9-FIELD CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-43",
+      poemNumber: "பாடல் 43 (Poem 43)",
+      uripporul:
+        "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+      porulType: "முதற்பொருள் (Space & Time)",
+      tinai: "மருதம் (Fertile Agricultural Plains)",
+      nilam:
+        "வயலும் வயல் சார்ந்த இடமும் — வயல்வெளி, தாய்நிலம், வண்டல், பழனம், மண்மடி (Fertile River Plains, Nourishing Mother-Earth, Alluvial Silt & Living Soil Bosom)",
+      perumpozhuthu: "ஆறு பெரும்பொழுதுகளும் — அறுவகைப் பருவமும் (All Six Seasons of the Year)",
+      sirupozhuthu: "வைகறை (Pre-Dawn / Early Dawn — 2:00 AM to 6:00 AM)",
+      stamp:
+        "P-43 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · முதற்பொருள் (Space & Time) · மருதம் (Fertile Agricultural Plains)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-43",
+    number: "43",
+    poemNumberLabel: "பாடல் 43 (Poem 43)",
+    tinaiKey: "marutham",
+    tinaiTamil: "மருதம்",
+    tinaiEng: "Marutham — Fertile Agricultural Plains",
+    tinaiFull: "மருதம் (Fertile Agricultural Plains)",
+    uripporul:
+      "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+    porul: "முதற்பொருள் (Space & Time)",
+    stamp:
+      "P-43 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · முதற்பொருள் (Space & Time) · மருதம் (Fertile Agricultural Plains)",
+    nilam:
+      "வயலும் வயல் சார்ந்த இடமும் — வயல்வெளி, தாய்நிலம், வண்டல், பழனம், மண்மடி (Fertile River Plains, Nourishing Mother-Earth, Alluvial Silt & Living Soil Bosom)",
+    perumpozhuthu: "ஆறு பெரும்பொழுதுகளும் — அறுவகைப் பருவமும் (All Six Seasons of the Year)",
+    sirupozhuthu: "வைகறை (Pre-Dawn / Early Dawn — 2:00 AM to 6:00 AM)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p43.jpg",
+    imageCaption:
+      "நிலம்: வயலும் வயல் சார்ந்த இடமும் (வயல்வெளி, தாய்நிலம், வண்டல், பழனம், மண்மடி) · பெரும்பொழுது: ஆறு பெரும்பொழுதுகளும் · சிறுபொழுது: வைகறை (2:00 AM – 6:00 AM)",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "ஓய்வற உரம்கெட வயல்வெளி ஒடுங்க",
+      "தாய்நிலம் தளர வண்டலும் இரங்கிடும்",
+      "குறைபட அறுவகைப் பருவமும் குலைந்திட",
+      "அறமொடு அகத்தினில் கருணை ஊறும்",
+      "பண்பொடு பழனம் பேணின்",
+      "மண்மடி மணக்க வைகறை விடியுமே."
+    ],
+    transliteration: [
+      "Ōyvaṟa uramkeḍa vayalveḷi oḍuṅga",
+      "Thāynilam thaḷara vaṇḍalum iraṅgiḍum",
+      "Kuṟaipaḍa aṟuvagaip paruvamum kulaindhiḍa",
+      "Aṟamoḍu agatthiṉil karuṇai ūṟum",
+      "Paṇpoḍu pazhaṉam pēṇiṉ",
+      "Maṇmaḍi maṇakka vaigaṟai viḍiyumē."
+    ],
+    glossary: [
+      {
+        word: "ஓய்வற உரம்கெட",
+        meaning: "மண்ணுக்கு இயற்கையான இளைப்பாறுதல் இன்றித் தொடர்ந்து பிழிந்ததால் உயிர்ச்சத்தும் மண்ணுரமும் கெட (Driven Relentlessly Without Rest Until Living Soil Fertility Fails)"
+      },
+      {
+        word: "வயல்வெளி ஒடுங்க",
+        meaning: "பரந்த மருத வயல்வெளி ஆற்றல் குன்றி ஒடுங்கிச் சுருங்க (As the Open Plains Droop and Contract in Exhaustion)"
+      },
+      {
+        word: "தாய்நிலம் தளர வண்டலும் இரங்கிடும்",
+        meaning: "உலகுக்கு உணவூட்டும் தாய்நிலம் வலிமை தளர்ந்து சோர்வதைக் கண்டு வளம் சேர்க்கும் ஆற்றுவண்டல் மண்ணும் மௌனமாக இரங்கும் (As Nourishing Mother-Earth Grows Weary, Even the Rich Alluvial Silt Laments)"
+      },
+      {
+        word: "குறைபட அறுவகைப் பருவமும் குலைந்திட",
+        meaning: "மழையும் தட்பமும் குறைந்து ஆறு பெரும்பொழுதுகளின் இயல்பு சுழற்சியும் குலைய (As All Six Seasonal Cycles Dwindle and Unravel)"
+      },
+      {
+        word: "அறமொடு அகத்தினில் கருணை ஊறும்",
+        meaning: "இயற்கைக்கான அறவுணர்வோடு மனித உள்ளத்தின் ஆழத்தில் உயிர்க்கருணை ஊற்றெடுக்கும் (Together With Moral Conscience, Compassion Wells Up Deep Within the Heart)"
+      },
+      {
+        word: "பண்பொடு பழனம் பேணின்",
+        meaning: "ஆணவமும் அவசரமும் நீக்கிப் பண்பாடும் பணிவும் கொண்டு வளமான மருதப் பழனத்தைப் பேணிக் காத்தால் (If Humanity Tends the Fertile Plains With Humble Grace and Stewardship)"
+      },
+      {
+        word: "மண்மடி மணக்க வைகறை விடியுமே",
+        meaning: "உயிர்மண்ணின் மடி மீண்டும் நறுமணம் கமழ, மருதத்தின் குளிர்ந்த வைகறைப் பொழுது புத்துயிரோடு விடியும் (As the Living Bosom of the Earth Regains Its Earthy Fragrance, Marutham's Dawn Breaks Anew)"
+      }
+    ],
+    tamilExplanation:
+      "மண்ணுக்குத் தேவையான இயற்கை ஓய்வும் மீட்புக் காலமும் வழங்காமல், அதிக விளைச்சல் வெறியாலும் வேதித் திணிப்பாலும் தொடர்ந்து பிழிந்ததால் மண்ணுரம் கெட்டு, பரந்த மருத வயல்வெளி தன் உயிர்த்தன்மை சுருங்கி ஒடுங்குகிறது (ஓய்வற உரம்கெட வயல்வெளி ஒடுங்க). பல தலைமுறைகளுக்கு உணவளித்த தாய்நிலம் இவ்வாறு களைத்துத் தளர்வதைக் கண்டு, அந்நிலத்தை உருவாக்கிய வளமான ஆற்றுவண்டல் மண்ணே அமைதியாக இரங்கி வருந்துகிறது (தாய்நிலம் தளர வண்டலும் இரங்கிடும்). காலநிலை மாற்றத்தால் மழையும் ஈரமும் குறைந்து, மருதத்துக்குரிய ஆறு பெரும்பொழுதுகளின் இயல்பான சுழற்சியும் குலைந்து போவதைக் காணும்போது (குறைபட அறுவகைப் பருவமும் குலைந்திட), மனிதனின் உள்ளத்தில் ஆழ்ந்த அறவுணர்வோடு மண்ணுக்கும் உயிர்களுக்குமான கருணையும் பரிவும் ஊற்றெடுக்கின்றன (அறமொடு அகத்தினில் கருணை ஊறும்). இத்தகைய மனத்திருப்பத்தோடு, தாய்நிலத்தின் முன் பணிவும் பண்பும் கொண்டு மருதப் பழனத்துக்கு இயற்கை ஓய்வும் உயிர்மீட்பும் தந்து பேணினால் (பண்பொடு பழனம் பேணின்), உயிர்ச்சத்து நிறைந்த மண்மடி மீண்டும் பசுமைப் புதுமணம் கமழுமாறு, மருத நிலத்தின் குளிர்ந்த வைகறைப் பொழுது நம்பிக்கையோடும் புத்துயிரோடும் விடியும் (மண்மடி மணக்க வைகறை விடியுமே).",
+    englishExplanation:
+      "Driven relentlessly without natural rest (Oyvara) until its living fertility fails (Uramkeda), the open alluvial plains droop and shrink in exhaustion (Vayalveli Odunga); as nourishing Mother-Earth grows weary (Thaaynilam Thalara), even the rich river-borne silt laments in quiet grief (Vandalum Irangidum). Watching all six dependable seasons dwindle and unravel (Kuraipada Aruvagai Paruvamum Kulaindhida), moral conscience (Aramodu) awakens—and deep compassion wells up inside the human heart (Agatthinil Karunai Oorum). If humanity tends the fertile plains (Pazhanam Penin) with humble grace and ecological stewardship (Panpodu), allowing living soil to rest and regenerate, the bosom of the Earth will breathe fresh earthy fragrance once more (Manmadi Manakka)—and Marutham's restorative pre-dawn will break anew (Vaigarai Vidiyume).",
+    greenThinking:
+      "Industrial agriculture treats fertile plains like an assembly line—forcing rapid, nonstop crop cycles with synthetic inputs while denying soil the fallow rest and organic renewal that nature's standard clock requires (ஓய்வற உரம்கெட வயல்வெளி ஒடுங்க). Over time, that forced pace strips microbial life from alluvial silt and leaves nourishing farmland fatigued (தாய்நிலம் தளர வண்டலும் இரங்கிடும்), just as climate warming throws all six seasonal windows out of sync (குறைபட அறுவகைப் பருவமும் குலைந்திட). Irangal invites us to stop seeing topsoil as dead dirt and recognize it as a living mother-matrix that sustains all human civilization. When quiet grief awakens moral conscience and compassion (அறமொடு அகத்தினில் கருணை ஊறும்), stewardship shifts from extraction to care: giving land seasonal rest, rebuilding organic humus, and honoring water cycles (பண்பொடு பழனம் பேணின்). Once living earth regains its fragrant vitality—the unmistakable petrichor of healthy soil—a new, cooler, life-giving dawn breaks over Marutham (மண்மடி மணக்க வைகறை விடியுமே).",
+    quoteTamil:
+      "ஓய்வற உரம்கெடத் தாய்நிலம் தளர்ந்து அறுவகைப் பருவமும் குலையும் துயரமே அகத்தில் அறமும் கருணையும் ஊறச்செய்யும்; பண்பொடு பழனத்தைப் பேணினால் மண்மடி மணக்க வைகறை மீண்டும் விடியும்.",
+    quoteEng:
+      "Let the quiet grief of exhausted plains and unraveling seasons awaken moral conscience and compassion within; tend the fertile earth with humble grace, and living soil will regain its fragrance as a fresh dawn breaks.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'விடியுமே' (Egara Eeru — evoking a fresh ecological dawn breaking over restored Marutham plains; 100% distinct from all 42 prior endings P-01 through P-42)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: ஓய்வற (கூவிளம்) | உரம்கெட (கருவிளம்) | வயல்வெளி (கருவிளம்) | ஒடுங்க (புளிமா)",
+          "L2: தாய்நிலம் (கூவிளம்) | தளர (புளிமா) | வண்டலும் (கூவிளம்) | இரங்கிடும் (கருவிளம்)",
+          "L3: குறைபட (கருவிளம்) | அறுவகைப் (கருவிளம்) | பருவமும் (கருவிளம்) | குலைந்திட (கருவிளம்)",
+          "L4: அறமொடு (கருவிளம்) | அகத்தினில் (கருவிளம்) | கருணை (புளிமா) | ஊறும் (தேமா)",
+          "L5: பண்பொடு (கூவிளம்) | பழனம் (புளிமா) | பேணின் (தேமா)",
+          "L6: மண்மடி (கூவிளம்) | மணக்க (புளிமா) | வைகறை (கூவிளம்) | விடியுமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: ஓய்வற / தாய்நிலம் | L3-L4: குறைபட / அறமொடு (Varukka Edugai) | L5-L6: பண்பொடு / மண்மடி",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: ஓய்வற/உரம்கெட/ஒடுங்க (triple) | L2: தாய்நிலம்/தளர | L3: குறைபட/குலைந்திட | L4: அறமொடு/அகத்தினில் | L5: பண்பொடு/பழனம்/பேணின் (triple) | L6: மண்மடி/மணக்க + வைகறை/விடியுமே (double paired)",
+        status: "PASS (All 6 lines)"
+      },
+      muthalPorulVerification: {
+        label: "Muthal Porul Verification",
+        land: "வயல்வெளி, தாய்நிலம், வண்டல், பழனம், மண்மடி (Fertile River Plains, Nourishing Mother-Earth, Alluvial Silt & Living Soil Bosom)",
+        season: "அறுவகைப் பருவமும் (All Six Seasons)",
+        time: "வைகறை (Pre-Dawn / Early Dawn)",
+        behavioralIrangal:
+          "Expresses exhausted soil lament, moral conscience, compassion, humble stewardship & ecological dawn purely through concrete action (தாய்நிலம் தளர வண்டலும் இரங்கிடும், அறமொடு அகத்தினில் கருணை ஊறும், பண்பொடு பழனம் பேணின், வைகறை விடியுமே)",
+        karupporulExclusion:
+          "Marutham's Karupporul elements (மருதம், காஞ்சி, வஞ்சி, தாமரை, குவளை, நாரை, நீர்நாய், அன்னம், எருமை, உழவர், செந்நெல், வெண்ணெல், கரும்பு, ஆறு, கிணறு, பொய்கை, ஏரி, மடை) cleanly reserved for P-48",
+        status: "PASS"
+      }
+    }
+  },
+
+
+/* --------------------------------------------------------------------------
+     POEM 44 — NEITHAL (SEASHORE & COASTAL REGION · MUTHAL PORUL · IRANGAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE 9-FIELD CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-44",
+      poemNumber: "பாடல் 44 (Poem 44)",
+      uripporul:
+        "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+      porulType: "முதற்பொருள் (Space & Time)",
+      tinai: "நெய்தல் (Seashore & Coastal Region)",
+      nilam:
+        "கடலும் கடல் சார்ந்த இடமும் — புணரி, மணற்கரை, நீர்வெளி, ஆழி, கடலெலாம் (Surging Ocean, Vast Sandy Shoreline, Boundless Marine Horizon & Deep Sea)",
+      perumpozhuthu: "ஆறு பெரும்பொழுதுகளும் — அறுவகைப் பருவமும் (All Six Seasons of the Year)",
+      sirupozhuthu: "எற்பாடு — எற்பகல் (Late Afternoon / Sunset — 2:00 PM to 6:00 PM)",
+      stamp:
+        "P-44 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · முதற்பொருள் (Space & Time) · நெய்தல் (Seashore & Coastal Region)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-44",
+    number: "44",
+    poemNumberLabel: "பாடல் 44 (Poem 44)",
+    tinaiKey: "neithal",
+    tinaiTamil: "நெய்தல்",
+    tinaiEng: "Neithal — Seashore & Coastal Region",
+    tinaiFull: "நெய்தல் (Seashore & Coastal Region)",
+    uripporul:
+      "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+    porul: "முதற்பொருள் (Space & Time)",
+    stamp:
+      "P-44 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · முதற்பொருள் (Space & Time) · நெய்தல் (Seashore & Coastal Region)",
+    nilam:
+      "கடலும் கடல் சார்ந்த இடமும் — புணரி, மணற்கரை, நீர்வெளி, ஆழி, கடலெலாம் (Surging Ocean, Vast Sandy Shoreline, Boundless Marine Horizon & Deep Sea)",
+    perumpozhuthu: "ஆறு பெரும்பொழுதுகளும் — அறுவகைப் பருவமும் (All Six Seasons of the Year)",
+    sirupozhuthu: "எற்பாடு — எற்பகல் (Late Afternoon / Sunset — 2:00 PM to 6:00 PM)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p44.jpg",
+    imageCaption:
+      "நிலம்: கடலும் கடல் சார்ந்த இடமும் (புணரி, மணற்கரை, நீர்வெளி, ஆழி, கடலெலாம்) · பெரும்பொழுது: ஆறு பெரும்பொழுதுகளும் · சிறுபொழுது: எற்பாடு — எற்பகல் (2:00 PM – 6:00 PM)",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "புணரியும் நெகிழியால் புகைமிகப் புழுங்கிட",
+      "மணற்கரை மறைய எற்பகல் இரங்கும்",
+      "நீர்வெளி அறுவகைப் பருவமும் நடுங்க",
+      "பார்மனம் பரிவொடு பணிவுற உருகும்",
+      "ஆழிமுன் அழிவினைத் தவிர்க்கின்",
+      "சூழலும் சமமுறக் கடலெலாம் தெளியுமே."
+    ],
+    transliteration: [
+      "Puṇariyum negizhiyāl pugaimigap puzhuṅgiḍa",
+      "Maṇaṟkarai maṟaiya eṟpagal iraṅgum",
+      "Nīrveḷi aṟuvagaip paruvamum naḍuṅga",
+      "Pārmaṉam parivoḍu paṇivuṟa urugum",
+      "Āzhimuṉ azhiviṉait thavirkkiṉ",
+      "Sūzhalum samamuṟak kaḍalelām theḷiyumē."
+    ],
+    glossary: [
+      {
+        word: "புணரியும் நெகிழியால் புகைமிகப் புழுங்கிட",
+        meaning:
+          "பரந்த கடலும் மனிதரின் நெகிழிக் கழிவுகளாலும் அதிகரிக்கும் கரிமப் புகையாலும் வெப்பத்தில் புழுங்கித் திணற (As Even the Vast Surging Ocean Chokes and Swelters Under Human Plastics & Intensifying Carbon-Smoke)"
+      },
+      {
+        word: "மணற்கரை மறைய",
+        meaning: "ஆக்கிரமிப்பாலும் கடல்மட்ட உயர்வாலும் பரந்த மணற்கரை அரித்து மறைய (As the Sandy Shoreline Recedes and Vanishes)"
+      },
+      {
+        word: "எற்பகல் இரங்கும்",
+        meaning: "நெய்தலின் கதிர் சாயும் பிற்பகல் எற்பாடுப் பொழுது ஆழ்ந்த துயரத்தில் இரங்கும் (Neithal's Sunset Hour Laments in Quiet Sorrow)"
+      },
+      {
+        word: "நீர்வெளி அறுவகைப் பருவமும் நடுங்க",
+        meaning:
+          "விரிந்த கடல்வெளியும் அதனைச் சார்ந்த ஆறு பெரும்பொழுதுகளின் கால ஒழுங்கும் சமநிலை குலைந்து நடுங்க (As the Marine Horizon and All Six Seasonal Rhythms Tremble Out of Balance)"
+      },
+      {
+        word: "பார்மனம் பரிவொடு பணிவுற உருகும்",
+        meaning:
+          "உலக மாந்தரின் நெஞ்சம் உயிர்ப்பரிவுடனும் இயற்கையின் பேருருவின் முன் பணிவுடனும் கரைந்து உருகும் (Humanity's Heart Across the World Melts in Empathy and Humility)"
+      },
+      {
+        word: "ஆழிமுன் அழிவினைத் தவிர்க்கின்",
+        meaning:
+          "எல்லையற்ற ஆழ்கடலின் முன் ஆணவம் களைந்து மனித அழிப்புச் செயல்களைத் தவிர்த்து நிறுத்தினால் (If, Standing Before the Vast Deep Sea, Humanity Halts Its Destructive Acts)"
+      },
+      {
+        word: "சூழலும் சமமுறக் கடலெலாம் தெளியுமே",
+        meaning:
+          "கடலோர உயிர்ச்சூழலும் மீண்டும் சமநிலை அடைய, கலங்கிய கடல் முழுவதும் தூய தெளிவு பெற்று ஒளிரும் (As the Coastal Ecosystem Regains Equilibrium, the Entire Ocean Clears Into Luminous Purity)"
+      }
+    ],
+    tamilExplanation:
+      "தொல்காப்பிய மரபில் இரங்கலின் தாயகமாகிய நெய்தலில், பரந்து விரிந்த புணரிக் கடல் மனிதன் கொட்டும் நெகிழிக் கழிவுகளாலும் வளிமண்டலத்தில் மிகும் கரிமப் புகைவெப்பத்தாலும் மூச்சுத்திணறிப் புழுங்கும்போது (புணரியும் நெகிழியால் புகைமிகப் புழுங்கிட), கடல்மட்ட உயர்வாலும் கடற்கரை ஆக்கிரமிப்பாலும் பரந்த மணற்கரை மெள்ள அரித்து மறைவதைக் கண்டு நெய்தலுக்குரிய கதிர் மறையும் எற்பகல் பொழுதே மௌனமாய் இரங்கி வருந்துகிறது (மணற்கரை மறைய எற்பகல் இரங்கும்). கடலும் வானும் இணைந்து நடத்தும் நீர்வெளியும் அதன் ஆறு பெரும்பொழுதுகளின் பருவ ஒழுங்கும் தம் இயல்பு தவறி நடுங்குவதைக் காணும்போது (நீர்வெளி அறுவகைப் பருவமும் நடுங்க), உலக மாந்தரின் உள்ளமாகிய பார்மனம் கடலின் பேராழத்தின் முன் பணிவுற்று, உயிர்ப்பரிவோடு ஆழ்ந்த அறவுணர்வில் கரைந்து உருகுகிறது (பார்மனம் பரிவொடு பணிவுற உருகும்). இத்தகைய மனத்திருப்பத்தோடு, எல்லையற்ற ஆழியின் முன் அடக்கத்துடன் நின்று நெகிழி, கழிவு, கரிம உமிழ்வு முதலிய அழிப்புச் செயல்களை மனிதன் தவிர்த்து நிறுத்தினால் (ஆழிமுன் அழிவினைத் தவிர்க்கின்), சிதைந்த நெய்தல் கடலோரச் சூழல் மீண்டும் இயற்கைச் சமநிலையை எட்டி, கலங்கிய கடலெலாம் தன் பண்டைய தூய்மையோடு தெளிந்து ஒளிரும் (சூழலும் சமமுறக் கடலெலாம் தெளியுமே).",
+    englishExplanation:
+      "As even the vast surging ocean (Punariyum) chokes and swelters (Puzhungida) under human plastics (Negizhiyal) and mounting carbon-smoke (Pugaimiga), and the broad sandy shoreline steadily recedes and vanishes (Manarkarai Maraiya), Neithal's sunset hour—classical home of Irangal—laments in quiet grief (Erpagal Irangum). Watching the marine horizon (Neerveli) and all six dependable coastal seasons tremble out of rhythm (Aruvagai Paruvamum Nadunga), the collective heart of humanity (Paarmanam) melts in remorse, awakened empathy (Parivodu), and humility (Panivura Urugum). If, standing humble before the vastness of the deep sea (Aazhimun), humanity halts its destructive pollution and warming deeds (Azhivinaith Thavirkkin), the coastal ecosystem will settle back into equilibrium (Soozhalum Samamura)—and the entire ocean will clear into luminous purity once more (Kadalelaam Theliyume).",
+    greenThinking:
+      "In Tolkappiyam, Neithal is the original home of Irangal—standing at sunset before a boundless ocean that makes human ego look tiny. Yet modern industrial hubris has treated the sea as an infinite sink, flooding marine waters with millions of tons of plastics while pumping greenhouse heat into ocean depths (புணரியும் நெகிழியால் புகைமிகப் புழுங்கிட). Rising seas, warming currents, and coastal sand-stripping erase shorelines (மணற்கரை மறைய) and destabilize all six ocean-driven monsoon and wind seasons (நீர்வெளி அறுவகைப் பருவமும் நடுங்க). True Irangal transforms despair at the water's edge into humility before planetary vastness and awakened moral conscience (பார்மனம் பரிவொடு பணிவுற உருகும்). The sea possesses immense self-healing power once we stop overwhelming it: halting single-use plastics, ending toxic marine dumping, protecting sandy coastlines, and cutting carbon emissions (ஆழிமுன் அழிவினைத் தவிர்க்கின்) gives the coastal ecosystem space to rebalance and allows Earth's troubled oceans to clear back into life-sustaining purity (சூழலும் சமமுறக் கடலெலாம் தெளியுமே).",
+    quoteTamil:
+      "நெகிழியாலும் புகையாலும் புணரி புழுங்கி மணற்கரை மறையும் எற்பகல் இரங்கலே பார்மனத்தைப் பரிவொடு உருக்கும்; ஆழிமுன் அழிவினைத் தவிர்த்தால் சூழலும் சமமுற்றுக் கடலெலாம் தெளியும்.",
+    quoteEng:
+      "Let the sunset lament of plastic-choked seas and receding shores melt the world's heart into empathy and humility; halt destructive harm before the boundless ocean, and coastal balance and marine clarity will return.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'தெளியுமே' (Egara Eeru — evoking troubled, polluted seas clearing back into crystal-pure balance; 100% distinct from all 43 prior endings P-01 through P-43)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: புணரியும் (கருவிளம்) | நெகிழியால் (கருவிளம்) | புகைமிகப் (கருவிளம்) | புழுங்கிட (கருவிளம்)",
+          "L2: மணற்கரை (கருவிளம்) | மறைய (புளிமா) | எற்பகல் (கூவிளம்) | இரங்கும் (புளிமா)",
+          "L3: நீர்வெளி (கூவிளம்) | அறுவகைப் (கருவிளம்) | பருவமும் (கருவிளம்) | நடுங்க (புளிமா)",
+          "L4: பார்மனம் (கூவிளம்) | பரிவொடு (கருவிளம்) | பணிவுற (கருவிளம்) | உருகும் (புளிமா)",
+          "L5: ஆழிமுன் (கூவிளம்) | அழிவினைத் (கருவிளம்) | தவிர்க்கின் (புளிமா)",
+          "L6: சூழலும் (கூவிளம்) | சமமுறக் (கருவிளம்) | கடலெலாம் (கருவிளம்) | தெளியுமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: புணரியும் / மணற்கரை | L3-L4: நீர்வெளி / பார்மனம் | L5-L6: ஆழிமுன் / சூழலும் (Varukka Edugai)",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: புணரியும்/புகைமிகப்/புழுங்கிட (triple) | L2: மணற்கரை/மறைய | L3: நீர்வெளி/நடுங்க | L4: பார்மனம்/பரிவொடு/பணிவுற (triple) | L5: ஆழிமுன்/அழிவினைத் | L6: சூழலும்/சமமுறக்",
+        status: "PASS (All 6 lines)"
+      },
+      muthalPorulVerification: {
+        label: "Muthal Porul Verification",
+        land: "புணரி, மணற்கரை, நீர்வெளி, ஆழி, கடலெலாம் (Surging Ocean, Vast Sandy Shoreline, Boundless Marine Horizon & Deep Sea)",
+        season: "அறுவகைப் பருவமும் (All Six Seasons)",
+        time: "எற்பகல் (Late Afternoon / Sunset)",
+        behavioralIrangal:
+          "Expresses coastal lament, humility before ocean vastness, awakened empathy & marine renewal purely through concrete action (மணற்கரை மறைய எற்பகல் இரங்கும், பார்மனம் பரிவொடு பணிவுற உருகும், ஆழிமுன் அழிவினைத் தவிர்க்கின், கடலெலாம் தெளியுமே)",
+        karupporulExclusion:
+          "Neithal's Karupporul elements (கண்டல், புன்னை, ஞாழல், தாழை, நெய்தல், முண்டகம், உவர்க்கழி, மணற்கிணறு, சுறா, முதலை, நண்டு, அன்றில், குருகு, கடற்காகம், பரதவர், நுளையர், மீன், அளம்) cleanly reserved for P-49",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 45 — PALAI (ARID DRYLANDS & WASTELAND · MUTHAL PORUL · IRANGAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE 9-FIELD CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-45",
+      poemNumber: "பாடல் 45 (Poem 45)",
+      uripporul:
+        "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+      porulType: "முதற்பொருள் (Space & Time)",
+      tinai: "பாலை (Arid Drylands & Wasteland)",
+      nilam:
+        "சுரமும் சுரம் சார்ந்த இடமும் — தணல்வெளி, மணல்வெளி, பாழ்வெளி, நிலமெலாம் (Blazing Arid Expanses, Sun-Baked Desert Sands & Spreading Wasteland)",
+      perumpozhuthu:
+        "இளவேனில், முதுவேனில், பின்பனி — வேனிலும், பின்பனி (Early & Peak Summer and Late-Winter Dew)",
+      sirupozhuthu: "நண்பகல் (Midday / High Noon — 10:00 AM to 2:00 PM)",
+      stamp:
+        "P-45 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · முதற்பொருள் (Space & Time) · பாலை (Arid Drylands & Wasteland)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-45",
+    number: "45",
+    poemNumberLabel: "பாடல் 45 (Poem 45)",
+    tinaiKey: "palai",
+    tinaiTamil: "பாலை",
+    tinaiEng: "Palai — Arid Drylands & Wasteland",
+    tinaiFull: "பாலை (Arid Drylands & Wasteland)",
+    uripporul:
+      "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+    porul: "முதற்பொருள் (Space & Time)",
+    stamp:
+      "P-45 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · முதற்பொருள் (Space & Time) · பாலை (Arid Drylands & Wasteland)",
+    nilam:
+      "சுரமும் சுரம் சார்ந்த இடமும் — தணல்வெளி, மணல்வெளி, பாழ்வெளி, நிலமெலாம் (Blazing Arid Expanses, Sun-Baked Desert Sands & Spreading Wasteland)",
+    perumpozhuthu:
+      "இளவேனில், முதுவேனில், பின்பனி — வேனிலும், பின்பனி (Early & Peak Summer and Late-Winter Dew)",
+    sirupozhuthu: "நண்பகல் (Midday / High Noon — 10:00 AM to 2:00 PM)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p45.jpg",
+    imageCaption:
+      "நிலம்: சுரமும் சுரம் சார்ந்த இடமும் (தணல்வெளி, மணல்வெளி, பாழ்வெளி, நிலமெலாம்) · பெரும்பொழுது: இளவேனில், முதுவேனில், பின்பனி · சிறுபொழுது: நண்பகல் (10:00 AM – 2:00 PM)",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "தணல்வெளி தகிக்க வேனிலும் தவித்திட",
+      "மணல்வெளி மயங்க நண்பகல் இரங்கும்",
+      "பின்பனி குறையப் பாழ்வெளி படர",
+      "மென்மனம் கசிந்து மானுடம் பணியும்",
+      "ஆசை வேரொடு அடக்கின்",
+      "நேசமாய் நிலமெலாம் நனைந்திடக் குளிருமே."
+    ],
+    transliteration: [
+      "Thaṇalveḷi thagikka vēṉilum thavitthiḍa",
+      "Maṇalveḷi mayaṅga naṇpagal iraṅgum",
+      "Piṉpaṉi kuṟaiyap pāzhveḷi paḍara",
+      "Meṉmaṉam kasindhu māṉuḍam paṇiyum",
+      "Āsai vēroḍu aḍakkiṉ",
+      "Nēsamāy nilamelām naṉaindhiḍak kuḷirumē."
+    ],
+    glossary: [
+      {
+        word: "தணல்வெளி தகிக்க",
+        meaning: "நெருப்புத் தணல்போல் சுடும் பாலைவெளி எரிந்து தகிக்க (As the Ember-Hot Arid Expanse Blazes)"
+      },
+      {
+        word: "வேனிலும் தவித்திட",
+        meaning: "இளவேனில்-முதுவேனில் கோடைப் பருவமே தன் இயல்பு தாண்டிய வெப்பத்தில் தவிக்க (Even Summer Itself Languishes Under Excess Heat)"
+      },
+      {
+        word: "மணல்வெளி மயங்க",
+        meaning: "பரந்த மணல்வெளி கானல்நீர் அனலில் மயங்கிச் சுழல (As the Vast Sandy Desert Reels in Heat-Mirage Haze)"
+      },
+      {
+        word: "நண்பகல் இரங்கும்",
+        meaning: "பாலையின் உச்சி நண்பகல் பொழுதே உயிர்நிலையின் துயரம் கண்டு இரங்கும் (Even High Noon Laments in Quiet Sorrow)"
+      },
+      {
+        word: "பின்பனி குறையப் பாழ்வெளி படர",
+        meaning: "குளிரூட்டும் பின்பனி சுருங்கி, உயிர்ப்பற்ற பாழ்வெளி எங்கும் படர்ந்து விரிய (As Late-Winter Dew Dwindles and Barren Wasteland Spreads)"
+      },
+      {
+        word: "மென்மனம் கசிந்து மானுடம் பணியும்",
+        meaning:
+          "மென்மையான மனித நெஞ்சம் உயிர்ப்பரிவில் கசிந்துருகி, இயற்கையின் பேருருவின் முன் மானுடம் பணிவுடன் தலைவணங்கும் (Its Tender Heart Melting in Empathy, Humanity Bows in Humility)"
+      },
+      {
+        word: "ஆசை வேரொடு அடக்கின்",
+        meaning: "இயற்கையைச் சுரண்டும் எல்லை மீறிய பேராசையை வேரோடு களைந்து அடக்கினால் (If Humanity Curbs Its Destructive Greed Down to the Very Root)"
+      },
+      {
+        word: "நேசமாய் நிலமெலாம் நனைந்திடக் குளிருமே",
+        meaning:
+          "புவியுடனான ஆழ்ந்த நேசத்தால் மழையும் பனியும் திரும்பி, வறண்ட நிலமெலாம் ஈரத்தில் நனைந்து மீண்டும் குளிர்ச்சி பெறும் (Through Loving Kinship With Earth, Parched Lands Drink Renewing Moisture and Grow Cool Anew)"
+      }
+    ],
+    tamilExplanation:
+      "தணல்போல் கொதிக்கும் பாலைவெளி அளவு கடந்து தகிக்கும்போது, அதன் இயல்பான கோடைப் பருவமான வேனிலே தாங்க இயலாது தவிக்கிறது (தணல்வெளி தகிக்க வேனிலும் தவித்திட). கானல் வெப்பத்தில் பரந்த மணல்வெளி மயங்கி நிற்கும் அவலத்தைக் கண்டு, பாலைக்குரிய உச்சி நண்பகல் பொழுதே மௌனமாக இரங்கி வருந்துகிறது (மணல்வெளி மயங்க நண்பகல் இரங்கும்). இரவில் சிறு குளிர்ச்சி தந்து காத்துவந்த பின்பனிப் பருவம் நாளுக்கு நாள் குறையவும், வளநிலங்கள் வறண்டு பாழ்வெளியாய்ப் படர்ந்து விரியவும் காணும்போது (பின்பனி குறையப் பாழ்வெளி படர), மனிதனின் உள்ளத்தில் ஆணவம் கரைந்து மென்மனம் பரிவில் கசிந்துருக, இயற்கையின் பேரளவின் முன் மானுடம் பணிவுடன் தலைவணங்குகிறது (மென்மனம் கசிந்து மானுடம் பணியும்). அத்தகைய அறவுணர்வோடு, புவியைப் பாலையாக்கும் கட்டற்ற பேராசையை வேரோடு களைந்து அடக்கினால் (ஆசை வேரொடு அடக்கின்), இயற்கையுடனான ஆழ்ந்த நேசத்தால் பருவமழையும் பனியும் மீண்டு வந்து, வெப்பம் தகித்த நிலமெலாம் ஈரத்தில் நனைந்து மீண்டும் குளிர்ச்சியும் உயிர்ப்பும் பெறும் (நேசமாய் நிலமெலாம் நனைந்திடக் குளிருமே).",
+    englishExplanation:
+      "As the ember-hot arid expanse blazes (Thanalveli Thagikka) until even summer itself languishes under unnatural heat (Venilum Thavitthida), and the vast sandy desert reels in shimmering mirage-haze (Manalveli Mayanga), even Palai's scorching high noon laments in quiet sorrow (Nanpagal Irangum). Watching cooling late-winter dew dwindle (Pinpani Kuraiya) while barren wasteland spreads across the horizon (Paazhveli Padara), arrogance dissolves: its tender heart melting in empathy (Menmanam Kasindhu), humanity bows in humility before Earth's vastness (Maanudam Paniyum). If humanity curbs its extractive greed down to the very root (Aasai Verodu Adakkin), loving kinship with the planet (Nesamaay) will invite returning rain and dew—so parched lands drink renewing moisture and grow cool once more (Nilamelaam Nanaindhidak Kulirume).",
+    greenThinking:
+      "Classical Tamil insight reminds us that Palai is nature's starkest mirror: whenever human excess strips hills, forests, and plains of moisture, Earth reveals the unforgiving face of wasteland (தணல்வெளி தகிக்க வேனிலும் தவித்திட / மணல்வெளி மயங்க நண்பகல் இரங்கும்). Standing before expanding deserts as cooling late-winter dew retreats (பின்பனி குறையப் பாழ்வெளி படர), technology without conscience cannot save us—only Irangal (இரங்கல்): letting quiet grief soften human hardness into empathy and humility before planetary limits (மென்மனம் கசிந்து மானுடம் பணியும்). Because modern desertification and runaway heatwaves grow from the root of limitless consumption and fossil-fuel greed, lasting climate healing requires uprooting excess itself (ஆசை வேரொடு அடக்கின்). When humanity trades domination for loving kinship with Earth—halting deforestation, cutting emissions, and restoring watersheds—even scorched drylands can absorb moisture again, cool down, and rejoin the living cycle (நேசமாய் நிலமெலாம் நனைந்திடக் குளிருமே).",
+    quoteTamil:
+      "தணல்வெளி தகித்துப் பின்பனி குறையப் பாழ்வெளி படரும் காட்சியே மென்மனம் கசிந்து மானுடத்தைப் பணியச்செய்யும்; ஆசையை வேரோடு அடக்கினால் நேசமாய் நிலமெலாம் நனைந்து குளிரும்.",
+    quoteEng:
+      "Let the lament of blazing sands and retreating dew melt human arrogance into empathy and humility; uproot limitless greed, and through loving kinship with Earth, even parched lands will drink moisture and grow cool again.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'குளிருமே' (Egara Eeru — evoking scorched drylands drinking moisture and growing cool anew; 100% distinct from all 44 prior endings P-01 through P-44)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: தணல்வெளி (கருவிளம்) | தகிக்க (புளிமா) | வேனிலும் (கூவிளம்) | தவித்திட (கருவிளம்)",
+          "L2: மணல்வெளி (கருவிளம்) | மயங்க (புளிமா) | நண்பகல் (கூவிளம்) | இரங்கும் (புளிமா)",
+          "L3: பின்பனி (கூவிளம்) | குறையப் (புளிமா) | பாழ்வெளி (கூவிளம்) | படர (புளிமா)",
+          "L4: மென்மனம் (கூவிளம்) | கசிந்து (புளிமா) | மானுடம் (கூவிளம்) | பணியும் (புளிமா)",
+          "L5: ஆசை (தேமா) | வேரொடு (கூவிளம்) | அடக்கின் (புளிமா)",
+          "L6: நேசமாய் (கூவிளம்) | நிலமெலாம் (கருவிளம்) | நனைந்திடக் (கருவிளம்) | குளிருமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: தணல்வெளி / மணல்வெளி (plus triple -வெளி echo across L1-L3) | L3-L4: பின்பனி / மென்மனம் | L5-L6: ஆசை / நேசமாய் (Varukka Edugai)",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: தணல்வெளி/தகிக்க/தவித்திட (triple) | L2: மணல்வெளி/மயங்க | L3: பின்பனி/பாழ்வெளி/படர (triple) | L4: மென்மனம்/மானுடம் | L5: ஆசை/அடக்கின் | L6: நேசமாய்/நிலமெலாம்/நனைந்திடக் (triple)",
+        status: "PASS (All 6 lines)"
+      },
+      muthalPorulVerification: {
+        label: "Muthal Porul Verification",
+        land: "தணல்வெளி, மணல்வெளி, பாழ்வெளி, நிலமெலாம் (Blazing Arid Expanses, Sun-Baked Desert Sands & Spreading Wasteland)",
+        season: "வேனிலும், பின்பனி (Early & Peak Summer and Late-Winter Dew)",
+        time: "நண்பகல் (Midday / High Noon)",
+        behavioralIrangal:
+          "Expresses arid lament, humility before vastness, uprooting greed & cooling renewal purely through concrete action (மணல்வெளி மயங்க நண்பகல் இரங்கும், மென்மனம் கசிந்து மானுடம் பணியும், ஆசை வேரொடு அடக்கின், நிலமெலாம் நனைந்திடக் குளிருமே)",
+        karupporulExclusion:
+          "Palai's Karupporul elements (இலுப்பை, ஓமை, பாலை tree, குரவம், பாதிரி, மராஅம், சுனை, கிணறு, செந்நாய், களிறு, கழுகு, பருந்து, புறா, எயினர், மறவர்) cleanly reserved for P-50",
+        status: "PASS"
+      }
+    }
+  },
+
+
+
+/* ==========================================================================
+     SECTION 5B — IRANGAL × KARUPPORUL (P-46 TO P-50)
+     ========================================================================== */
+
+  /* --------------------------------------------------------------------------
+     POEM 46 — KURINJI (MOUNTAINS · KARUPPORUL · IRANGAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE KARUPPORUL CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-46",
+      poemNumber: "பாடல் 46 (Poem 46)",
+      uripporul:
+        "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+      porulType: "கருப்பொருள் (Natural & Cultural Elements)",
+      tinai: "குறிஞ்சி (Mountains)",
+      deity: "சேயோன் / முருகன் (Seyon / Murugan — Guardian of living highland beauty & harmony)",
+      water: "அருவி நீர், சுனை நீர் — அருவிநீர் (Mountain waterfalls & headwater springs)",
+      trees: "மூங்கில், சந்தனம், வேங்கை, அகில், தேக்கு (Bamboo, Sandalwood, Kino, Eaglewood, Teak)",
+      flowers: "காந்தள், குறிஞ்சி (Glory Lily, 12-Year Kurinji)",
+      fauna:
+        "கரடி, யானை, புலி, சிங்கம் — கரடியும், களிறொடு (Mountain Bear, Bull Elephant, Tiger, Lion)",
+      birds: "கிளி, மயில் — கிளியினம், மயிலொடு (Flocks of Parrots, Peacock)",
+      people: "குறவர், குறத்தியர், வெற்பன் — குறவரும் (Hill Stewards)",
+      food: "தினை, மலைநெல், தேன் (Foxtail Millet, Hill Paddy, Wild Honey)",
+      stamp:
+        "P-46 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · கருப்பொருள் (Natural & Cultural Elements) · குறிஞ்சி (Mountains)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-46",
+    number: "46",
+    poemNumberLabel: "பாடல் 46 (Poem 46)",
+    tinaiKey: "kurinji",
+    tinaiTamil: "குறிஞ்சி",
+    tinaiEng: "Kurinji — Mountains",
+    tinaiFull: "குறிஞ்சி (Mountains)",
+    uripporul:
+      "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+    porul: "கருப்பொருள் (Natural & Cultural Elements)",
+    stamp:
+      "P-46 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · கருப்பொருள் (Natural & Cultural Elements) · குறிஞ்சி (Mountains)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p46.jpg",
+    imageCaption:
+      "கருப்பொருள் · நீர்: அருவிநீர் · மரம் & பூ: மூங்கில், சந்தனம், வேங்கை, காந்தள், குறிஞ்சி · விலங்கு & பறவை: கரடி, களிறு, கிளியினம், மயில் · மக்கள் & உணவு: குறவரும், தினை, தேன்",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "மூங்கில் சந்தனம் மணமற இரங்க",
+      "வேங்கை காந்தளும் வளமற உதிர்ந்திடும்",
+      "கரடியும் களிறொடு கிளியினம் கலங்கிட",
+      "பரிவொடு குறவரும் பணிவுற உருகுவர்",
+      "அறிவொடு அருவிநீர் அணைத்திடின்",
+      "குறிஞ்சியும் மயிலொடு குரலெழ இசைக்குமே."
+    ],
+    transliteration: [
+      "Mūṅgil sandhaṉam maṇamaṟa iraṅga",
+      "Vēṅgai kāndhaḷum vaḷamaṟa udhirndhiḍum",
+      "Karaḍiyum kaḷiṟoḍu kiḷiyiṉam kalaṅgiḍa",
+      "Parivoḍu kuṟavarum paṇivuṟa uruguvar",
+      "Aṟivoḍu aruvinīr aṇaitthiḍiṉ",
+      "Kuṟiñjiyum mayiloḍu kural'ezha isaikkumē."
+    ],
+    glossary: [
+      {
+        word: "மூங்கில் சந்தனம் மணமற இரங்க",
+        meaning: "குறிஞ்சியின் மூங்கில் புதர்களும் சந்தன மரங்களும் தம் நறுமணம் அற்று அமைதியில் இரங்கி வருந்த (As Highland Bamboo and Sandalwood Lament in Quiet Grief, Stripped of Fragrance)"
+      },
+      {
+        word: "வேங்கை காந்தளும் வளமற உதிர்ந்திடும்",
+        meaning: "பொன்மலர் வேங்கையும் காந்தள் மலர்களும் உயிர்வளம் குன்றி உதிர்ந்து விழும் (Golden Kino and Glory Lilies Shed Away, Stripped of Vitality)"
+      },
+      {
+        word: "கரடியும் களிறொடு கிளியினம் கலங்கிட",
+        meaning: "மலைக்கரடிகளும் ஆண் யானைகளும் கிளிக்கூட்டங்களும் வாழிடம் சிதைந்து மனங்கலங்கித் தவிக்க (As Mountain Bears Alongside Bull Elephants and Flocks of Parrots Grow Deeply Distressed)"
+      },
+      {
+        word: "பரிவொடு குறவரும் பணிவுற உருகுவர்",
+        meaning: "மலைவாழ் உயிர்களின் துயர் கண்டு ஆழ்ந்த பரிவுடனும் இயற்கையின் முன் பணிவுடனும் குறவர் பெருமக்கள் உள்ளம் உருகுவார்கள் (Moved by Deep Empathy, the Hill Stewards Bow in Humility and Melt in Remorse)"
+      },
+      {
+        word: "அறிவொடு அருவிநீர் அணைத்திடின்",
+        meaning: "சூழல் அறவுணர்வுடனும் அறிவுடனும் குறிஞ்சியின் அருவி நீரையும் காட்டையும் அன்பாய் அணைத்துக் காத்தால் (If, With Awakened Ecological Conscience, Humanity Cherishes and Protects the Mountain Waterfalls)"
+      },
+      {
+        word: "குறிஞ்சியும் மயிலொடு குரலெழ இசைக்குமே",
+        meaning: "குறிஞ்சி மலர்மலையும் ஆடும் மயில்களும் ஒன்றிணைந்து மீண்டும் உயிர்க்குரல் எழுப்பி இசைக்கும் (Kurinji's Living Highlands Alongside Its Peacocks Will Raise Their Voices and Sing in Harmony Anew)"
+      }
+    ],
+    tamilExplanation:
+      "குறிஞ்சி மலைக்காட்டின் இயற்கை இசைக்கருவியான மூங்கிலும், மலைக்கே நறுமணம் சேர்க்கும் சந்தன மரங்களும், அகிலும் தேக்கும் சூழல் சிதைவால் தம் இயற்கை மணம் அற்று அமைதியில் இரங்கி வருந்தும்போது (மூங்கில் சந்தனம் மணமற இரங்க), மலைச்சரிவுகளை ஒளிரச்செய்யும் வேங்கை மலர்களும் காந்தள் பூக்களும் உயிர்வளம் குன்றிப் பூவோடு உதிர்ந்து விழுகின்றன (வேங்கை காந்தளும் வளமற உதிர்ந்திடும்). மரமும் மலரும் வாடியதால் உணவும் நிழலும் அற்று, குறிஞ்சியின் கரடிகளும் வலிமை மிக்க களிறு யானைகளும் கிளிக்கூட்டங்களும் தம் இயல்பு நிலை குலைந்து கலங்கித் தவிக்கின்றன (கரடியும் களிறொடு கிளியினம் கலங்கிட). இவ்வாறு தம்மோடு இணைந்து வாழ்ந்த பல்லுயிர்கள் தவிப்பதைக் காணும்போது, காட்டின் பேராற்றலின் முன் பணிவுற்று, ஆழ்ந்த உயிர்ப்பரிவோடு குறவர் மக்களும் மானுட நெஞ்சமும் கரைந்து உருகுகின்றனர் (பரிவொடு குறவரும் பணிவுற உருகுவர்). இத்தகைய இரங்கலால் விழித்தெழுந்த அறவுணர்வோடும் சூழல் அறிவோடும் மலையின் உயிர்நாடியான அருவிநீரையும் சுனைகளையும் மரமலர்ச் சூழலையும் அன்புடன் அணைத்துப் பேணிக் காத்தால் (அறிவொடு அருவிநீர் அணைத்திடின்), மீண்டும் தழைத்தெழும் குறிஞ்சி மலைமலர்களும் ஆடும் மயில்களும் மூங்கிலோசையும் அருவியொலியும் ஒன்றுகூடி உயிர்க்குரல் எழுப்பி இனிமையாக இசைக்கும் (குறிஞ்சியும் மயிலொடு குரலெழ இசைக்குமே).",
+    englishExplanation:
+      "When Kurinji's whispering bamboo (Moongil) and fragrant sandalwood (Sandhanam) lament in quiet sorrow—stripped of their living scent (Manamara Iranga)—golden kino (Vengai) and glory lilies (Kaanthalum) lose vitality and shed away (Valamara Udhirndhidum). As mountain bears (Karadiyum), mighty bull elephants (Kalirodu), and flocks of hill parrots (Kiliyinam) fall into bewildered distress across degraded slopes (Kalangida), the hill stewards themselves—moved by deep empathy (Parivodu)—bow in humility before the forest's vastness and melt in remorse (Kuravarum Panivura Uruguvar). Yet if humanity responds with awakened moral wisdom (Arivodu), embracing and safeguarding the mountain waterfalls and headwater springs (Aruvineer Anaitthidin), twelve-year Kurinji alongside dancing peacocks (Kurinjiyum Mayilodu) will lift their living voices and sing in highland symphony once more (Kural'ezha Isaikkume).",
+    greenThinking:
+      "Every intact mountain forest has a living voice—wind humming through bamboo, waterfalls echoing off granite, parrots calling across canopies, and peacocks heralding mist. When deforestation, timber extraction, and watershed disruption silence those elements, Kurinji's Karupporul itself enters Irangal: trees lose their fragrance (மூங்கில் சந்தனம் மணமற இரங்க), iconic blooms drop prematurely (வேங்கை காந்தளும் வளமற உதிர்ந்திடும்), and bears, elephants, and birds wander disoriented through fragmented corridors (கரடியும் களிறொடு கிளியினம் கலங்கிட). This is what ecologists call the grief of an emptying soundscape. Indigenous hill stewards and conscientious citizens who truly listen feel that silence as a moral call—melting arrogance into humility and empathy (பரிவொடு குறவரும் பணிவுற உருகுவர்). Renewal begins the moment ecological awareness turns into protective embrace of headwater waterfalls, springs, and native highland forests (அறிவொடு அருவிநீர் அணைத்திடின்)—restoring not just trees, but the entire living chorus of Kurinji (குறிஞ்சியும் மயிலொடு குரலெழ இசைக்குமே).",
+    quoteTamil:
+      "மூங்கிலும் சந்தனமும் மணமற இரங்கி, கரடியொடு களிறும் கிளியும் கலங்கும் துயரமே பரிவும் பணிவும் உருக்கும்; அறிவொடு அருவிநீரை அணைத்துக் காத்தால் குறிஞ்சியும் மயிலொடு குரலெழ இசைக்கும்.",
+    quoteEng:
+      "When fragrance-stripped bamboo and sandalwood lament and bears, elephants, and parrots grow distressed, empathy melts human pride into humility; cherish mountain waterfalls with awakened wisdom, and Kurinji and its peacocks will sing anew.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'இசைக்குமே' (Egara Eeru — evoking Kurinji's restored acoustic biodiversity and classical Kurinjippan highland music; 100% distinct from all 45 prior endings P-01 through P-45)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: மூங்கில் (தேமா) | சந்தனம் (கூவிளம்) | மணமற (கருவிளம்) | இரங்க (புளிமா)",
+          "L2: வேங்கை (தேமா) | காந்தளும் (கூவிளம்) | வளமற (கருவிளம்) | உதிர்ந்திடும் (கருவிளம்)",
+          "L3: கரடியும் (கருவிளம்) | களிறொடு (கருவிளம்) | கிளியினம் (கருவிளம்) | கலங்கிட (கருவிளம்)",
+          "L4: பரிவொடு (கருவிளம்) | குறவரும் (கருவிளம்) | பணிவுற (கருவிளம்) | உருகுவர் (கருவிளம்)",
+          "L5: அறிவொடு (கருவிளம்) | அருவிநீர் (கருவிளம்) | அணைத்திடின் (கருவிளம்)",
+          "L6: குறிஞ்சியும் (கருவிளம்) | மயிலொடு (கருவிளம்) | குரலெழ (கருவிளம்) | இசைக்குமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: மூங்கில் / வேங்கை | L3-L4: கரடியும் / பரிவொடு (Varukka Edugai) | L5-L6: அறிவொடு / குறிஞ்சியும்",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: மூங்கில்/மணமற | L2: வேங்கை/வளமற | L3: கரடியும்/களிறொடு/கிளியினம்/கலங்கிட (quadruple) | L4: பரிவொடு/பணிவுற | L5: அறிவொடு/அருவிநீர்/அணைத்திடின் (triple) | L6: குறிஞ்சியும்/குரலெழ",
+        status: "PASS (All 6 lines)"
+      },
+      karupporulVerification: {
+        label: "Karupporul Verification",
+        waterAndFlora: "அருவிநீர், மூங்கில், சந்தனம், வேங்கை, காந்தள், குறிஞ்சி",
+        faunaAndBirds: "கரடி, களிறு, கிளியினம், மயில்",
+        peopleAndFood: "குறவரும்",
+        behavioralIrangal:
+          "Expresses highland lament, wildlife distress, empathy, humility & acoustic renewal purely through concrete action (மணமற இரங்க, வளமற உதிர்ந்திடும், கிளியினம் கலங்கிட, பரிவொடு குறவரும் பணிவுற உருகுவர், அறிவொடு அருவிநீர் அணைத்திடின், குறிஞ்சியும் மயிலொடு குரலெழ இசைக்குமே)",
+        muthalPorulExclusion:
+          "Kurinji's space/time markers (யாமம், கூதிர், முன்பனி, நெடுவரை, சாரல்) cleanly reserved for P-01, P-11, P-21, P-31 & P-41",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 47 — MULLAI (FORESTS & PASTORAL LANDS · KARUPPORUL · IRANGAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE KARUPPORUL CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-47",
+      poemNumber: "பாடல் 47 (Poem 47)",
+      uripporul:
+        "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+      porulType: "கருப்பொருள் (Natural & Cultural Elements)",
+      tinai: "முல்லை (Forests & Pastoral Lands)",
+      deity: "மாயோன் / திருமால் (Maayon / Thirumal — Guardian of living woodland grace & pastoral kinship)",
+      water: "காட்டாறு — கான்புனல் (Jungle streams & woodland rivulets)",
+      trees: "குருந்தம், கொன்றை, காயா (Wild Lime, Golden Shower, Ironwood)",
+      flowers: "முல்லை, தோன்றி, பிடவம் (Wild Jasmine, Crimson Lily, Pidavam)",
+      fauna: "முயல், மான், புலி, ஆனிரை — முயலினம் (Woodland Hares, Deer, Tiger, Cattle Herds)",
+      birds: "மயில், காட்டுக்கோழி — மடமயில் (Graceful Peacocks, Jungle Fowl)",
+      people:
+        "இடையர், ஆயர், ஆய்ச்சியர் — இடையரும், இசை, தொழுவொடு (Pastoral Shepherds, Shepherd's Flute Melody & Cattle-Folds)",
+      food: "வரகு, சாமை, பால் — வரகொடு (Native Kodo Millet, Little Millet, Pure Milk)",
+      stamp:
+        "P-47 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · கருப்பொருள் (Natural & Cultural Elements) · முல்லை (Forests & Pastoral Lands)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-47",
+    number: "47",
+    poemNumberLabel: "பாடல் 47 (Poem 47)",
+    tinaiKey: "mullai",
+    tinaiTamil: "முல்லை",
+    tinaiEng: "Mullai — Forests & Pastoral Lands",
+    tinaiFull: "முல்லை (Forests & Pastoral Lands)",
+    uripporul:
+      "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+    porul: "கருப்பொருள் (Natural & Cultural Elements)",
+    stamp:
+      "P-47 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · கருப்பொருள் (Natural & Cultural Elements) · முல்லை (Forests & Pastoral Lands)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p47.jpg",
+    imageCaption:
+      "கருப்பொருள் · நீர்: கான்புனல் · மரம் & பூ: குருந்தம், கொன்றை, முல்லை, தோன்றி · விலங்கு & பறவை: மடமயில், முயலினம் · மக்கள் & உணவு: இடையரும், இசை, தொழுவொடு, வரகொடு",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "குருந்தம் கொன்றை கான்புனல் குலைந்திட",
+      "வருந்தும் முல்லை தோன்றியும் வதங்கிடும்",
+      "மடமயில் நடமற முயலினம் மயங்கிட",
+      "இடையரும் இசையற இளகியே இரங்குவர்",
+      "தொழுவொடு தழைவளம் தழுவிடின்",
+      "செழுமணம் வரகொடு சிறந்திடக் கமழுமே."
+    ],
+    transliteration: [
+      "Kurundham koṉṟai kāṉpuṉal kulaindhiḍa",
+      "Varundhum mullai thōṉṟiyum vadhaṅgiḍum",
+      "Maḍamayil naḍamaṟa muyaliṉam mayaṅgiḍa",
+      "Iḍaiyarum isaiyaṟa iḷagiyē iraṅguvar",
+      "Thozhuvoḍu thazhaivaḷam thazhuviḍiṉ",
+      "Sezhumaṇam varagoḍu siṟandhiḍak kamazhumē."
+    ],
+    glossary: [
+      {
+        word: "குருந்தம் கொன்றை கான்புனல் குலைந்திட",
+        meaning: "முல்லைக் காட்டின் குருந்தம், கொன்றை மரங்களும் காட்டாற்று நீரோடையும் நிலைகுலைந்து சிதைய (As Wild Lime, Golden Shower & Jungle Streams Unravel)"
+      },
+      {
+        word: "வருந்தும் முல்லை தோன்றியும் வதங்கிடும்",
+        meaning: "துயருற்று வருந்தும் முல்லைக் கொடிகளும் தோன்றி மலர்களும் வாடி வதங்கிப் போகும் (Grieving Wild Jasmine and Crimson Lilies Wither and Droop)"
+      },
+      {
+        word: "மடமயில் நடமற முயலினம் மயங்கிட",
+        meaning: "மென்மையான காட்டு மயில்கள் தம் நடனத்தை இழக்க, முயல் கூட்டங்களும் திகைத்து மயங்கித் தவிக்க (As Graceful Woodland Peacocks Lose Their Dance and Hares Grow Bewildered and Faint)"
+      },
+      {
+        word: "இடையரும் இசையற இளகியே இரங்குவர்",
+        meaning: "முல்லைக் குழலிசை ஓய்ந்துபோக, இடையர் பெருமக்களும் நெஞ்சம் இளகி ஆழ்ந்த பரிவோடு இரங்குவார்கள் (Their Pastoral Music Falling Silent, the Shepherds Soften in Empathy and Lament)"
+      },
+      {
+        word: "தொழுவொடு தழைவளம் தழுவிடின்",
+        meaning: "ஆனிரைத் தொழுவங்களோடு காட்டின் பசுந்தழை வளத்தையும் அன்பும் அறமும் கொண்டு அணைத்துப் பேணினால் (If Humanity Lovingly Embraces Woodland Foliage Alongside Pastoral Folds)"
+      },
+      {
+        word: "செழுமணம் வரகொடு சிறந்திடக் கமழுமே",
+        meaning: "மரபு வரகுப் பயிரோடு செழித்து உயர்ந்து, முல்லையின் செழுமையான நறுமணம் காடெங்கும் மீண்டும் கமழ்ந்து பரவும் (Thriving Alongside Native Kodo Millet, Lush Woodland Fragrance Will Breathe Forth Anew)"
+      }
+    ],
+    tamilExplanation:
+      "முல்லை நிலத்தின் அடையாளங்களான குருந்த மரங்களும் பொன்மலர் கொன்றைகளும் அவற்றிற்கு உயிரூட்டும் காட்டாறான கான்புனலும் சூழல் அழிவால் நிலைகுலைந்து சிதையும்போது (குருந்தம் கொன்றை கான்புனல் குலைந்திட), உயிர்ச்சூழல் இழந்து வருந்தும் முல்லைப் பூக்களும் செந்தோன்றி மலர்களும் தம் பொலிவு குன்றி வாடி வதங்குகின்றன (வருந்தும் முல்லை தோன்றியும் வதங்கிடும்). காட்டின் நிழலும் நீரும் சுருங்கியதால் மென்மையான காட்டு மயில்கள் தம் எழில் நடனத்தை மறந்து நிற்கவும், முயலினமும் மானினமும் வாழிடப் பாதுகாப்பு அற்று மயங்கித் தவிக்கவும் நேரிடுகிறது (மடமயில் நடமற முயலினம் மயங்கிட). அந்தத் துயர அமைதியில் முல்லை நிலத்து இடையர்களின் குழலிசையும் ஓய்ந்துபோக, இயற்கையின் வேதனையைக் கண்டு அவர்கள் நெஞ்சம் இளகி ஆழ்ந்த உயிர்ப்பரிவோடும் பணிவோடும் இரங்கி வருந்துகின்றனர் (இடையரும் இசையற இளகியே இரங்குவர்). அத்தகைய அறவுணர்வு விழித்தெழுந்து, ஆனிரை வாழும் தொழுவங்களோடு காட்டின் பசுந்தழை வளத்தையும் கான்புனலையும் அன்புடன் தழுவிப் பாதுகாத்தால் (தொழுவொடு தழைவளம் தழுவிடின்), மரபு உணவான வரகுப் பயிரோடு முல்லை நிலம் மீண்டும் சிறந்து, பூக்களும் தழைகளும் வீசும் செழுமணம் வனமெங்கும் புத்துயிரோடு கமழ்ந்து பரவும் (செழுமணம் வரகொடு சிறந்திடக் கமழுமே).",
+    englishExplanation:
+      "When Mullai's wild lime (Kurundham), golden shower (Kondrai), and nourishing jungle streams (Kaanpunal) unravel (Kulaindhida), grieving wild jasmine (Varundhum Mullai) and crimson lilies (Thondriyum) droop and wither (Vadhangidum). As graceful woodland peacocks lose their joyful dance (Madamayil Nadamara) and forest hares grow bewildered and faint (Muyalinam Mayangida), the pastoral flute falls silent (Isaiyara)—and the shepherds themselves soften in deep empathy and lament (Idaiyarum Ilagiye Iranguvar). Yet if humanity responds with loving stewardship, embracing lush woodland foliage alongside pastoral cattle-folds (Thozhuvodu Thazhaivalam Thazhuvidin), rich natural fragrance (Sezhumanam)—thriving alongside native Kodo millet (Varagodu Sirandhida)—will breathe forth across the living woodland once more (Kamazhume).",
+    greenThinking:
+      "A living woodland speaks through fragrance, motion, and pastoral song—wild jasmine scenting the breeze, peacocks dancing in clearings, hares darting beneath Kurundham and Kondrai shade, and shepherds playing melodies beside forest streams. When deforestation, grazing-land encroachment, and stream pollution tear those connections apart (குருந்தம் கொன்றை கான்புனல் குலைந்திட / வருந்தும் முல்லை தோன்றியும் வதங்கிடும்), Mullai's Karupporul falls into Irangal: peacocks stop dancing, small herbivores lose cover, and traditional pastoral music hushes into grief (மடமயில் நடமற முயலினம் மயங்கிட / இடையரும் இசையற இளகியே இரங்குவர்). That silence is not just an ecological metric—it is a moral awakening. Pastoral communities and modern society alike survive only when we soften human arrogance and lovingly embrace both livestock commons and native woodland canopies (தொழுவொடு தழைவளம் தழுவிடின்). Protect native trees, revive jungle streams, and honor drought-resilient millets like Varagu, and the woodland's unmistakable wild-jasmine fragrance will return in full vitality (செழுமணம் வரகொடு சிறந்திடக் கமழுமே).",
+    quoteTamil:
+      "குருந்தமும் கொன்றையும் கான்புனலும் குலைந்து மடமயில் நடமற இடையரும் இசையற இரங்கும் துயரமே நெஞ்சை இளக்கும்; தொழுவொடு தழைவளம் தழுவினால் வரகொடு முல்லைச் செழுமணம் மீண்டும் கமழும்.",
+    quoteEng:
+      "When wild lime, golden shower, and forest streams unravel until peacocks lose their dance and pastoral flutes fall silent, grief softens the heart; embrace woodland foliage alongside pastoral folds, and rich native fragrance will breathe forth anew.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'கமழுமே' (Egara Eeru — evoking Mullai's signature wild-jasmine & woodland fragrance breathing forth anew; 100% distinct from all 46 prior endings P-01 through P-46)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: குருந்தம் (புளிமா) | கொன்றை (தேமா) | கான்புனல் (கூவிளம்) | குலைந்திட (கருவிளம்)",
+          "L2: வருந்தும் (புளிமா) | முல்லை (தேமா) | தோன்றியும் (கூவிளம்) | வதங்கிடும் (கருவிளம்)",
+          "L3: மடமயில் (கருவிளம்) | நடமற (கருவிளம்) | முயலினம் (கருவிளம்) | மயங்கிட (கருவிளம்)",
+          "L4: இடையரும் (கருவிளம்) | இசையற (கருவிளம்) | இளகியே (கருவிளம்) | இரங்குவர் (கருவிளம்)",
+          "L5: தொழுவொடு (கருவிளம்) | தழைவளம் (கருவிளம்) | தழுவிடின் (கருவிளம்)",
+          "L6: செழுமணம் (கருவிளம்) | வரகொடு (கருவிளம்) | சிறந்திடக் (கருவிளம்) | கமழுமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: குருந்தம் / வருந்தும் (plus internal கொன்றை / தோன்றியும்) | L3-L4: மடமயில் / இடையரும் (plus internal மடமயில் / நடமற) | L5-L6: தொழுவொடு / செழுமணம் (plus quadruple ழு resonance: தொழுவொடு / தழுவிடின் / செழுமணம் / கமழுமே)",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: குருந்தம்/கொன்றை/கான்புனல்/குலைந்திட (quadruple) | L2: வருந்தும்/வதங்கிடும் | L3: மடமயில்/முயலினம்/மயங்கிட (triple) | L4: இடையரும்/இசையற/இளகியே/இரங்குவர் (quadruple) | L5: தொழுவொடு/தழைவளம்/தழுவிடின் (triple) | L6: செழுமணம்/சிறந்திடக்",
+        status: "PASS (All 6 lines)"
+      },
+      karupporulVerification: {
+        label: "Karupporul Verification",
+        waterAndFlora: "கான்புனல், குருந்தம், கொன்றை, முல்லை, தோன்றி",
+        faunaAndBirds: "மடமயில், முயலினம்",
+        peopleAndFood: "இடையரும், இசை, தொழுவொடு, வரகொடு",
+        behavioralIrangal:
+          "Expresses woodland lament, silenced pastoral music, softened empathy & fragrant renewal purely through concrete action (கான்புனல் குலைந்திட, வருந்தும் முல்லை, மடமயில் நடமற, இடையரும் இசையற இளகியே இரங்குவர், தொழுவொடு தழைவளம் தழுவிடின், செழுமணம் வரகொடு சிறந்திடக் கமழுமே)",
+        muthalPorulExclusion:
+          "Mullai's space/time markers (கார், கார்முகில், மாலை, அந்தி, செம்புலம், செவ்வனம்) cleanly reserved for P-02, P-12, P-22, P-32 & P-42",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 48 — MARUTHAM (FERTILE AGRICULTURAL PLAINS · KARUPPORUL · IRANGAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE KARUPPORUL CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-48",
+      poemNumber: "பாடல் 48 (Poem 48)",
+      uripporul:
+        "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+      porulType: "கருப்பொருள் (Natural & Cultural Elements)",
+      tinai: "மருதம் (Fertile Agricultural Plains)",
+      deity: "வேந்தன் / இந்திரன் (Venthan / Indiran — Guardian of rains, irrigation harmony & living agrarian grace)",
+      water: "ஆறு, குளம், பொய்கை, மனைக்கிணறு — அணைகுளம் (Village tanks, reservoirs & living waterways)",
+      trees: "மருதம், காஞ்சி, வஞ்சி — மருதொடு (Arjuna/Marutham Tree, Kanchi, Vanchi)",
+      flowers: "கழுநீர், தாமரை, குவளை (Red Water Lily, Lotus, Blue Water Lily)",
+      fauna: "கயல், எருமை, நீர்நாய் — கயலினம், எருமை (Freshwater Fish, Water Buffalo, Otter)",
+      birds: "அன்னம், நாரை, நீர்க்கோழி — அன்னமும் (Swan, Stork, Waterfowl)",
+      people: "உழவர், உழத்தியர், கடையர் — உழவரும், உழத்தியர் (Farmers & Agrarian Women)",
+      food: "செந்நெல், வெண்ணெல், கரும்பு — நெல்மணி, கரும்பொடு (Golden Paddy Grains & Sugarcane)",
+      stamp:
+        "P-48 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · கருப்பொருள் (Natural & Cultural Elements) · மருதம் (Fertile Agricultural Plains)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-48",
+    number: "48",
+    poemNumberLabel: "பாடல் 48 (Poem 48)",
+    tinaiKey: "marutham",
+    tinaiTamil: "மருதம்",
+    tinaiEng: "Marutham — Fertile Agricultural Plains",
+    tinaiFull: "மருதம் (Fertile Agricultural Plains)",
+    uripporul:
+      "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+    porul: "கருப்பொருள் (Natural & Cultural Elements)",
+    stamp:
+      "P-48 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · கருப்பொருள் (Natural & Cultural Elements) · மருதம் (Fertile Agricultural Plains)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p48.jpg",
+    imageCaption:
+      "கருப்பொருள் · நீர்: அணைகுளம் · மரம் & பூ: மருதொடு, கழுநீர், தாமரை · விலங்கு & பறவை: கயலினம், எருமை, அன்னமும் · மக்கள் & உணவு: உழவரும், உழத்தியர், நெல்மணி, கரும்பொடு",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "கழிவினால் கழுநீர் தாமரை கலங்கிட",
+      "அழுதிட மருதொடு அணைகுளம் புலம்பிடும்",
+      "கயலினம் எருமை அன்னமும் கசிந்திட",
+      "துயரினில் உழவரும் உழத்தியர் துடிப்பர்",
+      "கொல்வினை கனிவொடு களையின்",
+      "நெல்மணி கரும்பொடு நிறைந்து பொங்குமே."
+    ],
+    transliteration: [
+      "Kazhiviṉāl kazhunīr thāmarai kalaṅgiḍa",
+      "Azhudhiḍa marudhoḍu aṇaikuḷam pulampiḍum",
+      "Kayaliṉam erumai aṉṉamum kasindhiḍa",
+      "Thuyariṉil uzhavarum uzhatthiyar thuḍippar",
+      "Kolviṉai kaṉivoḍu kaḷaiyiṉ",
+      "Nelmaṇi karumpoḍu niṟaindhu poṅgumē."
+    ],
+    glossary: [
+      {
+        word: "கழிவினால் கழுநீர் தாமரை கலங்கிட",
+        meaning: "மனிதரின் தொழிற்சாலை மற்றும் வேதிக் கழிவுகளால் மருதத்தின் செங்கழுநீர் மலர்களும் தாமரைகளும் உயிர்த்தவிப்பில் கலங்க (As Human Industrial & Chemical Wastes Throw Red Water Lilies and Lotuses Into Anguish)"
+      },
+      {
+        word: "அழுதிட மருதொடு அணைகுளம் புலம்பிடும்",
+        meaning: "நீருயிர்கள் அழுது தவிக்க, கரையோர மருத மரங்களோடு அணைகுளங்களும் ஆழ்ந்த துயரில் புலம்பும் (Weeping in Grief, Marutham Trees Alongside Village Tanks Lament Aloud)"
+      },
+      {
+        word: "கயலினம் எருமை அன்னமும் கசிந்திட",
+        meaning: "நன்னீர் கயல் மீன்களும் எருமைகளும் ஏரி அன்னப் பறவைகளும் துயரத்தில் நெகிழ்ந்து கசிய (As Freshwater Fish, Water Buffaloes & Swans Weep in Sorrow)"
+      },
+      {
+        word: "துயரினில் உழவரும் உழத்தியர் துடிப்பர்",
+        meaning: "பல்லுயிர்ச் சூழல் சிதையும் ஆழ்ந்த துயரத்தில் உழவர்களும் உழத்தியரும் நெஞ்சு துடித்து இரங்குவார்கள் (Caught in Deep Grief, Farmers and Agrarian Women Ache in Moral Anguish)"
+      },
+      {
+        word: "கொல்வினை கனிவொடு களையின்",
+        meaning: "உயிர்ச்சூழலைக் கொல்லும் நச்சுத் தீவினைகளை உயிர்க்கனிவோடும் அறவுணர்வோடும் களைந்து அகற்றினால் (If Humanity Weeds Out Life-Destroying Deeds With Tender Empathy)"
+      },
+      {
+        word: "நெல்மணி கரும்பொடு நிறைந்து பொங்குமே",
+        meaning: "விளைநிலம் மீண்டும் உயிர்ப்பு பெற்று, நெல்மணிகளும் கரும்பும் நிறைவோடு செழித்துப் பொங்கும் (Golden Paddy Grains Alongside Sweet Sugarcane Will Swell Full and Overflow in Living Abundance)"
+      }
+    ],
+    tamilExplanation:
+      "மனிதனின் தொழிற்சாலைக் கழிவுகளும் அளவற்ற வேதி நஞ்சுகளும் ஆறுகளிலும் பொய்கைகளிலும் கலப்பதால் (கழிவினால்), மருத நிலத்தின் அடையாளங்களான செங்கழுநீர் மலர்களும் தாமரைகளும் வாழ வழியின்றித் துயரத்தில் கலங்கி நிற்கின்றன (கழுநீர் தாமரை கலங்கிட). அந்த உயிர்ப்பேரிழப்பைத் தாங்காமல் இயற்கையே அழுது வருந்த, ஆற்றங்கரை மருத மரங்களோடு பாசன அணைகுளங்களும் மௌனத் துயரத்தில் புலம்புகின்றன (அழுதிட மருதொடு அணைகுளம் புலம்பிடும்). நஞ்சுற்ற நீராலும் அழிந்த வாழிடத்தாலும் கயல் மீனினமும், உழவின் துணைவனான எருமையும், குளங்களில் நீந்திய அன்னப் பறவைகளும் வேதனையில் கசிந்து வாட (கயலினம் எருமை அன்னமும் கசிந்திட), தம் உயிர்மண்ணும் பல்லுயிர்களும் படும் கொடுந்துயரைக் கண்டு உழவர்களும் உழத்தியரும் நெஞ்சம் துடித்து ஆழ்ந்த இரங்கலில் ஆழ்கின்றனர் (துயரினில் உழவரும் உழத்தியர் துடிப்பர்). ஆனால் அந்த இரங்கலே அறவிழிப்பாக மாறி, மருதத்தின் உயிர்ச்சூழலை அழிக்கும் கொல்வினைகளான நச்சுக்கழிவு, வேதி மிகை, நீர்நிலை ஆக்கிரமிப்பு ஆகியவற்றைக் கனிவும் கருணையும் கொண்ட பொறுப்புணர்வோடு களைந்து நீக்கினால் (கொல்வினை கனிவொடு களையின்), துயரம் நீங்கிய வயல்வெளிகளில் நெல்மணிகளும் கரும்பும் மீண்டும் உயிர்நிறைவுடன் செழித்துப் பொங்கித் தழைக்கும் (நெல்மணி கரும்பொடு நிறைந்து பொங்குமே).",
+    englishExplanation:
+      "When human-made industrial effluents and chemical wastes (Kazhivinaal) throw Marutham's red water-lilies (Kazhuneer) and lotuses (Thaamarai) into distressed turmoil (Kalangida), nature itself weeps in sorrow (Azhudhida)—and riverside Marutham trees (Marudhodu) alongside village irrigation tanks lament aloud (Anaikulam Pulampidum). As freshwater fish (Kayalinam), water buffaloes (Erumai), and lake-dwelling swans (Annamum) grieve and wither under poisoned waters (Kasindhida), farmers (Uzhavarum) and agrarian women (Uzhatthiyar) ache deeply in sorrow and awakened conscience (Thuyarinil Thudippar). Yet if humanity responds with tender empathy (Kanivodu) to weed out those life-destroying practices (Kolvinaik Kalaiyin), golden paddy grains (Nelmani) alongside sweet sugarcane (Karumpodu) will swell full and overflow in living harvest gratitude once more (Niraindhu Pongume).",
+    greenThinking:
+      "Agricultural wetlands are not sterile food factories—they are breathing communities where aquatic plants, fish, birds, livestock, trees, and farming families share one pulse. When industrial effluents, synthetic pesticides, plastic dumping, and tank encroachment injure that shared circuit, the entire Marutham ecosystem enters Irangal (grief): lilies and lotuses lose clean water (கழிவினால் கழுநீர் தாமரை கலங்கிட), riverside trees and village tanks mourn in degraded silence (அழுதிட மருதொடு அணைகுளம் புலம்பிடும்), and fish, buffaloes, and swans suffer alongside the farming men and women who know the soil's pain firsthand (கயலினம் எருமை அன்னமும் கசிந்திட / துயரினில் உழவரும் உழத்தியர் துடிப்பர்). Moral conscience asks us to treat ecological harm the way a wise farmer treats choking weeds—uprooting destructive habits with compassion and care (கொல்வினை கனிவொடு களையின்). Clean rivers, organic soil care, and protected village tanks transform agrarian sorrow back into the timeless joy of Pongal—overflowing harvests where people and wetlands thrive together (நெல்மணி கரும்பொடு நிறைந்து பொங்குமே).",
+    quoteTamil:
+      "கழிவினால் கழுநீரும் தாமரையும் கலங்கி, மருதொடு அணைகுளமும் கயலும் அன்னமும் கசிய உழவர் துடிக்கும் துயரமே அறவுணர்வு எழுப்பும்; கொல்வினையைக் கனிவொடு களைந்தால் நெல்மணியும் கரும்பும் நிறைந்து பொங்கும்.",
+    quoteEng:
+      "When human waste leaves lilies, trees, tanks, fish, swans, and farmers grieving together, let that shared sorrow awaken empathy; weed out life-destroying practices with care, and golden paddy and sugarcane will overflow anew.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'பொங்குமே' (Egara Eeru — evoking Marutham's brimming Pongal harvest abundance overflowing anew; 100% distinct from all 47 prior endings P-01 through P-47)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: கழிவினால் (கருவிளம்) | கழுநீர் (புளிமா) | தாமரை (கூவிளம்) | கலங்கிட (கருவிளம்)",
+          "L2: அழுதிட (கருவிளம்) | மருதொடு (கருவிளம்) | அணைகுளம் (கருவிளம்) | புலம்பிடும் (கருவிளம்)",
+          "L3: கயலினம் (கருவிளம்) | எருமை (புளிமா) | அன்னமும் (கூவிளம்) | கசிந்திட (கருவிளம்)",
+          "L4: துயரினில் (கருவிளம்) | உழவரும் (கருவிளம்) | உழத்தியர் (கருவிளம்) | துடிப்பர் (புளிமா)",
+          "L5: கொல்வினை (கூவிளம்) | கனிவொடு (கருவிளம்) | களையின் (புளிமா)",
+          "L6: நெல்மணி (கூவிளம்) | கரும்பொடு (கருவிளம்) | நிறைந்து (புளிமா) | பொங்குமே (கூவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: கழிவினால் / அழுதிட (plus internal chime கழிவினால் / கழுநீர் / அழுதிட) | L3-L4: கயலினம் / துயரினில் | L5-L6: கொல்வினை / நெல்மணி",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: கழிவினால்/கழுநீர்/கலங்கிட (triple) | L2: அழுதிட/அணைகுளம் | L3: கயலினம்/கசிந்திட | L4: துயரினில்/துடிப்பர் + உழவரும்/உழத்தியர் (double paired) | L5: கொல்வினை/கனிவொடு/களையின் (triple) | L6: நெல்மணி/நிறைந்து",
+        status: "PASS (All 6 lines)"
+      },
+      karupporulVerification: {
+        label: "Karupporul Verification",
+        waterAndFlora: "அணைகுளம், மருதொடு, கழுநீர், தாமரை",
+        faunaAndBirds: "கயலினம், எருமை, அன்னமும்",
+        peopleAndFood: "உழவரும், உழத்தியர், நெல்மணி, கரும்பொடு",
+        behavioralIrangal:
+          "Expresses agrarian wetland grief, shared human anguish, tender empathy & overflowing harvest renewal purely through concrete action (கழிவினால் கழுநீர் தாமரை கலங்கிட, அழுதிட மருதொடு அணைகுளம் புலம்பிடும், கயலினம் எருமை அன்னமும் கசிந்திட, துயரினில் உழவரும் உழத்தியர் துடிப்பர், கொல்வினை கனிவொடு களையின், நெல்மணி கரும்பொடு நிறைந்து பொங்குமே)",
+        muthalPorulExclusion:
+          "Marutham's space/time markers (வைகறை, வண்டல், அறுவகைப் பருவமும், சமவெளி, பழனம்) cleanly reserved for P-03, P-13, P-23, P-33 & P-43",
+        status: "PASS"
+      }
+    }
+  },
+
+
+/* --------------------------------------------------------------------------
+     POEM 49 — NEITHAL (SEASHORE & COASTAL REGION · KARUPPORUL · IRANGAL)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE KARUPPORUL CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-49",
+      poemNumber: "பாடல் 49 (Poem 49)",
+      uripporul:
+        "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+      porulType: "கருப்பொருள் (Natural & Cultural Elements)",
+      tinai: "நெய்தல் (Seashore & Coastal Region)",
+      deity: "வருணன் (Varunan — Guardian of coastal tides, winds & marine equilibrium)",
+      water: "மணற்கேணி, உவர்க்கழி — கேணியும், கழியும் (Coastal freshwater sand-wells & tidal backwater lagoons)",
+      trees: "கண்டல், புன்னை, ஞாழல் (Mangrove, Coastal Laurelwood, Cassia)",
+      flowers: "தாழை, நெய்தல், முண்டகம் (Screwpine, Blue Water Lily, Mundagam)",
+      fauna: "நண்டு, சுறா, முதலை — நண்டினம், சுறவொடு (Shore Crabs, Sharks, Crocodile)",
+      birds: "குருகு, அன்றில், கடற்காகம் — குருகினம் (Coastal Herons/Curlews, Andril, Seagull)",
+      people: "பரதவர், பரத்தியர், நுளையர் — பரதவர் (Coastal Fisherfolk)",
+      food: "மீன், உப்புக்குப் பெற்ற பொருள் — மீனொடு (Teeming Marine Fish & Salt-Pan Exchange)",
+      stamp:
+        "P-49 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · கருப்பொருள் (Natural & Cultural Elements) · நெய்தல் (Seashore & Coastal Region)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-49",
+    number: "49",
+    poemNumberLabel: "பாடல் 49 (Poem 49)",
+    tinaiKey: "neithal",
+    tinaiTamil: "நெய்தல்",
+    tinaiEng: "Neithal — Seashore & Coastal Region",
+    tinaiFull: "நெய்தல் (Seashore & Coastal Region)",
+    uripporul:
+      "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+    porul: "கருப்பொருள் (Natural & Cultural Elements)",
+    stamp:
+      "P-49 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · கருப்பொருள் (Natural & Cultural Elements) · நெய்தல் (Seashore & Coastal Region)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p49.jpg",
+    imageCaption:
+      "கருப்பொருள் · நீர்: கேணியும், கழியும் · மரம் & பூ: கண்டல், புன்னை, தாழை, நெய்தலும் · விலங்கு & பறவை: நண்டினம், சுறவொடு, குருகினம் · மக்கள் & உணவு: பரதவர், மீனொடு",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "கண்டல் புன்னை நச்சுநீர் கெடுக்க",
+      "நண்டினம் சுறவொடு நடுங்கியே நலிந்திடும்",
+      "கருநெய் தாழை நெய்தலும் கறையுற",
+      "குருகினம் கதறிடப் பரதவர் கசிவர்",
+      "நாணியே நெறியொடு திருந்தின்",
+      "கேணியும் கழியும் மீனொடு மிளிருமே."
+    ],
+    transliteration: [
+      "Kaṇḍal puṉṉai nacchuṉīr keḍukka",
+      "Naṇḍiṉam suṟavoḍu naḍuṅgiyē nalindhiḍum",
+      "Karuney thāzhai neydhalum kaṟaiyuṟa",
+      "Kurugiṉam kadhaṟiḍap paradhavar kasivar",
+      "Nāṇiyē neṟiyoḍu thirundhiṉ",
+      "Kēṇiyum kazhiyum mīṉoḍu miḷirumē."
+    ],
+    glossary: [
+      {
+        word: "கண்டல் புன்னை நச்சுநீர் கெடுக்க",
+        meaning:
+          "நெய்தல் கரையைக் காக்கும் கண்டல் மரங்களையும் புன்னை மரங்களையும் மனிதனின் நச்சுக்கழிவு நீர் சிதைத்துக் கெடுக்க (As Human Toxic Effluents Ruin Coastal Mangroves and Laurelwood Trees)"
+      },
+      {
+        word: "நண்டினம் சுறவொடு நடுங்கியே நலிந்திடும்",
+        meaning:
+          "கரையோர நண்டுக் கூட்டங்களும் கடல் சுறாக்களும் உயிர்ப்பாதுகாப்பு இழந்து நடுங்கி நலிந்து போகும் (Shore Crabs Alongside Sea-Sharks Tremble and Pine Away)"
+      },
+      {
+        word: "கருநெய் தாழை நெய்தலும் கறையுற",
+        meaning:
+          "கடலில் கசியும் கருநெய் (எண்ணெய்க் கழிவு) தாழை மலர்களையும் நெய்தல் பூக்களையும் கருங்கறை படியச் செய்ய (As Crude-Oil Spills Stain Coastal Screwpine and Blue Neithal Blossoms Dark)"
+      },
+      {
+        word: "குருகினம் கதறிடப் பரதவர் கசிவர்",
+        meaning:
+          "நீர்ப்பறவைகளான குருகினம் துயரத்தில் கதறி ஒலிக்க, அதனைக் காணும் பரதவர் மக்களும் நெஞ்சம் கசிந்து கண்ணீர் உகுப்பார்கள் (As Coastal Birds Cry Out in Grief, Fisherfolk Melt in Tears and Empathy)"
+      },
+      {
+        word: "நாணியே நெறியொடு திருந்தின்",
+        meaning:
+          "இயற்கைக்கு இழைத்த தீங்கினை எண்ணி அறநாணத்துடன் தலைகுனிந்து, ஒழுக்க நெறியோடு மனிதன் தன்னைத் திருத்திக்கொண்டால் (If, Humbled in Moral Conscience, Humanity Amends Its Ways in Ethical Order)"
+      },
+      {
+        word: "கேணியும் கழியும் மீனொடு மிளிருமே",
+        meaning:
+          "கடற்கரை மணற்கேணிகளும் உவர்க்கழிகளும் துள்ளும் மீன்களோடு சேர்ந்து மீண்டும் உயிர்ப்பொலிவுடன் ஒளிர்ந்து மிளிரும் (Coastal Freshwater Sand-Wells and Tidal Lagoons, Together With Teeming Fish, Will Shimmer Vividly Anew)"
+      }
+    ],
+    tamilExplanation:
+      "தொல்காப்பியத்தில் இரங்கலின் இயல்பான நிலமாகிய நெய்தலில், கடற்கரைக்குக் கவசமாக நிற்கும் கண்டல் காடுகளையும் புன்னை மரங்களையும் தொழிற்சாலை மற்றும் நகர நச்சுநீர் அழித்துக் கெடுக்கும்போது (கண்டல் புன்னை நச்சுநீர் கெடுக்க), அவற்றை நம்பி வாழும் கரையோர நண்டினமும் கடலின் சுறாக்களும் வாழிடமும் உணவும் குலைந்து நடுங்கியபடி நலிந்து போகின்றன (நண்டினம் சுறவொடு நடுங்கியே நலிந்திடும்). கடற்பரப்பில் கசியும் கருநெய் எண்ணெய்க் கழிவுகள் மணல்வெளித் தாழை மரங்களையும் நீல நெய்தல் மலர்களையும் மூச்சுத்திணறும்படி கருங்கறை படியச்செய்கின்றன (கருநெய் தாழை நெய்தலும் கறையுற). சிறகுகளில் எண்ணெய் படிந்து நீர்ப்பறவைகளான குருகினம் வேதனையால் கதறி அழும் அந்தத் துயரக் காட்சியைக் காணும்போது, கடலோடு வாழும் பரதவர் மக்களும் மானுட நெஞ்சமும் ஆழ்ந்த உயிர்ப்பரிவில் கரைந்து கண்ணீர் கசிகின்றனர் (குருகினம் கதறிடப் பரதவர் கசிவர்). அந்த இரங்கலே உள்ளத்தில் அறநாணத்தையும் பொறுப்புணர்வையும் விதைத்து, இயற்கைக்கு இழைத்த தவறுக்கு நாணி ஒழுக்க நெறியோடு மனிதன் தன்னைத் திருத்திக்கொண்டால் (நாணியே நெறியொடு திருந்தின்), நெய்தலின் தூய மணற்கேணிகளும் உவர்க்கழி முகங்களும் துள்ளி விளையாடும் மீனினத்தோடு சேர்ந்து மீண்டும் உயிர்ப்பொலிவுடன் ஒளிர்ந்து மிளிரும் (கேணியும் கழியும் மீனொடு மிளிருமே).",
+    englishExplanation:
+      "When human-made toxic effluents (Nacchuneer) ruin Neithal's protective mangroves (Kandal) and coastal laurelwood trees (Punnai Kedukka), shore crabs (Nandinam) alongside sea-sharks (Suravodu) tremble and pine away in degraded waters (Nadungiye Nalindhidum). As leaking crude oil (Karuney) stains fragrant coastal screwpine (Thaazhai) and blue Neithal blossoms dark (Neydhalum Karaiyura), oil-stricken coastal birds cry out in agony (Kuruginam Kadharida)—and fisherfolk watching their living sea suffer melt in tears and awakened empathy (Paradhavar Kasivar). Yet if humanity feels that quiet moral conscience (Naaniye), bows in humility, and amends its ways in ethical restraint (Neriyodu Thirundhin), Neithal's delicate freshwater sand-wells (Keniyum) and tidal backwaters (Kazhiyum)—together with teeming marine fish (Meenodu)—will gleam and shimmer back to radiant life (Milirume).",
+    greenThinking:
+      "Every coastal ecosystem survives along razor-thin ecological margins: mangroves filter runoff and buffer storms, shore crabs aerate tidal mudflats, freshwater sand-wells hold drinkable water mere meters from brine, and lagoons nurture juvenile fish that sustain coastal communities. When industrial toxic effluents and marine oil spills strike those living elements (கண்டல் புன்னை நச்சுநீர் கெடுக்க / கருநெய் தாழை நெய்தலும் கறையுற), Neithal's Karupporul cries out in unmistakable Irangal—crabs and sharks weaken, oil-coated seabirds wail along fouled shores, and fisherfolk weep for a sea that has fed generations (நண்டினம் சுறவொடு நடுங்கியே நலிந்திடும் / குருகினம் கதறிடப் பரதவர் கசிவர்). Classical Tamil ethics names the turning point நாணம் (Naanam)—not empty embarrassment, but moral conscience: the quiet humility that refuses to keep harming what sustains life (நாணியே நெறியொடு திருந்தின்). Halt toxic coastal discharges, prevent marine oil and plastic pollution, and restore mangrove and lagoon corridors, and Neithal's sand-wells, backwaters, and fish nurseries will gleam back into vibrant life (கேணியும் கழியும் மீனொடு மிளிருமே).",
+    quoteTamil:
+      "நச்சுநீரும் கருநெய்யும் கண்டலும் தாழையும் கெடுத்து, குருகினம் கதறப் பரதவர் கசியும் துயரமே அறநாணம் எழுப்பும்; நெறியொடு திருந்தினால் கேணியும் கழியும் மீனொடு மீண்டும் மிளிரும்.",
+    quoteEng:
+      "When toxic effluents and oil spills wound mangroves, lilies, crabs, birds, and fisherfolk alike, let shared grief awaken moral conscience; reform in ethical order, and coastal wells, lagoons, and fish will shimmer back to life.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'மிளிருமே' (Egara Eeru — evoking sun-kissed sand-wells, lagoons, and silver fish shimmering vividly back to life; 100% distinct from all 48 prior endings P-01 through P-48)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: கண்டல் (தேமா) | புன்னை (தேமா) | நச்சுநீர் (கூவிளம்) | கெடுக்க (புளிமா)",
+          "L2: நண்டினம் (கூவிளம்) | சுறவொடு (கருவிளம்) | நடுங்கியே (கருவிளம்) | நலிந்திடும் (கருவிளம்)",
+          "L3: கருநெய் (புளிமா) | தாழை (தேமா) | நெய்தலும் (கூவிளம்) | கறையுற (கருவிளம்)",
+          "L4: குருகினம் (கருவிளம்) | கதறிடப் (கருவிளம்) | பரதவர் (கருவிளம்) | கசிவர் (புளிமா)",
+          "L5: நாணியே (கூவிளம்) | நெறியொடு (கருவிளம்) | திருந்தின் (புளிமா)",
+          "L6: கேணியும் (கூவிளம்) | கழியும் (புளிமா) | மீனொடு (கூவிளம்) | மிளிருமே (கருவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: கண்டல் / நண்டினம் | L3-L4: கருநெய் / குருகினம் (plus internal chime கருநெய் / நெய்தலும்) | L5-L6: நாணியே / கேணியும்",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: கண்டல்/கெடுக்க | L2: நண்டினம்/நடுங்கியே/நலிந்திடும் (triple) | L3: கருநெய்/கறையுற | L4: குருகினம்/கதறிடப்/கசிவர் (triple) | L5: நாணியே/நெறியொடு | L6: கேணியும்/கழியும் + மீனொடு/மிளிருமே (double paired)",
+        status: "PASS (All 6 lines)"
+      },
+      karupporulVerification: {
+        label: "Karupporul Verification",
+        waterAndFlora: "கேணியும், கழியும், கண்டல், புன்னை, தாழை, நெய்தலும்",
+        faunaAndBirds: "நண்டினம், சுறவொடு, குருகினம்",
+        peopleAndFood: "பரதவர், மீனொடு",
+        behavioralIrangal:
+          "Expresses coastal grief, oil-spill and effluent distress, moral conscience (Naanam) & shimmering marine renewal purely through concrete action (கண்டல் புன்னை நச்சுநீர் கெடுக்க, நண்டினம் சுறவொடு நடுங்கியே நலிந்திடும், குருகினம் கதறிடப் பரதவர் கசிவர், நாணியே நெறியொடு திருந்தின், கேணியும் கழியும் மீனொடு மிளிருமே)",
+        muthalPorulExclusion:
+          "Neithal's space/time markers (எற்பாடு, எற்பகல், அறுவகைப் பருவமும், புணரி, ஆழி, மணற்கரை, நீர்வெளி) cleanly reserved for P-04, P-14, P-24, P-34 & P-44",
+        status: "PASS"
+      }
+    }
+  },
+
+  /* --------------------------------------------------------------------------
+     POEM 50 — PALAI (ARID DRYLANDS & WASTELAND · KARUPPORUL · IRANGAL · GRAND FINALE)
+     -------------------------------------------------------------------------- */
+  {
+    /* --- A. [POEM_START] COMPLETE KARUPPORUL CLASSIFICATION BLUEPRINT --- */
+    poemBlueprint: {
+      id: "P-50",
+      poemNumber: "பாடல் 50 (Poem 50 — Grand Finale)",
+      uripporul:
+        "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+      porulType: "கருப்பொருள் (Natural & Cultural Elements)",
+      tinai: "பாலை (Arid Drylands & Wasteland)",
+      deity: "கொற்றவை (Kottravai — Guardian of unyielding moral courage, endurance & compassion under scarcity)",
+      water: "வற்றிய சுனை, வற்றிய கிணறு — வறுசுனை (Drying desert springs & scarce waterholes)",
+      trees: "ஓமை, இலுப்பை, பாலை (Omai, Mahua, Ivory Tree)",
+      flowers: "பாதிரி, குரவம், மராஅம் — பாதிரி, குரவமும் (Trumpet Flower, Bottle-Flower, Maraam)",
+      fauna:
+        "வலியிழந்த யானை (களிறு & பிடி), புலி, செந்நாய் — பிடியொடு, களிறொடு (Female Elephant Mate, Thirsty Bull Elephant, Tiger, Wild Dog)",
+      birds: "புறா, கழுகு, பருந்து — புறவினம் (Flocks of Dryland Doves, Eagle, Kite)",
+      people: "எயினர், எயிற்றியர், மறவர் — எயினரும், துடியொலி (Dryland Dwellers & Ancestral Thudi Drum)",
+      food: "வழிப்பறிப் பொருள் / பகிர்வுணவு — பகிர்வொடு (Compassionate Sharing & Zero-Waste Solidarity)",
+      stamp:
+        "P-50 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · கருப்பொருள் (Natural & Cultural Elements) · பாலை (Arid Drylands & Wasteland)"
+    },
+
+    /* --- B. QUICK-ACCESS ENGINE KEYS --- */
+    id: "P-50",
+    number: "50",
+    poemNumberLabel: "பாடல் 50 (Poem 50 — Grand Finale)",
+    tinaiKey: "palai",
+    tinaiTamil: "பாலை",
+    tinaiEng: "Palai — Arid Drylands & Wasteland",
+    tinaiFull: "பாலை (Arid Drylands & Wasteland)",
+    uripporul:
+      "இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience)",
+    porul: "கருப்பொருள் (Natural & Cultural Elements)",
+    stamp:
+      "P-50 · இரங்கல் (Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) · கருப்பொருள் (Natural & Cultural Elements) · பாலை (Arid Drylands & Wasteland)",
+
+    /* --- C. VISUAL ASSET PATH & CAPTION --- */
+    image: "assets/images/intro-p50.jpg",
+    imageCaption:
+      "கருப்பொருள் · நீர்: வறுசுனை · மரம் & பூ: ஓமை, பாதிரி, குரவமும், பசுமரம் · விலங்கு & பறவை: பிடியொடு, களிறொடு, புறவினம் · மக்கள் & பண்பாடு: எயினரும், துடியொலி, பகிர்வொடு",
+
+    /* --- D. [READER_VIEW — வாசகர் பார்வை] --- */
+    readerViewLabel: "வாசகர் பார்வை · Reader View",
+    lines: [
+      "ஓமை பாதிரி வறுசுனை ஒடுங்க",
+      "தீமை தீண்டியே குரவமும் தளர்ந்திடும்",
+      "பிடியொடு களிறொடு புறவினம் பதறிட",
+      "துடியொலி தணிந்திட எயினரும் வருந்துவர்",
+      "பகிர்வொடு பசுமரம் வளர்த்திடின்",
+      "அகிலமும் அருளொடு அமைந்து வாழுமே."
+    ],
+    transliteration: [
+      "Ōmai pādhiri vaṟusuṉai oḍuṅga",
+      "Thīmai thīṇḍiyē kuravamum thaḷarndhiḍum",
+      "Piḍiyoḍu kaḷiṟoḍu puṟaviṉam padhaṟiḍa",
+      "Thuḍiyoli thaṇindhiḍa eyiṉarum varundhuvar",
+      "Pagirvoḍu pasumaram vaḷartthiḍiṉ",
+      "Agilamum aruḷoḍu amaindhu vāzhumē."
+    ],
+    glossary: [
+      {
+        word: "ஓமை பாதிரி வறுசுனை ஒடுங்க",
+        meaning:
+          "பாலை நிலத்தின் ஓமை மரமும் பாதிரிப் பூவும் வற்றிச் சுருங்கும் சுனைநீரும் வலிமை குன்றி ஒடுங்க (As Palai's Omai Tree, Trumpet-Flower & Drying Springs Shrink in Exhaustion)"
+      },
+      {
+        word: "தீமை தீண்டியே குரவமும் தளர்ந்திடும்",
+        meaning:
+          "மனிதனின் சூழல் தீவினைகள் தீண்டியதால் வறட்சியிலும் பூக்கும் குரவ மலரும் தளர்ந்து வாடும் (Touched by Human-Induced Harm, Even Drought-Hardy Kuravam Blossoms Droop)"
+      },
+      {
+        word: "பிடியொடு களிறொடு புறவினம் பதறிட",
+        meaning:
+          "தாகத்தால் தவிக்கும் பெண் யானையும் (பிடி) ஆண் யானையும் (களிறு) புறாக்கூட்டங்களும் நீரின்றிப் பதறித் தவிக்க (As Female Elephants, Bull Elephants & Flocks of Doves Anguish in Thirst)"
+      },
+      {
+        word: "துடியொலி தணிந்திட எயினரும் வருந்துவர்",
+        meaning:
+          "பாலையின் துடிப்பறை ஓசை ஓய்ந்து தணிய, பாலைவாழ் எயினர் மக்களும் ஆழ்ந்த துயரில் வருந்துவார்கள் (As the Ancestral Thudi Drum Grows Hushed, Dryland Dwellers Grieve Deeply)"
+      },
+      {
+        word: "பகிர்வொடு பசுமரம் வளர்த்திடின்",
+        meaning:
+          "தன்னலம் விடுத்துப் பகிர்வுணர்வோடும் உயிர்ப்பரிவோடும் பசுமரங்களை நட்டு வளர்த்துக் காத்தால் (If, Through Compassionate Sharing, Humanity Nurtures Living Green Trees)"
+      },
+      {
+        word: "அகிலமும் அருளொடு அமைந்து வாழுமே",
+        meaning:
+          "ஐந்திணை கொண்ட இந்த அகிலம் முழுவதும் இயற்கையின் அருளோடும் அமைதியோடும் இணைந்து என்றென்றும் செழித்து வாழும் (The Entire Living World, Settling Into Grace and Harmony, Will Live On and Thrive)"
+      }
+    ],
+    tamilExplanation:
+      "கடும் வறட்சியையும் தாங்கி நிற்கும் பாலை நிலத்தின் ஓமை மரமும், பாதிரி மலரும், அரிய நீரூற்றான வறுசுனையும் சூழல் சிதைவால் உயிர்சுருங்கி ஒடுங்கும்போது (ஓமை பாதிரி வறுசுனை ஒடுங்க), மனிதனின் எல்லை மீறிய சூழல் தீமைகள் தீண்டியதால் இயல்பாய்த் தாக்குப்பிடிக்கும் குரவ மலர்களும் வலுவிழந்து தளர்ந்து விழுகின்றன (தீமை தீண்டியே குரவமும் தளர்ந்திடும்). நீரும் நிழலும் அருகிப்போனதால், வறட்சியிலும் தன் துணைக்கு மரவுரி உரித்து ஊட்டும் அன்புடைய ஆண் யானையாகிய களிறும், அதன் துணையான பெண் யானை பிடியும், பாலைப் புறாக்கூட்டங்களும் உயிர்வாழ வழியின்றிப் பதறித் தவிக்கின்றன (பிடியொடு களிறொடு புறவினம் பதறிட). உயிர்களின் இத்துயரத்தைக் கண்டு பாலை நிலத்து வீர இசையான துடிப்பறையின் ஒலியே அமைதியில் தணிந்துபோக, எயினர் மக்களும் மானுட நெஞ்சமும் ஆழ்ந்த இரங்கலில் வருந்துகின்றனர் (துடியொலி தணிந்திட எயினரும் வருந்துவர்). அந்த ஆழ்ந்த இரங்கலே உயிர்ப்பகிர்வாக மாறி, தன்னலமும் வீணடிப்பும் களைந்து, உயிர்களுடனான பகிர்வுணர்வோடு பசுமரங்களையும் வேர்க்காப்பையும் நட்டு வளர்த்துப் பேணினால் (பகிர்வொடு பசுமரம் வளர்த்திடின்), பாலை மட்டுமன்றி ஐந்திணைத் தழுவிய இந்த அகிலம் முழுவதும் இயற்கையின் அருளோடும் சமநிலை அமைதியோடும் இணைந்து தலைமுறைகள் தாண்டி என்றென்றும் வாழும் (அகிலமும் அருளொடு அமைந்து வாழுமே).",
+    englishExplanation:
+      "When even drought-hardy Palai's Omai tree, trumpet-flower (Paathiri), and drying desert springs (Varusunai) shrink in exhaustion (Odunga), and human-driven ecological harm (Theemai Theendiye) causes resilient Kuravam blossoms to droop (Thalarndhidum), thirsty female elephants (Pidiyodu), bull elephants (Kalirodu), and flocks of dryland doves (Puravinam) tremble in anguish (Padharida). As Palai's ancestral Thudi drumbeat grows hushed in sorrow (Thudiyoli Thanindhida), dryland dwellers (Eyinarum) grieve deeply in awakened Irangal (Varundhuvar). Yet if that shared sorrow transforms into zero-waste solidarity and compassionate sharing (Pagirvodu)—nurturing living green trees and watersheds across wounded ground (Pasumaram Valartthidin)—not merely Palai, but the entire living world (Agilamum), settling into grace and equilibrium (Arulodu Amaindhu), will live on and thrive (Vaazhume).",
+    greenThinking:
+      "In Sangam literature, Palai holds one of humanity's most moving portraits of empathy under scarcity: a thirsty bull elephant (களிறு) stripping moist tree bark to feed its mate (பிடி) before drinking itself. Yet when human-induced desertification, groundwater depletion, and relentless warming push even dryland trees and springs past their breaking point (ஓமை பாதிரி வறுசுனை ஒடுங்க / தீமை தீண்டியே குரவமும் தளர்ந்திடும்), that fragile circle of survival fractures—leaving elephants, doves, and dryland communities hushed in grief (பிடியொடு களிறொடு புறவினம் பதறிட / துடியொலி தணிந்திட எயினரும் வருந்துவர்). As the closing poem of Ulaga Tinai Kappiyam, P-50 distills all fifty verses into one planetary covenant: இரங்கல் (Irangal) is not the end of hope—it is the birth of பகிர்வு (Pagirvu — compassionate sharing, zero-waste restraint, and active restoration). Whenever humanity chooses sharing over hoarding and plants living green roots back into weary earth (பகிர்வொடு பசுமரம் வளர்த்திடின்), desert drift reverses—and all five worlds of this living Earth settle back into grace and endure for generations to come (அகிலமும் அருளொடு அமைந்து வாழுமே).",
+    quoteTamil:
+      "ஓமையும் பாதிரியும் சுனையும் ஒடுங்கி, பிடியொடு களிறும் புறாவும் பதறித் துடியொலி தணியும் துயரமே பகிர்வுணர்வு எழுப்பும்; பகிர்வொடு பசுமரம் வளர்த்தால் அகிலமும் அருளொடு அமைந்து வாழும்.",
+    quoteEng:
+      "When dryland trees, springs, elephants, doves, and ancestral drums fall hushed in sorrow, let grief awaken compassionate sharing; nurture living trees together, and the entire world will settle into grace and live on.",
+
+    /* --- E. [SCHOLAR_VIEW — புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு] --- */
+    scholarView: {
+      sectionTitle: "புலவர் பார்வை · யாப்பிலக்கணப் பின்னிணைப்பு (Scholar View)",
+      auditTitle: "Prosody & Structural Audit Checkpoints",
+      meterAndSeerCount: {
+        label: "Meter & Seer Count",
+        detail:
+          "Nerisai Asiriyappa — 4, 4, 4, 4, 3, 4 (23 seers total; Line 5 strictly Eetrayaladi Muchcheer)",
+        status: "PASS"
+      },
+      classicalEnding: {
+        label: "Classical Ending (ஏ)",
+        detail:
+          "Closes on 'வாழுமே' (Egara Eeru — the crowning 50th benediction closing the entire Ulaga Tinai Kappiyam on enduring planetary life; 100% distinct from all 49 prior endings P-01 through P-49)",
+        status: "PASS"
+      },
+      pureIyarseerFootScan: {
+        label: "Pure Iyarseer Foot Scan",
+        lines: [
+          "L1: ஓமை (தேமா) | பாதிரி (கூவிளம்) | வறுசுனை (கருவிளம்) | ஒடுங்க (புளிமா)",
+          "L2: தீமை (தேமா) | தீண்டியே (கூவிளம்) | குரவமும் (கருவிளம்) | தளர்ந்திடும் (கருவிளம்)",
+          "L3: பிடியொடு (கருவிளம்) | களிறொடு (கருவிளம்) | புறவினம் (கருவிளம்) | பதறிட (கருவிளம்)",
+          "L4: துடியொலி (கருவிளம்) | தணிந்திட (கருவிளம்) | எயினரும் (கருவிளம்) | வருந்துவர் (கருவிளம்)",
+          "L5: பகிர்வொடு (கருவிளம்) | பசுமரம் (கருவிளம்) | வளர்த்திடின் (கருவிளம்)",
+          "L6: அகிலமும் (கருவிளம்) | அருளொடு (கருவிளம்) | அமைந்து (புளிமா) | வாழுமே (கூவிளம்)"
+        ],
+        status: "PASS (23/23 pure 2-asai Iyarseers)"
+      },
+      asiriyathalai: {
+        label: "Asiriyathalai (தளை)",
+        detail:
+          "17/17 internal bonds and 5/5 cross-line bonds (22/22 total) are pure Nerondra Asiriyathalai (மா + நேர்) or Niraiondra Asiriyathalai (விளம் + நிரை)",
+        status: "PASS"
+      },
+      coupletRhyme: {
+        label: "Couplet Rhyme (Edugai)",
+        detail:
+          "L1-L2: ஓமை / தீமை | L3-L4: பிடியொடு / துடியொலி (plus internal chime பிடியொடு களிறொடு) | L5-L6: பகிர்வொடு / அகிலமும்",
+        status: "PASS (Exact vowel-length & consonant match)"
+      },
+      alliteration: {
+        label: "Alliteration (Monai)",
+        detail:
+          "L1: ஓமை/ஒடுங்க | L2: தீமை/தீண்டியே/தளர்ந்திடும் (triple) | L3: பிடியொடு/புறவினம்/பதறிட (triple) | L4: துடியொலி/தணிந்திட | L5: பகிர்வொடு/பசுமரம் | L6: அகிலமும்/அருளொடு/அமைந்து (triple)",
+        status: "PASS (All 6 lines)"
+      },
+      karupporulVerification: {
+        label: "Karupporul Verification",
+        waterAndFlora: "வறுசுனை, ஓமை, பாதிரி, குரவமும், பசுமரம்",
+        faunaAndBirds: "பிடியொடு, களிறொடு, புறவினம்",
+        peopleAndFood: "எயினரும், துடியொலி",
+        behavioralIrangal:
+          "Expresses dryland grief, hushed ancestral music, compassionate sharing & planetary benediction purely through concrete action (ஓமை பாதிரி வறுசுனை ஒடுங்க, பிடியொடு களிறொடு புறவினம் பதறிட, துடியொலி தணிந்திட எயினரும் வருந்துவர், பகிர்வொடு பசுமரம் வளர்த்திடின், அகிலமும் அருளொடு அமைந்து வாழுமே)",
+        muthalPorulExclusion:
+          "Palai's space/time markers (வேனில், பின்பனி, நண்பகல், சுரம், தணல்வெளி, மணல்வெளி, பாழ்வெளி) cleanly reserved for P-05, P-15, P-25, P-35 & P-45",
+        status: "PASS"
+      }
+    }
   }
 
 
@@ -5265,6 +9021,519 @@ const SUMMARIES_DATA = {
       "காடழிப்பு, கழிவுமாசு, வரம்பற்ற சுரண்டல், பொறுப்பற்ற ஆக்கிரமிப்பு ஆகியவை உயிர்த்தொடரை முறிக்கும், உணவைத் தேய்க்கும், விளைச்சலை அழுகச் செய்யும், கடல்வளத்தைச் சிதறடிக்கும், சங்கப் பாலையை உயிரற்ற மணலாய்ப் பொசுக்கும்.",
     axiomEng:
       "Deforestation, toxic effluents, unrestrained extraction, and unaccountable encroachment snap mountain webs, erode pastoral food, rot living harvests, shatter marine wealth, and scorch adaptive drylands into lifeless desert sand."
+  },
+
+
+/* ==========================================================================
+     SUMMARY 4A — PIRITHAL × MUTHAL PORUL (P-31 TO P-35)
+     ========================================================================== */
+  "4A": {
+    /* --- A. [SYNOPSIS_START] HEADER METADATA --- */
+    key: "4A",
+    sectionId: "SEC-4A",
+    sectionLabel: "பகுதி 4A நிறைவுச் சுருக்கம் — Section 4A Closing Synopsis",
+    titleTamil: "பகுதி 4A நிறைவுச் சுருக்கம்",
+    titleEng: "Section 4A Closing Synopsis",
+    combination:
+      "பிரிதல் (Pirithal — Separation, Displacement & Ecological Migration) -> முதற்பொருள் (Muthal Porul — Space & Time) -> ஐந்திணை (5 Tinai Landscapes)",
+    poemRange: "P-31 to P-35",
+    endingSuite:
+      "நழுவுமே (Biodiversity slips away) -> விலகுமே (Departs its natural habitat) -> அகலுமே (Communities & biodiversity depart far away) -> பெயருமே (Living species are uprooted & displaced) -> தகிக்குமே (Scorching desert sands blaze hotter without relief)",
+    milestoneNote: "SECTION 4A COMPLETE · P-01 TO P-35 (35 / 50 SUTRAS | 70% COMPLETE)",
+
+    /* --- B. [1_TOLKAPPIYAM_VS_REAWAKENED] COMPARISON TABLE --- */
+    comparisonRows: [
+      {
+        dimension: "Core Subject of Pirithal",
+        classical:
+          "The hero's departure across arid tracts, creating physical distance and longing between separated lovers.",
+        reawakened:
+          "Planetary Ecological Separation & Climate Displacement—greenery detaching from land, soil losing its nutrients, monsoon tracks shifting off course, shorelines peeling away, and living species being forced out of degraded habitats due to human over-extraction, pollution, and rising carbon/GHG emissions."
+      },
+      {
+        dimension: "Role of Muthal Porul",
+        classical:
+          "Space (Land) and Time (Seasons & Hours) frame the ache and endurance of physical separation.",
+        reawakened:
+          "Space and Time themselves fracture and detach from one another—hills lose their dew and autumn rhythm, forests lose monsoon clouds, plains lose alluvial silt and six-season order, coastlines lose sandy shores to saltwater, and superheated deserts swallow hills, woods, and farms alike."
+      },
+      {
+        dimension: "Section 4A Milestone (P-31 to P-35)",
+        classical:
+          "With 35 of 50 poems complete (35 distinct classical 'ஏ' endings).",
+        reawakened:
+          "Section 4A establishes the geophysical and climatic severances of Pirithal—setting the stage for Section 4B's Karupporul biodiversity migration and cultural displacement (P-36 to P-40)."
+      }
+    ],
+
+    /* --- C. [2_FIVE_LANDSCAPE_SNAPSHOT] (P-31 TO P-35) --- */
+    snapshotContextHeader: "Time & Season (Muthal Porul)",
+    snapshotRows: [
+      {
+        id: "P-31",
+        tinai: "குறிஞ்சி (Mountains)",
+        context:
+          "Mountain interiors, mist-slopes, ridges, lofty highlands, Cool Autumn (Koothir), Early Winter Dew (Munpani), Midnight (Yamam)",
+        symbiosis:
+          "Carbon-heated air and hill quarrying sever soil nutrition and greenery from slopes, shrinking midnight dew and shifting autumn monsoons.",
+        fractureL5: "சிலம்பொடு மழைவழி சிதைந்திடின்",
+        crisisMirror:
+          "GHG warming, quarrying, hill-cutting, monsoon track shifts -> land degradation and highland biodiversity slipping away.",
+        verdictE: "நழுவுமே (Highland biodiversity slips away)"
+      },
+      {
+        id: "P-32",
+        tinai: "முல்லை (Forests & Pastoral Lands)",
+        context:
+          "Forest expanse, lush groves (Solai), red woodland earth (Sempulam), pastoral tracts (Puravu), Monsoon (Kaar), Dusk (Maalai)",
+        symbiosis:
+          "Unrestrained woodland extraction beneath scorching air drives monsoon clouds away and detaches dense green canopy from red earth.",
+        fractureL5: "புரவெலாம் பருவமும் பிறழ்ந்திடின்",
+        crisisMirror:
+          "Forest stripping, thermal blanketing, biotic-pump failure, soil nutrient depletion -> biodiversity departing its natural habitat.",
+        verdictE: "விலகுமே (Departs its natural habitat)"
+      },
+      {
+        id: "P-33",
+        tinai: "மருதம் (Fertile Agricultural Plains)",
+        context:
+          "Alluvial river plains (Samaveli), rich silt (Vandal), fertile croplands (Vilaipulam), All 6 Seasons, Pre-Dawn (Vaigarai)",
+        symbiosis:
+          "Concrete sprawl and toxic wastes detach greenery and alluvial silt from plains; pre-dawn heat throws all six seasons into disarray.",
+        fractureL5: "விளைபுலம் வளமற மலடுறின்",
+        crisisMirror:
+          "Urban encroachment, pollution, urban heat islands, sterile topsoil -> agrarian communities and biodiversity departing far away.",
+        verdictE: "அகலுமே (Human communities & biodiversity depart far away)"
+      },
+      {
+        id: "P-34",
+        tinai: "நெய்தல் (Seashore & Coastal Region)",
+        context:
+          "Deep ocean, wave-tracks, vast sandy shore (Perumanal), coastline, All 6 Seasons, Sunset/Late Afternoon (Erpaadu)",
+        symbiosis:
+          "Atmospheric carbon heats deep-ocean currents that erode sandy shores, warps all six seasons, and pushes saltwater inland to peel the coast loose.",
+        fractureL5: "கடற்கரை உவர்புகக் கழன்றிடின்",
+        crisisMirror:
+          "Ocean warming, coastal erosion, salinity intrusion, loss of coastal greenery -> living species uprooted and forced to migrate.",
+        verdictE: "பெயருமே (Living species are uprooted & displaced)"
+      },
+      {
+        id: "P-35",
+        tinai: "பாலை (Arid Drylands & Expanding Desert)",
+        context:
+          "Harsh expanding desert (Vansuram) & scorching sands born from transforming hills, forests & wet plains, Summer (Venil), Late-Winter Dew (Pinpani), Midday (Nanpagal)",
+        symbiosis:
+          "Hills, forests, and wet plains warp into rapidly expanding desert; heat piles upon heat until late-winter dew and cooling balance vanish.",
+        fractureL5: "மழையொடு குளிர்நிலை மறைந்திடின்",
+        crisisMirror:
+          "Accelerating desertification, runaway greenhouse heating, lethal heat domes -> scorching desert sands blazing hotter without relief.",
+        verdictE: "தகிக்குமே (Scorching sands blaze hotter without relief)"
+      }
+    ],
+
+    /* --- D. [3_TAMIL_CLOSING_SYNOPSIS — நிறைவுச் சுருக்கம்] (2 Paragraphs) --- */
+    tamilSynopsis: [
+      "பகுதி 4A-இல் அமைந்த ஐந்து பாடல்களும் (P-31 முதல் P-35 வரை) மனிதச் சுரண்டல், மாசுபாடு மற்றும் கரிம உமிழ்வு ஆகியவை ஐந்திணைகளின் நிலத்தையும் காலத்தையும் (முதற்பொருள்) எவ்வாறு இயற்கை உறவிலிருந்து பிரித்துச் சிதைக்கின்றன என்பதைப் பதிவு செய்கின்றன.",
+      "குறிஞ்சியில் கரிவளியும் குன்றகக் குடைவும் உரமொடு பசுமையை நீக்கி, கூதிரைப் பிறழச் செய்து நெடுமலை உயிர்க்குலத்தை நழுவச் செய்கின்றன (நழுவுமே); முல்லையில் வனவெளிச் சுரண்டலும் கனல்வளியும் கார்முகிலை அகற்றிச் சோலையைச் செம்புலத்திலிருந்து பிரித்து உயிர்க்குலத்தை உறைவிடம் விலகச் செய்கின்றன (விலகுமே); மருதத்தில் கற்சுவரும் கழிவும் பசுமையையும் வண்டலையும் பிரித்து அறுவகைப் பருவத்தை மயக்கி விளைபுலம் மலடாகக் குடியொடு உயிர்க்குலத்தை அகற்றுகின்றன (அகலுமே); நெய்தலில் சூழ்வளிக் கரிமம் பெருமணலை அரித்து உவர்புகக் கடற்கரையைக் கழற்றி உயிரினத்தைப் பெயரச் செய்கிறது (பெயருமே); இறுதியாகப் பாலையில் குன்றும் காடும் நன்செயும் திரிய வன்சுரம் விரைந்து விரிந்து, கனல்மேல் வேனில் கொதித்து மழையொடு குளிர்நிலை மறையச் சுடுமணல் தணிவறத் தகிக்கிறது (தகிக்குமே)."
+    ],
+
+    /* --- E. [4_ENGLISH_CLOSING_SYNOPSIS] (2 Paragraphs) --- */
+    englishSynopsis: [
+      "Poems P-31 through P-35 chronicle how human over-extraction, pollution, and rising carbon emissions sever Earth's Space and Time (Muthal Porul) into ecological Pirithal (Separation and Displacement).",
+      "In Kurinji, carbon-heated air and hill quarrying detach soil nutrients and greenery, shift autumn monsoons, and cause highland biodiversity to slip away (Nazhuvume). In Mullai, unrestrained forest stripping beneath scorching air drives monsoon clouds away, separates canopy from red earth, and forces biodiversity to depart its habitat (Vilagume). In Marutham, concrete sprawl and waste sever greenery and alluvial silt, throw all six seasons into disarray, and drive both human communities and biodiversity far away from barren plains (Agalume). In Neithal, atmospheric carbon heats ocean currents that erode sandy shores and push saltwater inland until coastal greenery vanishes and living species are displaced (Peyarume). Finally, in Palai, hills, forests, and fertile plains warp into rapidly expanding desert where heat piles upon heat until dew and cooling vanish, leaving scorching sands blazing hotter without relief (Thagikkume)."
+    ],
+
+    /* --- F. [5_MASTER_AXIOM_TAMIL & ENGLISH — பகுதி 4A முதன்மைப் பொன்மொழி] --- */
+    axiomLabelTamil: "பகுதி 4A முதன்மைப் பொன்மொழி · Section 4A Master Axiom",
+    axiomTamil:
+      "பசுமையும் மண்வளமும் பருவமழையும் நிலத்திலிருந்து பிரியும்போது, மலை உயிர்கள் நழுவும், காட்டுயிர் விலகும், வயற்குடி அகலும், கடலுயிர் பெயரும், சுடுமணல் தணிவறத் தகிக்கும்.",
+    axiomEng:
+      "When greenery, soil fertility, and monsoon rhythms separate from the land, mountain life slips away, woodland life departs, plain communities leave, coastal species migrate, and scorching desert sands blaze without relief."
+  },
+
+  /* ==========================================================================
+     SUMMARY 4B — PIRITHAL × KARUPPORUL (P-36 TO P-40)
+     ========================================================================== */
+  "4B": {
+    /* --- A. [SYNOPSIS_START] HEADER METADATA --- */
+    key: "4B",
+    sectionId: "SEC-4B",
+    sectionLabel: "பகுதி 4B நிறைவுச் சுருக்கம் — Section 4B Closing Synopsis",
+    titleTamil: "பகுதி 4B நிறைவுச் சுருக்கம்",
+    titleEng: "Section 4B Closing Synopsis",
+    combination:
+      "பிரிதல் (Pirithal — Separation, Displacement & Ecological Migration) -> கருப்பொருள் (Karupporul — Natural & Cultural Elements) -> ஐந்திணை (5 Tinai Landscapes)",
+    poemRange: "P-36 to P-40",
+    endingSuite:
+      "மங்குமே (Highland greenery fades) -> கலையுமே (Biodiversity & pastoral hamlets disperse) -> துறப்பரே (Farmers forsake ancestral land) -> வெளுக்குமே (Mangrove greenery bleaches pale) -> மாறுமே (Fertile living land turns barren)",
+    milestoneNote: "PILLAR 4 COMPLETE · P-31 TO P-40 (40 / 50 SUTRAS | 80% COMPLETE)",
+
+    /* --- B. [1_TOLKAPPIYAM_VS_REAWAKENED] COMPARISON TABLE --- */
+    comparisonRows: [
+      {
+        dimension: "Core Subject of Pirithal (Section 4B)",
+        classical:
+          "Physical separation of lovers echoed through withering blooms, departing birds, and lonely landscapes of each Tinai.",
+        reawakened:
+          "Concrete Ecological Detachment & Human Displacement—greenery fading from mountains, pastures, farms, and mangroves; wildlife and avian networks fracturing; and traditional hill, pastoral, agrarian, and coastal communities forced to abandon ancestral homelands due to human-induced climate and land degradation."
+      },
+      {
+        dimension: "Role of Karupporul",
+        classical:
+          "Flora, fauna, waters, and communities mirror the emotional distance of separation.",
+        reawakened:
+          "Every Karupporul element documents a real, measurable severance—teak and Kurinji blooms collapsing, jungle streams shrinking, rivers turning toxic, sea breezes superheating into mangrove-bleaching winds, and fertile parent landscapes turning into human-made barren land."
+      },
+      {
+        dimension: "Pillar 4 Completion Milestone (P-31 to P-40)",
+        classical:
+          "Section 4A (Muthal Porul, P-31 to P-35): Chronicled how carbon emissions, over-extraction, and pollution detach Space and Time—shifting monsoons, eroding coasts, and superheating deserts.",
+        reawakened:
+          "Section 4B (Karupporul, P-36 to P-40): Chronicled how those severances hollow out living ecosystems, bleach greenery, and displace human communities—bringing the epic to 40 of 50 poems (40 distinct classical 'ஏ' endings) and bridging directly into Pillar 5 (Irangal — Lament, Reckoning & Renewal, P-41 to P-50)."
+      }
+    ],
+
+    /* --- C. [2_FIVE_LANDSCAPE_SNAPSHOT] (P-36 TO P-40) --- */
+    snapshotContextHeader: "Key Elements (Karupporul)",
+    snapshotRows: [
+      {
+        id: "P-36",
+        tinai: "குறிஞ்சி (Mountains)",
+        context:
+          "Teak (Thekku), Sandalwood (Sandhanam), Glory Lily (Kaanthal), Kurinji blooms, Flowering Hill-Forest, Peacock, Tusked Elephant, Young Parrot, Mountain Springs, Foxtail Millet",
+        symbiosis:
+          "Human logging snaps highland trees; climate heat collapses Kaanthal and Kurinji blooms; peacocks, elephants, and parrots depart as springs and millet perish.",
+        fractureL5: "மலைச்சுனை தினையொடு மடிந்திடின்",
+        crisisMirror:
+          "Highland deforestation, microclimate heating, biodiversity drift, headwater collapse -> Kurinji's lush greenery fading away.",
+        verdictE: "மங்குமே (Kurinji's greenery fades away)"
+      },
+      {
+        id: "P-37",
+        tinai: "முல்லை (Forests & Pastoral Lands)",
+        context:
+          "Ironwood (Kaayaa), Golden Shower (Kondrai), Wild Lime (Kurundham), Crimson Lily (Thondri), Wild Jasmine (Mullai), Jungle Streams (Kaanpunal), Deer, Peacock, Pastures, Cattle-Folds, Hamlets",
+        symbiosis:
+          "Axes fell woodland trees while ceaseless heat withers shrubs and scorches blooms; shrinking streams drive deer and peacocks away; greenery leaves grazing pastures.",
+        fractureL5: "புல்வெளி பசுமை நீங்கின்",
+        crisisMirror:
+          "Woodland clearing, heat-stress floral loss, grassland degradation -> biodiversity, cattle-folds, and pastoral hamlets dispersing apart.",
+        verdictE: "கலையுமே (Biodiversity, cattle-folds & pastoral hamlets disperse)"
+      },
+      {
+        id: "P-38",
+        tinai: "மருதம் (Fertile Agricultural Plains)",
+        context:
+          "Vanchi & Kanchi riverside trees, Blue Water Lily (Kuvalai), Rivers, Irrigation Lakes (Eri), Sluices, Sugarcane, Native Red Paddy (Sennel), Water Buffalo, Swan, Farmers (Uzhavar)",
+        symbiosis:
+          "Uprooting riverside trees and poisoning streams erase water lilies; moisture loss scorches sugarcane and red paddy; buffaloes and swans retreat as sluices run dry.",
+        fractureL5: "பயிர்வளம் மடையறப் பிரிந்திடின்",
+        crisisMirror:
+          "Riparian clearing, agrochemical water toxicity, irrigation failure, dead soil -> farmers forsaking their ancestral homeland.",
+        verdictE: "துறப்பரே (Farmers forsake their ancestral homeland)"
+      },
+      {
+        id: "P-39",
+        tinai: "நெய்தல் (Seashore & Coastal Region)",
+        context:
+          "Cool Sea Breeze (Thendral) -> Superheated Wind, Shark, Coastal Waterbirds (Kuruginam), Backwater Lagoons (Kazhi), Fisherfolk (Nulaiyar), Screwpine (Thaazhai), Blue Water Lily (Neithal), Mangrove (Kandal)",
+        symbiosis:
+          "Cool coastal breeze departs and hotter-than-hot winds blow; lagoon sharks and birds dwindle while fisherfolk migrate; coastal flora weakens under heat.",
+        fractureL5: "தாழை நெய்தலும் தளரின்",
+        crisisMirror:
+          "Coastal warming, superheated sea winds, estuarine decline, fisherfolk displacement -> mangrove greenery bleaching pale and lifeless.",
+        verdictE: "வெளுக்குமே (Mangrove greenery bleaches pale)"
+      },
+      {
+        id: "P-40",
+        tinai: "பாலை (Arid Drylands & Barren Wasteland)",
+        context:
+          "Parent landscapes (Kurinji, Mullai, Marutham greenery), Sangam Palai flora (Kuravam, Iluppai, Paathiri), Birds (Kite, Vulture, Dove), Springs & Wells (Sunai, Kinaru)",
+        symbiosis:
+          "Reckless human plunder strips greenery from Kurinji, Mullai, and Marutham; even hardy Sangam Palai flora detaches and raptors/doves leave as springs and wells shrink dry.",
+        fractureL5: "சுனைகளும் கிணறொடு சுருங்கிடின்",
+        crisisMirror:
+          "Anthropogenic desertification, loss of adaptive dryland buffers, groundwater exhaustion -> human deeds transforming fertile living land into barren wasteland.",
+        verdictE: "மாறுமே (Fertile living land transforms into barren wasteland)"
+      }
+    ],
+
+    /* --- D. [3_TAMIL_CLOSING_SYNOPSIS — நிறைவுச் சுருக்கம்] (2 Paragraphs) --- */
+    tamilSynopsis: [
+      "பகுதி 4B-இல் அமைந்த ஐந்து பாடல்களும் (P-36 முதல் P-40 வரை) மனிதனால் உருவான காலநிலை மாற்றமும் இயற்கை அழிப்பும் ஐந்திணைகளின் உயிர்க்கருப்பொருள்களைப் பிரித்து, பசுமையையும் மனித வாழ்வியலையும் எவ்வாறு நிலத்திலிருந்து துண்டிக்கின்றன என்பதைப் பதிவு செய்கின்றன.",
+      "குறிஞ்சியில் தேக்கும் சந்தனமும் முறிக்கப்பட்டுக் காந்தளும் குறிஞ்சியும் கனலுறக் குலைந்து மயிலொடு களிறும் கிளியும் பிரிந்து மலைச்சுனை மடியப் பசுமை மங்குகிறது (மங்குமே); முல்லையில் காயாவும் கொன்றையும் சரிக்கப்பட்டு ஓயா வெம்வளியில் முல்லை உதிர்ந்து புல்வெளி பசுமை நீங்கத் தொழுவும் பாடியும் கலைகின்றன (கலையுமே); மருதத்தில் வஞ்சி காஞ்சி விலக்கி நதி நஞ்சுற்றுக் கரும்பும் செந்நெல்லும் கருகி மடையறப் பயிர்வளம் பிரிய உழவரும் உறைநிலம் துறக்கின்றனர் (துறப்பரே); நெய்தலில் தென்றல் தண்மை தீர்ந்து கனல்மேல் வெம்மை வீசச் சுறவொடு குருகும் சுருங்கி நுளையரும் நகரக் கண்டலின் பசுமை வெளுக்கிறது (வெளுக்குமே); இறுதியாகப் பாலையில் குறிஞ்சி முல்லை மருதத்தைப் பறித்துப் பசுமை நீங்கிச் சுனைகளும் கிணறொடு சுருங்கிட மனித வினையாலேயே வளநிலம் தரிசாய் மாறுகிறது (மாறுமே)."
+    ],
+
+    /* --- E. [4_ENGLISH_CLOSING_SYNOPSIS] (2 Paragraphs) --- */
+    englishSynopsis: [
+      "Poems P-36 through P-40 trace how human-induced climate shifts and ecological destruction sever living Karupporul webs across all five Tinai landscapes—stripping away greenery and displacing both wildlife and traditional communities.",
+      "In Kurinji, felling teak and sandalwood heats the highlands, collapses native blooms, drives away peacocks, elephants, and parrots, and leaves mountain greenery fading (Mangume). In Mullai, axes and ceaseless heat wither woodland trees, drop wild jasmine, shrink jungle streams, and strip pasture greenery until biodiversity, cattle-folds, and pastoral hamlets disperse (Kalaiyume). In Marutham, uprooting riverside trees and poisoning rivers scorch sugarcane and red paddy, push buffaloes and swans away, and force farmers to forsake their ancestral land (Thurappare). In Neithal, the cool sea breeze gives way to hotter and hotter winds, dwindling lagoon life, displacing fisherfolk, and bleaching mangrove greenery pale (Velukkume). Finally, in Palai, reckless human plunder strips greenery from Kurinji, Mullai, and Marutham until even hardy dryland flora, birds, and springs vanish—turning fertile living land into barren wasteland (Maarume)."
+    ],
+
+    /* --- F. [5_MASTER_AXIOM_TAMIL & ENGLISH — பகுதி 4B முதன்மைப் பொன்மொழி] --- */
+    axiomLabelTamil: "பகுதி 4B முதன்மைப் பொன்மொழி · Section 4B Master Axiom",
+    axiomTamil:
+      "மனித அழிப்பும் வெப்பமும் உயிர்க்கருப்பொருள்களைப் பிரித்தால், குறிஞ்சிப் பசுமை மங்கும், முல்லைப் பாடி கலையும், மருத உழவர் நிலம் துறப்பர், கண்டல் வெளுக்கும், வளநிலம் தரிசாய் மாறும்.",
+    axiomEng:
+      "When human destruction and warming sever Earth's living elements, mountain greenery fades, pastoral hamlets disperse, farmers forsake ancestral land, mangroves bleach pale, and fertile earth turns barren."
+  },
+
+
+/* ==========================================================================
+     SUMMARY 5A — IRANGAL × MUTHAL PORUL (P-41 TO P-45)
+     ========================================================================== */
+  "5A": {
+    /* --- A. [SYNOPSIS_START] HEADER METADATA --- */
+    key: "5A",
+    sectionId: "SEC-5A",
+    sectionLabel: "பகுதி 5A நிறைவுச் சுருக்கம் — Section 5A Closing Synopsis",
+    titleTamil: "பகுதி 5A நிறைவுச் சுருக்கம்",
+    titleEng: "Section 5A Closing Synopsis",
+    combination:
+      "இரங்கல் (Irangal — Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) -> முதற்பொருள் (Muthal Porul — Space & Time) -> ஐந்திணை (5 Tinai Landscapes)",
+    poemRange: "P-41 to P-45",
+    endingSuite:
+      "துளிர்க்குமே (Highland lushness flourishes anew) -> உயிர்க்குமே (Red-earth woodland breathes back to life) -> விடியுமே (Marutham's restorative dawn breaks anew) -> தெளியுமே (The entire ocean clears into purity) -> குளிருமே (Parched lands drink moisture and grow cool anew)",
+    milestoneNote: "SECTION 5A COMPLETE · P-01 TO P-45 (45 / 50 SUTRAS | 90% COMPLETE)",
+
+    /* --- B. [1_TOLKAPPIYAM_VS_REAWAKENED] COMPARISON TABLE --- */
+    comparisonRows: [
+      {
+        dimension: "Core Subject of Irangal",
+        classical:
+          "Deep, quiet longing and sorrow at the water's edge, gazing across vast horizons in separation.",
+        reawakened:
+          "Ecological Lament, Moral Conscience, Humility Before Vastness & Renewal—pausing to witness wounded lands and disrupted seasons until human arrogance softens into empathy, restraint, and active planetary stewardship."
+      },
+      {
+        dimension: "Role of Muthal Porul",
+        classical:
+          "Space (Land) and Time (Seasons & Hours) amplify the quiet ache of Irangal.",
+        reawakened:
+          "Space and Time themselves bear silent witness in grief—midnight over scarred peaks, monsoon clouds over accelerated woodlands, alluvial silt over exhausted plains, sunset over plastic-choked seas, and high noon over blazing sands—awakening human conscience so each landscape can heal."
+      },
+      {
+        dimension: "Section 5A Milestone (P-41 to P-45)",
+        classical:
+          "With 45 of 50 poems complete (45 distinct classical 'ஏ' endings).",
+        reawakened:
+          "Section 5A establishes the inner moral turning point of Pillar 5—bridging from geophysical and climatic healing into Section 5B's final five Karupporul renewal poems (P-46 to P-50)."
+      }
+    ],
+
+    /* --- C. [2_FIVE_LANDSCAPE_SNAPSHOT] (P-41 TO P-45) --- */
+    snapshotContextHeader: "Time & Season (Muthal Porul)",
+    snapshotRows: [
+      {
+        id: "P-41",
+        tinai: "குறிஞ்சி (Mountains)",
+        context:
+          "Vast towering mountains (Neduvarai), mist-slopes (Saaral), great peaks (Perumalai), Cool Autumn (Koothir), Early Winter Dew (Munpani), Midnight (Yamam)",
+        symbiosis:
+          "Scarred, shade-stripped peaks and dwindling autumn dew make even midnight lament, filling the human heart with moral conscience and empathy.",
+        fractureL5: "பணிவொடு பெருமலை புரந்திடின்",
+        crisisMirror:
+          "Bowing in humility before vast mountains and guarding them cools imbalance so rain-clouds and lushness return.",
+        verdictE: "துளிர்க்குமே (Highland lushness flourishes anew)"
+      },
+      {
+        id: "P-42",
+        tinai: "முல்லை (Forests & Pastoral Lands)",
+        context:
+          "Red woodland earth (Sempulam), lush forest expanse (Sevvanam), Monsoon (Kaarmugil), Dusk (Andhi / Maalai)",
+        symbiosis:
+          "Human carbon disrupts nature's gentle leaf-and-flower lifecycle, accelerating life before maturity until scorching dusk and monsoon clouds lament.",
+        fractureL5: "வேகம் அன்பொடு விலக்கின்",
+        crisisMirror:
+          "Curbing destructive accelerating haste with empathy lifts woodland sorrow and restores nature's unhurried tempo.",
+        verdictE: "உயிர்க்குமே (Red-earth woodland breathes back to life)"
+      },
+      {
+        id: "P-43",
+        tinai: "மருதம் (Fertile Agricultural Plains)",
+        context:
+          "Open plains (Vayalveli), Mother-Earth (Thaaynilam), alluvial silt (Vandal), fertile fields (Pazhanam), soil bosom (Manmadi), All 6 Seasons, Pre-Dawn (Vaigarai)",
+        symbiosis:
+          "Relentless extraction without rest exhausts topsoil and unravels all six seasons while Mother-Earth and silt lament, awakening conscience and compassion.",
+        fractureL5: "பண்பொடு பழனம் பேணின்",
+        crisisMirror:
+          "Tending the plains with humble grace and rest restores living soil fragrance and welcomes a fresh dawn.",
+        verdictE: "விடியுமே (Marutham's restorative dawn breaks anew)"
+      },
+      {
+        id: "P-44",
+        tinai: "நெய்தல் (Seashore & Coastal Region)",
+        context:
+          "Surging ocean (Punari), sandy shore (Manarkarai), marine horizon (Neerveli), deep sea (Aazhi), All 6 Seasons, Sunset (Erpagal / Erpaadu)",
+        symbiosis:
+          "Plastics and carbon-smoke choke the sea as shorelines recede and six seasons tremble, melting humanity's heart in empathy and humility before the ocean.",
+        fractureL5: "ஆழிமுன் அழிவினைத் தவிர்க்கின்",
+        crisisMirror:
+          "Halting destructive pollution and warming before the vast sea restores coastal equilibrium and marine clarity.",
+        verdictE: "தெளியுமே (The entire ocean clears into purity)"
+      },
+      {
+        id: "P-45",
+        tinai: "பாலை (Arid Drylands & Wasteland)",
+        context:
+          "Blazing expanse (Thanalveli), sandy desert (Manalveli), spreading wasteland (Paazhveli), Summer (Venil), Late-Winter Dew (Pinpani), High Noon (Nanpagal)",
+        symbiosis:
+          "Ember-hot sands and retreating dew push summer and high noon into lament, melting arrogance so humanity bows in humility.",
+        fractureL5: "ஆசை வேரொடு அடக்கின்",
+        crisisMirror:
+          "Uprooting extractive greed welcomes loving kinship with Earth, returning moisture so parched lands cool anew.",
+        verdictE: "குளிருமே (Parched lands drink moisture and grow cool anew)"
+      }
+    ],
+
+    /* --- D. [3_TAMIL_CLOSING_SYNOPSIS — நிறைவுச் சுருக்கம்] (2 Paragraphs) --- */
+    tamilSynopsis: [
+      "பகுதி 5A-இல் அமைந்த ஐந்து பாடல்களும் (P-41 முதல் P-45 வரை) ஐந்திணைகளின் நிலமும் காலமும் (முதற்பொருள்) தம் இழப்பையும் துயரையும் அமைதியாக இரங்கி வெளிப்படுத்தும் காட்சி, எவ்வாறு மனித உள்ளத்தில் ஆணவத்தைக் கரைத்து பணிவு, பரிவு மற்றும் அறவுணர்வை எழுப்பி இயற்கை மீட்புக்கு வழிவகுக்கிறது என்பதைப் பதிவு செய்கின்றன.",
+      "குறிஞ்சியில் வடுவுற்ற நெடுவரையும் யாமமும் இரங்கி நீதியும் பரிவும் நிறையப் பணிவொடு பெருமலையைப் புரந்தால் நிலவளம் துளிர்க்கும் (துளிர்க்குமே); முல்லையில் இயல்நெறி கலைந்து அந்தியும் கார்முகிலும் இரங்க மனித வேகத்தை அன்பொடு விலக்கினால் செவ்வனம் உயிர்க்கும் (உயிர்க்குமே); மருதத்தில் ஓய்வற உரம்கெடத் தாய்நிலமும் வண்டலும் இரங்கி அறமொடு கருணை ஊறப் பண்பொடு பழனம் பேணினால் வைகறை விடியும் (விடியுமே); நெய்தலில் நெகிழியால் புணரி புழுங்கி எற்பகல் இரங்கப் பார்மனம் உருகி ஆழிமுன் அழிவினைத் தவிர்த்தால் கடலெலாம் தெளியும் (தெளியுமே); இறுதியாகப் பாலையில் தணல்வெளி தகித்து நண்பகல் இரங்க மென்மனம் கசிந்து ஆசையை வேரோடு அடக்கினால் நேசமாய் நிலமெலாம் நனைந்து குளிரும் (குளிருமே)."
+    ],
+
+    /* --- E. [4_ENGLISH_CLOSING_SYNOPSIS] (2 Paragraphs) --- */
+    englishSynopsis: [
+      "Poems P-41 through P-45 chronicle how the quiet lament of Earth's wounded Space and Time (Muthal Porul) awakens humility before vastness, empathy, and moral conscience—opening the path to planetary renewal across all five Tinais.",
+      "In Kurinji, scarred peaks and dwindling autumn dew make midnight lament until moral conscience rises; guarding the vast mountains in humility lets rain-clouds and lushness flourish anew (Thazhaikkume). In Mullai, carbon-accelerated lifecycles grieve dusk and monsoon clouds; curbing destructive haste with empathy lets the red-earth woodland breathe back to life (Uyirkkume). In Marutham, exhausted plains and unraveling seasons awaken compassion; tending the earth with humble grace restores fragrant soil and breaks a fresh dawn (Vidiyume). In Neithal, plastic-choked seas and receding shores melt the world's heart at sunset; halting harm before the vast ocean restores balance and marine clarity (Theliyume). Finally, in Palai, blazing sands and retreating dew humble humanity; uprooting extractive greed invites loving kinship with Earth so parched lands drink moisture and grow cool once more (Kulirume)."
+    ],
+
+    /* --- F. [5_MASTER_AXIOM_TAMIL & ENGLISH — பகுதி 5A முதன்மைப் பொன்மொழி] --- */
+    axiomLabelTamil: "பகுதி 5A முதன்மைப் பொன்மொழி · Section 5A Master Axiom",
+    axiomTamil:
+      "இயற்கையின் இரங்கல் நெஞ்சில் பணிவும் பரிவும் அறமும் எழுப்பி மனிதப் பேராசையை அடக்கினால், மலை துளிர்க்கும், வனம் உயிர்க்கும், வயல் விடியும், கடல் தெளியும், பாலை குளிரும்.",
+    axiomEng:
+      "When nature's quiet lament awakens humility, empathy, and moral conscience to curb human greed, mountains flourish anew, woodlands breathe, plains greet the dawn, oceans clear, and parched lands grow cool again."
+  },
+
+
+/* ==========================================================================
+     SUMMARY 5B — IRANGAL × KARUPPORUL (P-46 TO P-50 · EPIC FINALE)
+     ========================================================================== */
+  "5B": {
+    /* --- A. [SYNOPSIS_START] HEADER METADATA --- */
+    key: "5B",
+    sectionId: "SEC-5B",
+    sectionLabel: "பகுதி 5B நிறைவுச் சுருக்கம் — Section 5B Closing Synopsis (Epic Finale)",
+    titleTamil: "பகுதி 5B நிறைவுச் சுருக்கம்",
+    titleEng: "Section 5B Closing Synopsis (Epic Finale)",
+    combination:
+      "இரங்கல் (Irangal — Lament, Reckoning & Ecological Renewal: Humility Before Vastness, Empathy & Moral Conscience) -> கருப்பொருள் (Karupporul — Natural & Cultural Elements) -> ஐந்திணை (5 Tinai Landscapes)",
+    poemRange: "P-46 to P-50",
+    endingSuite:
+      "இசைக்குமே (Highland Kurinji & peacocks sing anew) -> கமழுமே (Mullai's woodland fragrance breathes forth anew) -> பொங்குமே (Marutham's paddy & sugarcane overflow anew) -> மிளிருமே (Neithal's sand-wells, lagoons & fish shimmer anew) -> வாழுமே (The entire living world settles into grace and lives on)",
+    milestoneNote: "COMPLETE 50-POEM EPIC · P-01 TO P-50 (50 / 50 SUTRAS | 100% COMPLETE)",
+
+    /* --- B. [1_TOLKAPPIYAM_VS_REAWAKENED] COMPARISON TABLE --- */
+    comparisonRows: [
+      {
+        dimension: "Core Subject of Irangal",
+        classical:
+          "Quiet grief and longing expressed through the sights and sounds of flora, fauna, birds, and coastal or highland communities.",
+        reawakened:
+          "Ecological Grief, Shared Empathy, Moral Conscience & Active Restoration—witnessing how trees, flowers, waterholes, wildlife, birds, and human stewards suffer together under pollution and excess, until sorrow transforms into protective embrace, ethical reform, and compassionate sharing."
+      },
+      {
+        dimension: "Role of Karupporul",
+        classical:
+          "Native trees, blossoms, water sources, animals, birds, music, and inhabitants mirror the inner emotional landscape of Irangal.",
+        reawakened:
+          "Every living element across all five Tinais becomes a sentient witness—fragrance-stripped sandalwood and silent waterfalls in Kurinji, hushed shepherd flutes in Mullai, weeping village tanks and farming families in Marutham, oil-stained seabirds and fisherfolk in Neithal, and hushed Thudi drums beside thirsty elephants in Palai—summoning humanity back to kinship."
+      },
+      {
+        dimension: "Complete 50-Poem Epic Milestone (P-01 to P-50)",
+        classical:
+          "With P-50 sealed, all 50 poems of Ulaga Tinai Kappiyam are complete—spanning all 5 Uripporul pillars (Punarththal, Iruththal, Oodal, Pirithal, Irangal) across both Muthal Porul and Karupporul for all 5 Tinais.",
+        reawakened:
+          "Every verse holds 50/50 strict Nerisai Asiriyappa prosody (23 pure Iyarseers, 22 pure Asiriyathalais) and 50 completely distinct classical 'ஏ' endings."
+      }
+    ],
+
+    /* --- C. [2_FIVE_LANDSCAPE_SNAPSHOT] (P-46 TO P-50) --- */
+    snapshotContextHeader: "Key Elements (Karupporul)",
+    snapshotRows: [
+      {
+        id: "P-46",
+        tinai: "குறிஞ்சி (Mountains)",
+        context:
+          "Bamboo (Moongil), Sandalwood (Sandhanam), Kino (Vengai), Glory Lily (Kaanthal), Kurinji, Bears, Bull Elephants, Parrots, Peacocks, Waterfalls (Aruvineer), Hill Stewards (Kuravar)",
+        symbiosis:
+          "Fragrance-stripped bamboo and sandalwood lament as bears, elephants, and parrots grow distressed, melting hill stewards in empathy and humility.",
+        fractureL5: "அறிவொடு அருவிநீர் அணைத்திடின்",
+        crisisMirror:
+          "Embracing and safeguarding mountain waterfalls with ecological wisdom restores Kurinji's living chorus alongside its peacocks.",
+        verdictE: "இசைக்குமே (Highland Kurinji & peacocks sing in harmony anew)"
+      },
+      {
+        id: "P-47",
+        tinai: "முல்லை (Forests & Pastoral Lands)",
+        context:
+          "Wild Lime (Kurundham), Golden Shower (Kondrai), Jungle Streams (Kaanpunal), Wild Jasmine (Mullai), Crimson Lily (Thondri), Peacocks, Hares, Shepherds (Idaiyar), Flute Music, Cattle-Folds, Kodo Millet (Varagu)",
+        symbiosis:
+          "Unraveling trees and streams hush peacock dances and pastoral flutes until shepherds soften in deep empathy and lament.",
+        fractureL5: "தொழுவொடு தழைவளம் தழுவிடின்",
+        crisisMirror:
+          "Lovingly embracing woodland foliage alongside pastoral folds restores native millet harvests and rich wild-jasmine fragrance.",
+        verdictE: "கமழுமே (Lush woodland fragrance breathes forth anew)"
+      },
+      {
+        id: "P-48",
+        tinai: "மருதம் (Fertile Agricultural Plains)",
+        context:
+          "Red Water Lily (Kazhuneer), Lotus (Thaamarai), Marutham Tree, Village Tanks (Anaikulam), Freshwater Fish (Kayal), Water Buffalo, Swans, Farmers & Agrarian Women (Uzhavar, Uzhatthiyar), Paddy Grains, Sugarcane",
+        symbiosis:
+          "Human industrial and chemical wastes plunge lilies, trees, tanks, fish, buffaloes, swans, and farming families into shared grief.",
+        fractureL5: "கொல்வினை கனிவொடு களையின்",
+        crisisMirror:
+          "Weeding out life-destroying practices with tender empathy restores brimming golden paddy grains and sweet sugarcane.",
+        verdictE: "பொங்குமே (Golden paddy & sugarcane overflow in living abundance)"
+      },
+      {
+        id: "P-49",
+        tinai: "நெய்தல் (Seashore & Coastal Region)",
+        context:
+          "Mangroves (Kandal), Laurelwood (Punnai), Screwpine (Thaazhai), Blue Neithal Lily, Crabs, Sharks, Coastal Birds (Kuruginam), Fisherfolk (Paradhavar), Sand-Wells (Keni), Tidal Lagoons (Kazhi), Marine Fish",
+        symbiosis:
+          "Toxic effluents and crude-oil spills wound mangroves, lilies, crabs, sharks, crying seabirds, and weeping fisherfolk.",
+        fractureL5: "நாணியே நெறியொடு திருந்தின்",
+        crisisMirror:
+          "Feeling moral conscience (Naanam) and reforming in ethical order lets freshwater sand-wells, lagoons, and marine fish shimmer anew.",
+        verdictE: "மிளிருமே (Coastal wells, lagoons & teeming fish shimmer vividly anew)"
+      },
+      {
+        id: "P-50",
+        tinai: "பாலை (Arid Drylands & Wasteland)",
+        context:
+          "Omai Tree, Trumpet-Flower (Paathiri), Drying Springs (Varusunai), Kuravam, Female & Bull Elephants (Pidi & Kaliru), Dryland Doves, Ancestral Thudi Drum, Dryland Dwellers (Eyinar), Living Green Trees",
+        symbiosis:
+          "Human harm shrinks dryland trees and springs while thirsty elephants, doves, hushed Thudi drums, and Eyinar grieve together.",
+        fractureL5: "பகிர்வொடு பசுமரம் வளர்த்திடின்",
+        crisisMirror:
+          "Practicing compassionate sharing and nurturing living green trees allows the entire world to settle into grace and endure.",
+        verdictE: "வாழுமே (The entire living world settles into grace and lives on)"
+      }
+    ],
+
+    /* --- D. [3_TAMIL_CLOSING_SYNOPSIS — நிறைவுச் சுருக்கம்] (3 Paragraphs) --- */
+    tamilSynopsis: [
+      "பகுதி 5B-இல் அமைந்த இறுதி ஐந்து பாடல்களும் (P-46 முதல் P-50 வரை) ஐந்திணைகளின் உயிர்த்துவக் கருப்பொருள்கள் — மரங்கள், மலர்கள், நீர்நிலைகள், விலங்குகள், பறவைகள், இசை மற்றும் மண்ணின் மக்கள் — மனிதச் சுரண்டலால் படும் ஆழ்ந்த இரங்கலையும், அந்த இரங்கலே அறவிழிப்பாக மாறிப் புவியை மீட்கும் நெறியையும் பதிவு செய்கின்றன.",
+      "குறிஞ்சியில் மூங்கிலும் சந்தனமும் இரங்க அறிவொடு அருவிநீரை அணைத்தால் குறிஞ்சியும் மயிலொடு இசைக்கும் (இசைக்குமே); முல்லையில் குருந்தமும் கொன்றையும் குலைந்து இடையரும் இரங்க தொழுவொடு தழைவளம் தழுவினால் வரகொடு செழுமணம் கமழும் (கமழுமே); மருதத்தில் கழிவினால் கழுநீரும் அணைகுளமும் உழவரும் துடிக்க கொல்வினையைக் கனிவொடு களைந்தால் நெல்மணியும் கரும்பும் பொங்கும் (பொங்குமே); நெய்தலில் நச்சுநீரும் கருநெய்யும் கண்டலும் குருகும் கெடுக்க நாணியே நெறியொடு திருந்தினால் கேணியும் கழியும் மீனொடு மிளிரும் (மிளிருமே); இறுதியாகப் பாலையில் ஓமையும் வறுசுனையும் பிடியொடு களிறும் துடியொலியும் வருந்த பகிர்வொடு பசுமரம் வளர்த்தால் அகிலமும் அருளொடு அமைந்து வாழும் (வாழுமே).",
+      "இத்துடன் ஐந்து உரிப்பொருள்கள், முதற்பொருள்–கருப்பொருள் இருநிலை அமைப்பு, ஐந்திணை முழுமை மற்றும் 50 தனித்துவ ஏகார ஈறுகளுடன் 'உலகத் திணைக் காப்பியம்' இனிதே நிறைவுறுகிறது."
+    ],
+
+    /* --- E. [4_ENGLISH_CLOSING_SYNOPSIS] (3 Paragraphs) --- */
+    englishSynopsis: [
+      "Poems P-46 through P-50 bring Ulaga Tinai Kappiyam to its culmination, revealing how the living Karupporul of all five Tinais—trees, blossoms, waters, wildlife, birds, music, and human stewards—share in ecological Irangal, turning grief into moral conscience and planetary renewal.",
+      "In Kurinji, embracing mountain waterfalls with awakened wisdom lets Kurinji and its peacocks sing again (Isaikkume). In Mullai, cherishing woodland foliage alongside pastoral folds restores native millet and wild-jasmine fragrance (Kamazhume). In Marutham, weeding out life-destroying practices with tender empathy brings back overflowing paddy and sugarcane (Pongume). In Neithal, moral conscience and ethical reform let coastal sand-wells, lagoons, and fish shimmer anew (Milirume). Finally, in Palai, compassionate sharing and nurturing living green trees allow the entire living world to settle into grace and live on (Vaazhume).",
+      "With P-50, the complete 50-poem canon of Ulaga Tinai Kappiyam stands finished—50 distinct classical 'ஏ' endings uniting ancient Tolkappiyam wisdom with timeless planetary stewardship."
+    ],
+
+    /* --- F. [5_MASTER_AXIOM_TAMIL & ENGLISH — பகுதி 5B மற்றும் காப்பிய நிறைவுப் பொன்மொழி] --- */
+    axiomLabelTamil: "பகுதி 5B மற்றும் காப்பிய நிறைவுப் பொன்மொழி · Section 5B & Epic Master Axiom",
+    axiomTamil:
+      "உயிர்களின் இரங்கலை உணர்ந்து அறிவு, அன்பு, கனிவு, அறநாணம் மற்றும் பகிர்வோடு இயற்கையைப் பேணினால் — குறிஞ்சி இசைக்கும், முல்லை கமழும், மருதம் பொங்கும், நெய்தல் மிளிரும், அகிலம் முழுவதும் அருளொடு வாழும்.",
+    axiomEng:
+      "When humanity heeds the quiet lament of all living beings and responds with wisdom, love, empathy, moral conscience, and compassionate sharing—Kurinji sings, Mullai breathes fragrance, Marutham overflows, Neithal shimmers, and the entire world lives on in grace."
   }
 
 
